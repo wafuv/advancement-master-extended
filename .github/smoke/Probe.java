@@ -39,7 +39,11 @@ abstract class Probe {
       int t = ++ticks;
       if (Boolean.getBoolean("record") && t < 80) {
         mc.player.setYRot(-t * 0.9f);
-        mc.player.setXRot(10);
+        mc.player.setXRot(8);
+      } else if (Boolean.getBoolean("record") && t >= 230) {
+        float f = Math.min(1f, (t - 230) / 42f);
+        mc.player.setXRot(8 + 43 * f);
+        mc.player.setYRot(-71 - 19 * f);
       }
       if (t == 90 || t == 190) mc.options.keyUse.setDown(true);
       if (t == 150 || t == 250) mc.options.keyUse.setDown(false);
@@ -74,7 +78,7 @@ abstract class Probe {
         }
       }
     } else if (stage == 3 && Boolean.getBoolean("record") && ticks < 480) {
-      if (++ticks >= 325 && ticks <= 435) screen.mouseScrolled(180, 260, 0, -.34);
+      if (++ticks >= 325 && ticks <= 435) screen.mouseScrolled(360, 260, 0, -.34);
     } else if (stage == 3 && ++ticks > 380) {
       System.out.println("PROBE completed");
       mc.stop();

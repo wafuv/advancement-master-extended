@@ -51,7 +51,7 @@ with ZipFile(mods / "driver.jar", "w") as driver:
         schemaVersion=1, id="smoke", version="1.0.0", mixins=["smoke.json"])))
     driver.writestr("smoke.json", json.dumps(dict(
         required=True, package="smoke", client=mixins, compatibilityLevel="JAVA_25")))
-(root / "options.txt").write_text("onboardAccessibility:false\nrenderDistance:2\nsimulationDistance:5\n")
+(root / "options.txt").write_text("onboardAccessibility:false\nrenderDistance:4\nsimulationDistance:5\n")
 cmd = ["java", "-Xmx4800m", "-XX:ActiveProcessorCount=2", "-DtestMod=" + str(mod).lower(),
        "-cp", os.pathsep.join(map(str, cp)), profile["mainClass"], "--version", VERSION,
        "--gameDir", str(root), "--assetsDir", str(root / "assets"), "--assetIndex", version["assets"],
@@ -59,10 +59,10 @@ cmd = ["java", "-Xmx4800m", "-XX:ActiveProcessorCount=2", "-DtestMod=" + str(mod
 record = os.getenv("RECORD") == "1"
 capture = None
 if record:
-    cmd[-3], cmd[-1] = "720", "1120"
+    cmd[-3], cmd[-1] = "1440", "1120"
     cmd.insert(1, "-Drecord=true")
     with (root / "options.txt").open("a") as out:
-        out.write("guiScale:2\n")
+        out.write("guiScale:2\nchatVisibility:2\ntutorialStep:none\n")
 with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                       text=True, errors="replace") as proc:
     counts = []
@@ -70,7 +70,7 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
     for line in proc.stdout:
         if record and capture is None and "PROBE screen game" in line:
             capture = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "x11grab", "-draw_mouse", "0",
-                "-video_size", "720x1120", "-framerate", "30", "-i", os.environ["DISPLAY"],
+                "-video_size", "1440x1120", "-framerate", "30", "-i", os.environ["DISPLAY"],
                 "-c:v", "libx264", "-threads", "2", "-preset", "ultrafast", "-crf", "16",
                 "-pix_fmt", "yuv420p", "footage.mp4"], stdin=subprocess.PIPE)
         if "PROBE apple station count" in line:

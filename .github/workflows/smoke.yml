@@ -47,8 +47,8 @@ jobs:
           sha256sum dist/*
           export LIBGL_ALWAYS_SOFTWARE=1 MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460
           export SDL_VIDEO_DRIVER=x11 SDL_VIDEO_FORCE_EGL=1 SDL_VIDEO_X11_FORCE_EGL=1 ALSOFT_DRIVERS=null
-          xvfb-run -a -s "-screen 0 720x1120x24 +extension GLX" glxinfo -B
-          timeout 360 xvfb-run -a -s "-screen 0 720x1120x24 +extension GLX" python3 -u .github/smoke/play.py ${{ matrix.edition }}
+          xvfb-run -a -s "-screen 0 1440x1120x24 +extension GLX" glxinfo -B
+          timeout 360 xvfb-run -a -s "-screen 0 1440x1120x24 +extension GLX" python3 -u .github/smoke/play.py ${{ matrix.edition }}
       - if: always() && inputs.record && matrix.edition == 'mod'
         uses: actions/upload-artifact@v6
         with:
