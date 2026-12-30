@@ -1,50 +1,42 @@
-# 300 Million Advancements Mod
+# Advancement Master Extended
 
-Ever thought Minecraft didn’t have enough advancements? Good news! This extended edition includes **300,384,000** unlocks. The [202 new station actions](docs/wiki/Catalog.md) cover crafting, food, hunting and breeding.
+**300,384,000 advancements for Minecraft Java Edition 26.4.1 · Singleplayer Survival**
 
-I got 49 before I touched the keyboard.
+This is an unofficial extended edition of [KentBrought’s 100 Million Advancements](https://github.com/KentBrought/100-million-advancements). It keeps the original 100 million catalog IDs and adds **200,384,000 new challenges** across 202 station actions.
 
-[![Zooming out from the first few rows of the advancement tree to the entire thing](docs/images/zoom.gif)][demo]
+## Downloads
 
-**That was the All tab.** [Watch the full 56-second run][demo]
+Choose one edition. The mod already includes the data pack.
 
-## Start small
+| Edition | Install | Features |
+| --- | --- | --- |
+| [Download the mod (.jar)][mod] | Put the JAR in the `mods` folder of a Fabric, Forge or NeoForge instance. | Full-screen tree, search, zoom, Advancement Race and all Survival challenges |
+| [Download the data pack (.zip)][pack] | Keep the ZIP intact. Add it under **Create New World → Data Packs**. | All Survival challenges with Minecraft’s standard advancement screen |
 
-Punch a tree. Make a crafting table. Try to read the first message in chat before it disappears.
+Start a fresh Survival world and allow extra time for the first load. Back up existing saves before upgrading. Remove older copies of the mod or pack.
 
-![Advancements arriving while crafting](docs/images/crafting.png)
+[All releases](https://github.com/wafuv/advancement-master-extended/releases) · [Installation and troubleshooting](docs/wiki/Installation.md)
 
-Once you’ve got a spyglass, find a cow. Look at it. Now get in a boat with it. That’s two more. You might as well bring the cow along now.
+## Try a new challenge
 
-## Play it
+Stand on stone with a crafting table one block east of you at foot level. Hold a diamond in your offhand and eat an apple. Change the offhand item and try again for a different unlock.
 
-**Minecraft Java Edition 26.4.1 · Singleplayer Survival**
+Each station action has 31 floors, 32 neighboring blocks and 1,000 offhand choices. The extension adds 120 crafting actions, 30 foods, 40 mob kills and 12 breeding actions. Each combination tracks progress independently.
 
-Build with [these instructions](BUILDING.md) and pick one file from `build/`. The mod already includes the data pack.
+- In the mod, press **L** and search for `#100000001` to see the first new challenge. Select **Earned** to review completed entries.
+- In either edition, use `/trigger fnnotes set 261` to check your apple station. [Explore the catalog](docs/wiki/Catalog.md).
 
-- **`300-Million-Advancements-Mod-26.4.1.jar`** for Fabric, Forge or NeoForge. Put the JAR in your instance’s `mods` folder. You get the full-screen tree, search, zoom and Advancement Race.
-- **`300-Million-Advancements-Datapack-26.4.1.zip`** for Minecraft without a loader. Keep the ZIP intact and add it under **Create New World → Data Packs**. This edition uses Minecraft’s regular advancement screen.
+## Advancement Race
 
-Start a fresh Survival world and give the first load a little extra time. [Installation and troubleshooting](docs/wiki/Installation.md)
+Choose **Advancement Race** on the mod’s title screen. You have one hour to earn as many distinct unlocks as possible. Save the scorecard at zero or keep playing without the timer.
 
-## How many can you get in an hour?
+[Race rules and ranks](docs/wiki/Advancement-Race.md) · [Tree controls](docs/wiki/Advancements.md) · [Player guide](docs/wiki/Home.md) · [Build from source](BUILDING.md)
 
-![The timer still says 60:00. The score already says 49.](docs/images/spawn.png)
+## Credits and license
 
-Choose **Advancement Race** on the title screen. Every new unlock counts, including the ones you get before you touch the keyboard. At zero, save your scorecard or keep playing without the timer. [Race rules and all 49 ranks](docs/wiki/Advancement-Race.md)
+Based on the original mod and data pack by KentBrought. The code is available under the [MIT License](LICENSE). Original artwork and branding remain the property of their respective owners. See [NOTICE.txt](NOTICE.txt). Screenshots in the wiki illustrate the original edition.
 
-In the mod, press **L** and select **All → Fit** to see the entire tree. Check **Earned** to see what you’ve actually done.
+This project is not affiliated with or endorsed by Mojang or Microsoft.
 
-![The Earned filter showing 1,900 completed advancements in a test world](docs/images/earned.png)
-
-[Player guide](docs/wiki/Home.md) · [How the catalog works](docs/wiki/Catalog.md) · [Controls and screenshots](docs/wiki/Advancements.md) · [Build from source](BUILDING.md)
-
-## License
-
-The mod and data pack code use the [MIT License](LICENSE). Original artwork and branding remain [all rights reserved](NOTICE.txt).
-
----
-
-Unofficial Minecraft project. Not affiliated with or endorsed by Mojang or Microsoft.
-
-[demo]: https://github.com/KentBrought/100-million-advancements/releases/download/v1.21.0-preview.13/100M-Demo-v15.mp4
+[mod]: https://github.com/wafuv/advancement-master-extended/releases/latest/download/300-Million-Advancements-Mod-26.4.1.jar
+[pack]: https://github.com/wafuv/advancement-master-extended/releases/latest/download/300-Million-Advancements-Datapack-26.4.1.zip

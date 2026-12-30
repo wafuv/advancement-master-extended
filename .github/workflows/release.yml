@@ -1,4 +1,4 @@
-name: Prepare draft release
+name: Attach verified builds to a draft release
 on:
   workflow_dispatch:
     inputs:
@@ -46,4 +46,6 @@ jobs:
           for file in pathlib.Path('.').glob('300-Million-Advancements-*'):
               scan(zipfile.ZipFile(file))
           PY
-          gh release create "$TAG" --draft --target "$(jq -r .head_sha ../run.json)" --title "Advancement Master Extended · Minecraft 26.4.1" --notes "Extended Edition for Minecraft Java 26.4.1" "${files[@]}"
+          [[ "$(gh api "repos/$GH_REPO/git/ref/tags/$TAG" --jq .object.sha)" == "$(jq -r .head_sha ../run.json)" ]]
+          [[ "$(gh release view "$TAG" --json isDraft --jq .isDraft)" == true ]]
+          gh release upload "$TAG" "${files[@]}"
