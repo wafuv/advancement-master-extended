@@ -56,11 +56,23 @@ cmd = ["java", "-Xmx4800m", "-XX:ActiveProcessorCount=2", "-DtestMod=" + str(mod
        "-cp", os.pathsep.join(map(str, cp)), profile["mainClass"], "--version", VERSION,
        "--gameDir", str(root), "--assetsDir", str(root / "assets"), "--assetIndex", version["assets"],
        "--username", "SmokeTest", "--accessToken", "0", "--width", "854", "--height", "480"]
+record = os.getenv("RECORD") == "1"
+capture = None
+if record:
+    cmd[-3], cmd[-1] = "720", "1120"
+    cmd.insert(1, "-Drecord=true")
+    with (root / "options.txt").open("a") as out:
+        out.write("guiScale:2\n")
 with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                       text=True, errors="replace") as proc:
     counts = []
     completed = False
     for line in proc.stdout:
+        if record and capture is None and "PROBE screen game" in line:
+            capture = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "x11grab", "-draw_mouse", "0",
+                "-video_size", "720x1120", "-framerate", "30", "-i", os.environ["DISPLAY"],
+                "-c:v", "libx264", "-threads", "2", "-preset", "ultrafast", "-crf", "16",
+                "-pix_fmt", "yuv420p", "footage.mp4"], stdin=subprocess.PIPE)
         if "PROBE apple station count" in line:
             counts.append(int(line.split("count ")[1].split()[0]))
         if "PROBE completed" in line:
@@ -70,5 +82,7 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
             proc.kill()
         if "PROBE" in line or "ERROR" in line or "Exception" in line or "Loaded " in line:
             print(line[:350].rstrip())
+    if capture:
+        capture.communicate(b"q")
     if proc.wait() or not completed or counts != [0, 1, 1]:
         raise SystemExit("Minecraft test failed")

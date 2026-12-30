@@ -35,7 +35,9 @@ if not vanilla:
         "neoforge": ("https://maven.neoforged.net/releases/net/neoforged/neoforge",
                      "26.4.1.7-beta", "228594e2f58f530571743ae8e07c8d8fbd3c2cd8"),
     }[edition]
-    download(root / "installer.jar", f"{base}/{ver}/{edition}-{ver}-installer.jar", digest)
+    sp.run(["curl", "-fsSL", "--retry", "3", f"{base}/{ver}/{edition}-{ver}-installer.jar",
+            "-o", root / "installer.jar"], check=True)
+    assert hashlib.sha1((root / "installer.jar").read_bytes()).hexdigest() == digest
     (root / "launcher_profiles.json").write_text('{"profiles":{}}')
     with (root / "output.log").open("w") as log:
         sp.run(["java", "-Djava.awt.headless=true", "-jar", "installer.jar", "--installClient", str(root)],

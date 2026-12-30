@@ -37,6 +37,10 @@ abstract class Probe {
       var server = mc.getSingleplayerServer();
       var uuid = mc.player.getUUID();
       int t = ++ticks;
+      if (Boolean.getBoolean("record") && t < 80) {
+        mc.player.setYRot(-t * 0.9f);
+        mc.player.setXRot(10);
+      }
       if (t == 90 || t == 190) mc.options.keyUse.setDown(true);
       if (t == 150 || t == 250) mc.options.keyUse.setDown(false);
       if (t == 80 || t == 180 || t == 280) {
@@ -69,6 +73,8 @@ abstract class Probe {
           driver.ModCheck.open(mc);
         }
       }
+    } else if (stage == 3 && Boolean.getBoolean("record") && ticks < 480) {
+      if (++ticks >= 325 && ticks <= 435) screen.mouseScrolled(180, 260, 0, -.34);
     } else if (stage == 3 && ++ticks > 380) {
       System.out.println("PROBE completed");
       mc.stop();

@@ -5,6 +5,10 @@ on:
       run:
         description: Build run ID
         required: true
+      record:
+        type: boolean
+        default: false
+        description: Record portrait gameplay from the mod test
       edition:
         type: choice
         options: [both, mod, pack]
@@ -16,7 +20,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        edition: ${{ fromJSON(inputs.edition == 'both' && '["mod","pack"]' || format('["{0}"]', inputs.edition)) }}
+        record:
+        type: boolean
+        default: false
+        description: Record portrait gameplay from the mod test
+      edition: ${{ fromJSON(inputs.edition == 'both' && '["mod","pack"]' || format('["{0}"]', inputs.edition)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
@@ -34,15 +42,23 @@ jobs:
           github-token: ${{ github.token }}
           path: dist
       - name: Launch Minecraft in a virtual display
+        env:
+          RECORD: ${{ inputs.record && matrix.edition == 'mod' && '1' || '0' }}
         run: |
           mkdir -p run
           sudo apt-get update -qq
-          sudo apt-get install -y -qq xvfb xauth mesa-vulkan-drivers mesa-utils libgl1-mesa-dri libglx-mesa0
+          sudo apt-get install -y -qq xvfb xauth mesa-vulkan-drivers mesa-utils libgl1-mesa-dri libglx-mesa0 ffmpeg
           sha256sum dist/*
           export LIBGL_ALWAYS_SOFTWARE=1 MESA_GL_VERSION_OVERRIDE=4.6 MESA_GLSL_VERSION_OVERRIDE=460
           export SDL_VIDEO_DRIVER=x11 SDL_VIDEO_FORCE_EGL=1 SDL_VIDEO_X11_FORCE_EGL=1 ALSOFT_DRIVERS=null
-          xvfb-run -a -s "-screen 0 1280x720x24 +extension GLX" glxinfo -B
-          timeout 360 xvfb-run -a -s "-screen 0 1280x720x24 +extension GLX" python3 -u .github/smoke/play.py ${{ matrix.edition }}
+          xvfb-run -a -s "-screen 0 720x1120x24 +extension GLX" glxinfo -B
+          timeout 360 xvfb-run -a -s "-screen 0 720x1120x24 +extension GLX" python3 -u .github/smoke/play.py ${{ matrix.edition }}
+      - if: always() && inputs.record && matrix.edition == 'mod'
+        uses: actions/upload-artifact@v6
+        with:
+          name: gameplay
+          path: footage.mp4
+          retention-days: 5
       - if: failure()
         run: |
           tail -80 run/logs/latest.log || true
