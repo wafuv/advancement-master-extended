@@ -39,8 +39,9 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq xvfb xauth mesa-vulkan-drivers
           sha256sum dist/*
-          xvfb-run -a python3 -u .github/smoke/play.py ${{ matrix.edition }}
+          timeout 420 xvfb-run -a python3 -u .github/smoke/play.py ${{ matrix.edition }}
       - if: failure()
         run: |
           tail -80 run/logs/latest.log || true
           head -70 run/crash-reports/*.txt || true
+

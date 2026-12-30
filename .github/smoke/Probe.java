@@ -60,10 +60,7 @@ abstract class Probe {
       if (t == 300) {
         stage++;
         if (Boolean.getBoolean("testMod")) {
-          var book = dev.fieldnotes.Book.B;
-          if (!book.done.get(dev.fieldnotes.Book.start(220)))
-            throw new IllegalStateException("Apple not recorded by the client");
-          mc.gui.setScreen(new dev.fieldnotes.Atlas(null));
+          driver.ModCheck.open(mc);
         }
       }
     } else if (stage == 3 && ++ticks > 380) {
@@ -73,3 +70,4 @@ abstract class Probe {
     }
   }
 }
+

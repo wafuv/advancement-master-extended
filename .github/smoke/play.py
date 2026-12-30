@@ -42,7 +42,7 @@ if mod:
 else:
     shutil.copy(next(Path("dist").glob("*.zip")), root / "pack.zip")
 classes = root / "classes"
-sources = [Path(__file__).with_name("Probe.java")]
+sources = [Path(__file__).with_name(n) for n in ("Probe.java", "ModCheck.java")]
 mixins = ["Probe"]
 if not mod:
     # Register the standalone ZIP before world creation without loading the release mod.
@@ -79,4 +79,5 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
             print(line[:350].rstrip())
     if proc.wait() or not completed or counts != [0, 1, 1]:
         raise SystemExit("Minecraft test failed")
+
 
