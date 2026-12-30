@@ -1,5 +1,4 @@
 """Run a test-only Fabric driver in a disposable singleplayer world."""
-from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -10,35 +9,14 @@ import urllib.request
 from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from client import VERSION, install, download
+from client import VERSION, download
+from runtime import prepare
 
 mod = sys.argv[1] == "mod"
 root = Path("run").resolve()
 mods = root / "mods"
 mods.mkdir()
-install(root)
-client = root / "versions" / VERSION / f"{VERSION}.jar"
-version = json.loads(client.with_suffix(".json").read_bytes())
-index = version["assetIndex"]
-download(root / "assets" / "indexes" / (version["assets"] + ".json"), index["url"], index["sha1"])
-# The client needs the external fonts, icons and resource packs even in a virtual display.
-objects = json.loads((root / "assets" / "indexes" / (version["assets"] + ".json")).read_bytes())["objects"]
-hashes = {obj["hash"] for name, obj in objects.items()
-          if not name.endswith(".ogg") and "/lang/" not in name}
-with ThreadPoolExecutor(10) as pool:
-    jobs = [pool.submit(download, root / "assets" / "objects" / h[:2] / h,
-                        f"https://resources.download.minecraft.net/{h[:2]}/{h}", h) for h in hashes]
-    for job in jobs:
-        job.result()
-cp = [client]
-for lib in version["libraries"]:
-    a = lib["downloads"].get("artifact")
-    if not a or ("natives-" in a["path"] and not a["path"].endswith("natives-linux.jar")):
-        continue
-    path = root / "libraries" / a["path"]
-    if not path.exists():
-        download(path, a["url"], a["sha1"])
-    cp.append(path)
+cp, version = prepare(root)
 url = f"https://meta.fabricmc.net/v2/versions/loader/{VERSION}/0.20.1/profile/json"
 profile = json.load(urllib.request.urlopen(url, timeout=60))
 for lib in profile["libraries"]:
