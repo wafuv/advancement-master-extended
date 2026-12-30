@@ -20,11 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        record:
-        type: boolean
-        default: false
-        description: Record portrait gameplay from the mod test
-      edition: ${{ fromJSON(inputs.edition == 'both' && '["mod","pack"]' || format('["{0}"]', inputs.edition)) }}
+        edition: ${{ fromJSON(inputs.edition == 'both' && '["mod","pack"]' || format('["{0}"]', inputs.edition)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 18
     steps:
