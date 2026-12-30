@@ -40,13 +40,13 @@ abstract class Probe {
       if (Boolean.getBoolean("record") && t < 80) {
         mc.player.setYRot(-t * 0.9f);
         mc.player.setXRot(8);
-      } else if (Boolean.getBoolean("record") && t >= 230) {
-        float f = Math.min(1f, (t - 230) / 42f);
+      } else if (Boolean.getBoolean("record") && t >= 255) {
+        float f = Math.min(1f, (t - 255) / 35f);
         mc.player.setXRot(8 + 43 * f);
         mc.player.setYRot(-71 - 19 * f);
       }
       if (t == 90 || t == 190) mc.options.keyUse.setDown(true);
-      if (t == 150 || t == 250) mc.options.keyUse.setDown(false);
+      if (t == 142 || t == 242) mc.options.keyUse.setDown(false);
       if (t == 80 || t == 180 || t == 280) {
         server.execute(() -> {
           var p = server.getPlayerList().getPlayer(uuid);
