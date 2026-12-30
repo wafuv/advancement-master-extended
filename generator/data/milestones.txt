@@ -1,0 +1,49 @@
+id|title|clue
+join|A Wild You Appears|The trees look nervous.
+second|Just a Sec|So far, so good.
+five|Five Seconds In|Plenty of time to pick a tree.
+ten|Settling In|That dirt looks quite homely.
+thirty|Half a Minute|The sun has moved a pixel.
+minute|Minute Details|Still reading the controls?
+hour|Where Did the Sun Go?|It was right there three days ago.
+day|Clocking In|The clock has filed for overtime.
+week|Part of the Scenery|Moss is starting to grow on you.
+jump|A Block Above|Gravity has lodged an appeal.
+walk|The Scenic Route|One foot in front of the pixels.
+sprint|Fast Food|There goes half a sandwich.
+sneak|Lower Your Profile|Even your name is whispering.
+swim|Liquid Flooring|Mind the occasional squid.
+climb|Vertical Walking|Stairs without the middle bits.
+fall|Express Delivery|Ground floor. All items out.
+boat|Oar Else|Two spoons and a wooden bathtub.
+fly|Pedestrians Below|The clouds have a speed limit.
+health1|Half a Heart|Avoid sharp corners.
+health10|Halfhearted|The left half looks healthy.
+health20|In the Red|For once, that's a good thing.
+hunger0|Running on Empty|Your stomach echoes.
+hunger1|Slim Pickings|Half a drumstick and a dream.
+hunger10|Room for Dessert|About five drumsticks' worth.
+hunger20|Stuffed|Not another wafer-thin potato.
+armor0|Dress for the Weather|Forecast: scattered arrows.
+armor20|Full Metal Jacket|Good luck scratching your back.
+xp0|Green Behind the Ears|Not a speck of green elsewhere.
+xp1|A Little Green|The bar has sprouted.
+xp30|Shelf Made|Those books paid off.
+xp100|Triple Digits|The anvil knows you're good for it.
+xp1000|Orb Hoarder|You could enchant the furniture.
+ow0|Zero Ground|Sea level is a distant memory.
+owdeep|Slate Expectations|The stone has gone dark mode.
+owbed|Rock Bottom Adjacent|The floor is getting stubborn.
+owvoid|Mind the Gap|The gap is all there is.
+nether0|Hell's Basement|Heat rises. Apparently not all of it.
+netherroof|Above It All|Lovely view of the floor.
+nethervoid|Under New Management|Even the lava gave up.
+end0|Island Underside|There's very little to stand on.
+endvoid|The End, Literally|The credits would be nice about now.
+meta1|And So It Begins|One down. Best not count the rest.
+meta10|A Show of Hands|That's all your fingers spoken for.
+meta100|A Stack and Change|Sixty-four had a nicer ring to it.
+meta500|Badge Storage|Time to craft another chest.
+meta1000|A Grand Occasion|The toast has gone cold.
+meta5000|Toast Factory|The bread supply is dwindling.
+meta10000|Now What?|Perhaps punch a tree.

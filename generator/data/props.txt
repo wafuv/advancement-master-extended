@@ -1,0 +1,80 @@
+diamond|Discount Engagement Ring|Three more and you can afford boots.
+torch|Pocket Sun|The left hand is now the bright one.
+apple|Doctor Repellent|The nearest cleric just despawned.
+dirt|Portable Real Estate|A whole cubic meter. In this economy.
+stick|Unlicensed Wand|Still waiting for the spell to load.
+stone|Retired Cobblestone|An entire furnace cycle to undo one click.
+cobblestone|Inventory Lint|Throw it away. There's another stack behind you.
+bread|Emergency Sandwich|Technically every loaf is a sandwich kit.
+coal|Future Diamond|Just hold it really, really tight.
+gravel|Flint Lottery|Nine out of ten shovels want a refund.
+redstone|Forbidden Paprika|The sandwich now opens the garage.
+rotten_flesh|Expired Villager|The sell-by date is written in groans.
+poppy|Golem's Apology|Someone very tall wants to be friends.
+slab|Half Portion|Somebody else got the other half.
+stairs|Knee Tester|Millions of years of evolution just to stop jumping.
+wall|Tiny Fortress|The spider has reviewed your defenses and laughed.
+block|Full Serving|Nine little problems in a trench coat.
+terracotta|Fired Clay|It got fired twice and still looks great.
+trapdoor|Floor With Benefits|The floor has a second job as a hole.
+copper|Future Mint|Green is just a matter of time.
+door|Zombie Doorbell|Someone's knocking. With both fists.
+log|Vertical Plank Reserve|The rest of the tree hasn't noticed yet.
+bricks|Mortar Support|One little pig is feeling very smug.
+glass|Invisible Wall|A bird has already filed a complaint.
+wood|Bark Sandwich|All six sides are the outside.
+plate|Snitch Mat|Even your shoes are telling on you.
+pane|Window Noodle|A window so thin it fits between arguments.
+carpet|Llama Uniform|The llama specifically asked for this color.
+candle|Birthday Hazard|One wish. Four open flames per block.
+powder|Just Add Water|Please keep away from the complimentary aquarium.
+dye|Sheep Makeover|The sheep was asleep when you picked that.
+concrete|Instant Sidewalk|Used to be powder. Then it met a puddle.
+button|One Second Plan|Whatever happens next, push it again.
+fence|Horse Negotiator|One block on the outside. One and a half in court.
+wool|Sheep Pajamas|Someone in the meadow is suddenly very cold.
+leaves|Portable Autumn|How did you fit an entire hedge in there?
+shelf|Dust Collector|Finally, a place for the other useless hand.
+planks|Flat Tree|The tree has been successfully unrolled.
+gate|Fence With Hinges|The animals have been rehearsing for this moment.
+rod|Long Pointy Thing|Point the interesting end away from your face.
+lantern|Torch in Jail|The flame is serving a light sentence.
+chest|Pocket Warehouse|If only you could open it without putting it down.
+sapling|Travel Size Forest|Some assembly and several skeletons required.
+chain|Iron Spaghetti|Al dente was about eight hundred degrees ago.
+bars|Villager Blinds|It looks less suspicious if you call it a window.
+grate|Fancy Drain|An ambitious use of perfectly good holes.
+sandstone|Sand That Behaves|Gravity tried. The sand has tenure.
+statue|Unpaid Intern|Employee of the month for standing very still.
+bulb|Copper Mood Ring|It remembers that one time you turned it on.
+table|Four Legged Menu|Don't eat off this one.
+seeds|Preorder Bread|Delivery expected in several random ticks.
+ingot|Metal Loaf|Please stop putting these in the toaster.
+hyphae|Mushroom Lumber|The botanists went home hours ago.
+tulip|Bee Bait|A nearby bee would like your location.
+ice|Solid Puddle|The floor is about to become a suggestion.
+stem|Nether Tree Impostor|The fungus insists it's a carpenter.
+blackstone|Goth Cobblestone|It listens exclusively to disc eleven.
+rail|Single Track Mind|Next stop, exactly one block away.
+bush|Angry Salad|The garnish is fighting back.
+roots|Underground Haircut|You took a little too much off the bottom.
+grass|Outside Souvenir|Proof that you did, in fact, touch it.
+sand|Pocket Beach|The ocean is sold separately.
+pillar|Ceiling Insurance|Nobody tell it the ceiling floats.
+tuff|Geology Pun|This one practically wrote itself.
+mushroom|Suspicious Umbrella|The cow version comes with free soup.
+shard|Geode Shrapnel|Shake gently for expensive wind chimes.
+froglight|Amphibian Bulb|A frog ate lava so you could read at night.
+deepslate|Basement Rock|That extra mining time builds character.
+basalt|Lava Pencil|Comes pre-sharpened by the Nether.
+eye|Spare Eyeball|It blinked first. You still lost.
+bottle|Portable Nothing|Careful, that's vintage air.
+arrow|Express Mail|Pointy end first. No signature required.
+carrot|Pig Steering Wheel|The pig is driving. You're holding the destination.
+sensor|Professional Eavesdropper|Your knees just sent a redstone signal.
+salmon|Upstream Tourist|It had plans before you showed up.
+furnace|Cobblestone Microwave|Dinner will be ready in exactly ten seconds.
+campfire|Portable Arson|Somebody else can explain the smoke.
+cod|Wet Paycheck|The fisherman would like to make an offer.
+beef|Unfinished Steak|The cow would prefer a second opinion.
+nugget|Nine Easy Payments|Only eight more until you own a whole ingot.

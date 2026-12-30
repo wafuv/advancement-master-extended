@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fieldnotes",
+  "version": "@VERSION@",
+  "name": "300 Million Advancements Mod",
+  "description": "300,384,000 Survival challenges",
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "fieldnotes.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabricloader": ">=0.19.0"
+  }
+}

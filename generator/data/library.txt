@@ -1,0 +1,566 @@
+wear|X on Borrowed Time|The handle has given notice.
+wear|The Last Days of X|No flowers, please.
+wear|X Still Technically Works|Technically is doing considerable work.
+wear|A Delicate X|Avoid sudden employment.
+wear|X Under Warranty|Receipt required. Receipt also broken.
+wear|Pension for X|Retirement starts at the next block.
+wear|X and a Prayer|The prayer has better durability.
+wear|Vintage X|Original splinters included.
+wear|X in Critical Condition|Visitors limited to immediate materials.
+wear|One Careful Owner of X|Several less careful owners suspected.
+wear|X Held Together by Habit|Do not interrupt the habit.
+wear|The Incredible Shrinking X|Most of it is elsewhere.
+place|Planning Permission for X|The village was not consulted.
+place|X Goes Here|Here has been notified.
+place|A Load-Bearing X|Nothing rests on this decision.
+place|X in Residence|The deposit is nonrefundable.
+place|Another Fine X|Property values remain under review.
+place|X Marks the Spot|The spot had other plans.
+place|An Outdoor X|Indoor version sold separately.
+place|X Has Landed|Please keep the surrounding air clear.
+place|The Cornerstone of X|Three more corners should suffice.
+place|X by Popular Demand|One vote was cast.
+place|Emergency X|Break glass to reconsider.
+place|A Permanent X|Until someone redecorates.
+mine|X Has Been Relieved|Of all structural duties.
+mine|The Great X Removal|A hole attended the ceremony.
+mine|X Goes Missing|Last seen exactly here.
+mine|Open Season on X|The landscape sheds its winter coat.
+mine|X Under Investigation|Further digging is anticipated.
+mine|Farewell to X|The neighbors have more room now.
+mine|X in Pieces|Assembly instructions were not retained.
+mine|A Vacancy for X|Air promoted from within.
+mine|X Gets the Sack|Severance paid in small particles.
+mine|The Truth Beneath X|Usually more ground.
+mine|X Eviction Notice|Effective several seconds ago.
+mine|No More X|The wall has developed a mouth.
+look|An Eyeful of X|Blinking remains optional.
+look|X in Plain Sight|Disguise budget severely underestimated.
+look|A Staring Contest with X|The referee looked away.
+look|X Under Observation|Nothing suspicious has been ruled out.
+look|The Portrait of X|Hold still for another century.
+look|X at Twelve O'Clock|Lunch will have to wait.
+look|A Closer Look at X|Nose prints count as evidence.
+look|X in the Wild|Please refrain from tapping the scenery.
+look|Behold the X|Admission includes one uninterrupted gaze.
+look|X Caught Looking|Both parties deny everything.
+look|An Audience with X|Applause would be premature.
+look|X Comes Into Focus|The background has lodged a complaint.
+collect|X for a Rainy Day|The roof remains unfinished.
+collect|A Pocketful of X|Walking now makes a different noise.
+collect|X in Custody|Bail set at one empty slot.
+collect|The X Collection|Viewing strictly by appointment.
+collect|X Comes Home|Home is getting rather crowded.
+collect|A Little More X|The chest disagrees about little.
+collect|X for Safekeeping|Now remember which chest.
+collect|The Curious Case of X|Case sold separately.
+collect|X Acquired Legally|No further questions were permitted.
+collect|A Souvenir of X|The gift shop is strangely quiet.
+collect|X in the Bag|The bag has requested wheels.
+collect|Room for X|Something else had to go.
+walk|X on Foot|Both feet attended.
+walk|A Stroll Through X|The scenery moved very slowly.
+walk|X at Walking Pace|Overtaken by a determined shadow.
+walk|The Long Way to X|Shortcuts are a form of cheating.
+walk|X Beneath My Feet|Shoes have filed a field report.
+walk|A Constitutional in X|Entirely within pedestrian rights.
+walk|X One Step at a Time|The alternative involves considerable hopping.
+walk|Taking X in Stride|Knees approved the proposed route.
+walk|X Without Wheels|The road appreciates the lighter traffic.
+walk|A Ramble Around X|Destination omitted for clarity.
+walk|X at Ground Level|Excellent view of the lower half.
+walk|A Footnote on X|Written in two alternating columns.
+jump|X and Up|The floor briefly lost contact.
+jump|A Leap for X|Landing arrangements to follow.
+jump|X Over Easy|Mind the ceiling on the way.
+jump|Airborne Over X|No baggage allowance.
+jump|X by a Hair|The hair cleared it comfortably.
+jump|The High Point of X|Everything went downhill immediately afterward.
+jump|X Off the Ground|Gravity has opened an appeal.
+jump|A Spring in X|Boing not included.
+jump|X Above Expectations|Expectations were approximately ankle height.
+jump|Up Against X|Forehead clearance was miscalculated.
+jump|X in Midair|An awkward place to reconsider.
+jump|The Flying X|Flight duration rounded down.
+land|X Touchdown|The ground received the delivery.
+land|Back to X|Gravity kept the return address.
+land|X With Both Feet|The ankles would prefer a meeting.
+land|A Soft Spot for X|Softness subject to local conditions.
+land|X at Full Impact|The floor heard you coming.
+land|An Appointment with X|Right on the estimated time.
+land|X Breaks the Fall|Results may include additional breaks.
+land|A Firm Handshake with X|Conducted entirely through the boots.
+land|X From Above|The ground looked smaller earlier.
+land|Feet First Into X|A rare victory for orientation.
+land|X Receives a Visitor|No need to knock twice.
+land|The Sudden Arrival of X|Descent has been discontinued.
+sneak|X on Tiptoe|The toes have been sworn in.
+sneak|Quietly Past X|Even the subtitles whispered.
+sneak|X Without a Sound|Except for the sound of trying.
+sneak|An Undercover X|Cover consists mostly of bent knees.
+sneak|X in Strict Confidence|The floorboards know too much.
+sneak|Low Profile Around X|Height voluntarily reduced.
+sneak|X by Stealth|Witnesses report a suspicious lack.
+sneak|A Whisper Near X|Indoor feet, please.
+sneak|X Under the Radar|The radar was looking straight ahead.
+sneak|A Crouch for X|Dignity remains at standing height.
+sneak|X After Hours|The night watch is facing elsewhere.
+sneak|Nobody Near X|Nobody has very distinctive boots.
+sprint|X in a Hurry|Punctuality has become physical.
+sprint|Full Speed Through X|Scenery available in blurred edition.
+sprint|X Before Lunch|Lunch is rapidly becoming necessary.
+sprint|The Dash to X|Walking was ruled out on appeal.
+sprint|X at Top Speed|The wind has fallen behind.
+sprint|Making Tracks for X|No rails were involved.
+sprint|X in Record Time|Previous records were poorly maintained.
+sprint|A Running Start on X|Stopping requires a separate application.
+sprint|X or Bust|Mostly out of breath.
+sprint|Late for X|The clock has a head start.
+sprint|X in the Fast Lane|Please overtake on the grass.
+sprint|A Blur of X|Identification based on footwear alone.
+use|X in Action|The instructions were surprisingly brief.
+use|A Job for X|References were not checked.
+use|X Does the Trick|The trick declined to comment.
+use|The Business End of X|Point away from business associates.
+use|X at Your Service|Tips accepted in spare parts.
+use|A Test Drive of X|The examiner has stepped outside.
+use|X for Beginners|Advanced users click with confidence.
+use|Putting X to Work|The union is looking into it.
+use|X As Intended|Intent established after the fact.
+use|The Practical X|Theory has left the building.
+use|X With Feeling|Excess feeling voids the guarantee.
+use|An Occasion for X|Good thing you brought it.
+craft|X From Scratch|Scratch was locally sourced.
+craft|Some Assembly of X|Leftover pieces are a design feature.
+craft|X Made to Order|The customer supervised every square.
+craft|The Birth of X|Weight unknown. Dimensions suspiciously neat.
+craft|X by Hand|Fingerprints included at no extra charge.
+craft|A Homemade X|Just like the recipe book remembers.
+craft|X Fresh Off the Table|Please allow to cool before admiring.
+craft|The Making of X|Behind the scenes, mostly squares.
+craft|X in Three Easy Rows|Difficulty varies by column.
+craft|A Bespoke X|Fits one inventory slot perfectly.
+craft|X on a Budget|Labor costs have been conveniently omitted.
+craft|The Finished X|The table takes all the credit.
+mix|X by the Book|The book now smells funny.
+mix|A Dash of X|Measurements taken with considerable optimism.
+mix|X Under Pressure|The lid has requested reinforcements.
+mix|The Secret of X|Everyone saw the ingredients go in.
+mix|X Well Stirred|The spoon is seeing circles.
+mix|A Vintage X|Aged for several tense seconds.
+mix|X in Production|Quality control is wearing goggles.
+mix|Another Round of X|The bottles are getting nervous.
+mix|X to Taste|The tasting committee has resigned.
+mix|A Fine Blend of X|Individual ingredients no longer speaking.
+mix|X on the Boil|Bubbles promoted to management.
+mix|The House Special X|Please return the house afterward.
+trim|X Around the Edges|The middle remains perfectly ordinary.
+trim|Dressed Up in X|Protection from criticism not included.
+trim|X With a Flourish|The flourish cost extra.
+trim|A Touch of X|Subtle enough for distant hills.
+trim|X on Parade|Marching lessons still pending.
+trim|The Latest in X|Last season's armor underneath.
+trim|X for Formal Combat|Black tie, reinforced trousers.
+trim|A Hint of X|Visible from across the battlefield.
+trim|X by Appointment|The tailor insists on a deposit.
+trim|A Border of X|No passport required for the center.
+trim|X Worn Proudly|The mirror has been consulted twice.
+trim|The Deluxe X|Exactly as sturdy, considerably fancier.
+food|X for Breakfast|Morning is a flexible concept.
+food|A Bite of X|Dental records have been updated.
+food|X on the Menu|The menu is now shorter.
+food|Room for X|The stomach found an empty slot.
+food|X Al Fresco|The dining room lacks walls.
+food|A Helping of X|Seconds are a personal matter.
+food|X Goes Down Well|Up was never a serious option.
+food|The Last of X|Crumbs survive as unreliable witnesses.
+food|X to Go|Already halfway down the road.
+food|A Balanced Diet of X|One in each hand.
+food|X Between Meals|Both meals deny responsibility.
+food|The Taste of X|Texture packs cannot help you here.
+count|X High|The bottom one looks uncomfortable.
+count|A Tower of X|Structural integrity measured in slots.
+count|X and Counting|The accountant has removed both shoes.
+count|A Wholesale X|Retail customers please form another line.
+count|X in One Place|Several other places are noticeably emptier.
+count|The Full X|No vacancies, not even a corner.
+count|X by the Numbers|Each one accounted for individually.
+count|A Healthy Reserve of X|Enough to postpone using any.
+count|X All Together|Attendance was compulsory.
+count|An Order of X|Delivery required a very square box.
+count|X to Spare|Spare room not included.
+count|The Weight of X|Fortunately, pockets respect only arithmetic.
+travel|A Ticket to X|Return journey subject to terrain.
+travel|X or Thereabouts|The map shrugged.
+travel|Greetings From X|Wish the bed were here.
+travel|The Road to X|Road provisionally defined as forward.
+travel|X Beyond the Horizon|The horizon has since moved.
+travel|A Detour Through X|The scenic route struck again.
+travel|X on the Map|A small dot with large ambitions.
+travel|First Class to X|Complimentary views in every direction.
+travel|X Far From Home|The front door feels very theoretical.
+travel|A Stopover in X|Local time is probably night.
+travel|X Without Directions|Getting lost has produced results.
+travel|The Other Side of X|Remarkably similar sky over here.
+damage|X Leaves a Mark|The mark is shaped like regret.
+damage|A Brush With X|The brush was unusually sharp.
+damage|X Gets Personal|Armor declined to take sides.
+damage|A Little Trouble With X|The hearts have noticed.
+damage|X Strikes Back|Initial provocation remains under investigation.
+damage|An Unpaid Bill for X|Collected directly from the health bar.
+damage|X to the Face|The face was already occupied.
+damage|A Lesson in X|Tuition paid in red pixels.
+damage|X Hits Home|Home would have been safer.
+damage|The Sharp End of X|An excellent point, poorly received.
+damage|X Without Warning|The warning arrived shortly afterward.
+damage|An Honest Mistake With X|The scar tells a different story.
+kill|Curtains for X|The audience kept a safe distance.
+kill|X Has Left the Building|Some belongings were left behind.
+kill|The Late X|Punctuality no longer an issue.
+kill|X Meets the Maker|Please direct complaints to world generation.
+kill|A Toast to X|Brief silence, followed by inventory noises.
+kill|X Out of Office|No automatic reply has been arranged.
+kill|The End of X|Credits omitted for time.
+kill|X Takes a Bow|A rather horizontal performance.
+kill|A Vacancy Left by X|Applicants should avoid this particular spot.
+kill|X Signs Off|Connection permanently interrupted.
+kill|The Estate of X|Assets distributed to the nearest pocket.
+kill|X Retires Early|No forwarding address was provided.
+mob|An Introduction to X|Handshakes depend on available limbs.
+mob|X Makes an Acquaintance|Friendship not yet confirmed.
+mob|A Word With X|Translation services remain unavailable.
+mob|X in Good Company|Company determined by proximity alone.
+mob|A Favor for X|Repayment terms were not discussed.
+mob|X Gets Attention|Other applicants must wait their turn.
+mob|An Interview With X|Answers recorded as ambient noise.
+mob|X Up Close|Personal space is a local custom.
+mob|A Deal With X|Neither party read the fine print.
+mob|X Receives a Call|Caller identification appears to be edible.
+mob|A Social Visit to X|The host was already outside.
+mob|X and Other Strangers|Names exchanged rather unevenly.
+milestone|X and Still Going|The counter has developed a twitch.
+milestone|The Road to X|Paved with nearly identical decisions.
+milestone|X on the Record|The clerk needs a fresh quill.
+milestone|A Lifetime of X|Measured in unusually short days.
+milestone|X at Last|The commemorative plaque is still wet.
+milestone|Beyond X|There appears to be another number.
+milestone|X With Honors|Attendance counted toward the final grade.
+milestone|A Personal Best in X|The competition was entirely internal.
+milestone|X According to Statistics|Statistics have been watching the whole time.
+milestone|The Curious Habit of X|Experts recommend an occasional window.
+milestone|X in the History Books|Several pages look suspiciously alike.
+milestone|A Certificate for X|Suitable for framing in a frame.
+generic|The Matter of X|Filed under miscellaneous concerns.
+generic|X Against All Odds|The odds were not formally calculated.
+generic|A Perfectly Normal X|Please disperse in an orderly fashion.
+generic|X for the Record|The record has limited shelf space.
+generic|An Unexpected X|The surprise was scheduled for tomorrow.
+generic|X in Principle|Practice has its own department.
+generic|A Modest Proposal for X|Motion carried by one raised hand.
+generic|X as Advertised|Artist's impression not legally binding.
+generic|The Importance of X|Underlined twice in the minutes.
+generic|X Pending Approval|Approval granted retroactively.
+generic|A Small Matter of X|The committee has ordered larger paperwork.
+generic|X Explained|Further explanation would only complicate matters.
+health/1|Half Hearted|Have half a heart. Avoid strong opinions.
+health/2|The Last Beat|Have 1 heart. Blink carefully.
+health/3|Change of Heart|Have 1.5 hearts. Keep the change.
+health/4|Double Trouble|Have 2 hearts. Both are concerned.
+health/5|Critical Condition|Have 2.5 hearts. The doctor despawned.
+health/6|Heart to Heart|Have 3 hearts. One feels excluded.
+health/7|Odd Beat|Have 3.5 hearts. Something skipped.
+health/8|Cardiac Arrest|Have 4 hearts. Remain perfectly still.
+health/9|Minor Inconvenience|Have 4.5 hearts. Walk it off.
+health/10|Glass Half Dead|Have 5 hearts. Optimism is optional.
+health/11|Better Half|Have 5.5 hearts. Technically thriving.
+health/12|Healthy Majority|Have 6 hearts. Motion carried.
+health/13|Lucky Pulse|Have 6.5 hearts. Superstition deals no damage.
+health/14|Heartfelt Recovery|Have 7 hearts. Almost medically interesting.
+health/15|Mostly Alive|Have 7.5 hearts. Good enough for mining.
+health/16|Room to Fall|Have 8 hearts. Consider the stairs.
+health/17|Flesh Wound|Have 8.5 hearts. Barely worth mentioning.
+health/18|Missing Piece|Have 9 hearts. Check under the sofa.
+health/19|Close Enough|Have 9.5 hearts. One berry should suffice.
+health/20|In Full Swing|Have 10 hearts. Time to waste them.
+hunger/0|Empty Inside|Have 0 hunger points. Even gravel looks edible.
+hunger/1|Last Crumb|Have 1 hunger point. Savour the memory.
+hunger/2|Bone App�tit|Have 2 hunger points. Skeletons look delicious.
+hunger/3|Slim Pickings|Have 3 hunger points. Consult the compost bin.
+hunger/4|Emergency Rations|Have 4 hunger points. Where's that suspicious stew?
+hunger/5|Stomach Growls|Have 5 hunger points. That wasn't a zombie.
+hunger/6|Walk of Shame|Have 6 hunger points. Sprinting has resigned.
+hunger/7|Fast Food|Have 7 hunger points. Run towards lunch.
+hunger/8|Peckish Behaviour|Have 8 hunger points. Chickens are getting nervous.
+hunger/9|Food for Thought|Have 9 hunger points. Thoughts contain no calories.
+hunger/10|Half Baked|Have 10 hunger points. Finish cooking yourself.
+hunger/11|Light Lunch|Have 11 hunger points. Heavy dinner pending.
+hunger/12|Snack to Basics|Have 12 hunger points. Bread remains undefeated.
+hunger/13|Baker's Regret|Have 13 hunger points. Should've made more cookies.
+hunger/14|Room for Pudding|Have 14 hunger points. Allocate dessert storage.
+hunger/15|Square Meal|Have 15 hunger points. Everything here is square.
+hunger/16|Well Fed Up|Have 16 hunger points. Another potato? Really?
+hunger/17|Dinner Bell|Have 17 hunger points. Villagers heard that.
+hunger/18|Healing Cuisine|Have 18 hunger points. Let digestion handle repairs.
+hunger/19|Wafer Thin|Have 19 hunger points. Surely one more cookie.
+hunger/20|Stuffed to Bits|Have 20 hunger points. Mouth temporarily unavailable.
+armor/0|Birthday Suit|Have 0 armor points. Confidence is not enchantable.
+armor/1|A Token Gesture|Have 1 armor point. Protect something important.
+armor/2|Bare Minimum|Have 2 armor points. Slightly harder to chew.
+armor/3|Hide and Seek|Have 3 armor points. Preferably hide.
+armor/4|Safety-ish|Have 4 armor points. Read the small print.
+armor/5|Budget Protection|Have 5 armor points. Warranty excludes arrows.
+armor/6|Tough Customer|Have 6 armor points. Still accepts damage.
+armor/7|Chinks Included|Have 7 armor points. Ventilation comes standard.
+armor/8|Dress to Oppress|Have 8 armor points. Intimidate a silverfish.
+armor/9|Metal Appreciation|Have 9 armor points. Rust builds character.
+armor/10|Half a Tank|Have 10 armor points. Other half sold separately.
+armor/11|Extra Padding|Have 11 armor points. Hug a cactus responsibly.
+armor/12|Hard Wear|Have 12 armor points. Machine wash cold.
+armor/13|Unlucky Strike|Have 13 armor points. Try your luck, skeleton.
+armor/14|Personal Space|Have 14 armor points. Now with reinforced boundaries.
+armor/15|Iron Will|Have 15 armor points. The flesh remains negotiable.
+armor/16|Heavy Casual|Have 16 armor points. Business creeper attire.
+armor/17|Dent Resistant|Have 17 armor points. Dents sold as features.
+armor/18|Fortified Fashion|Have 18 armor points. Very little goes through.
+armor/19|Soft Spot|Have 19 armor points. Don't tell the skeletons.
+armor/20|Cover Story|Have 20 armor points. Still can't swim in lava.
+xp/0|No Experience|Reach level 0. Entry-level position requires experience.
+xp/1|Green Beginner|Reach level 1. Something finally clicked.
+xp/2|Learning Curve|Reach level 2. It's mostly uphill.
+xp/3|Orb Enthusiast|Reach level 3. Follow the bouncing dots.
+xp/4|Minor Expertise|Reach level 4. Qualified to identify dirt.
+xp/5|Getting Somewhere|Reach level 5. Coordinates would help.
+xp/6|Practical Magic|Reach level 6. Theory remains unavailable.
+xp/7|Lucky Learner|Reach level 7. Definitely skill.
+xp/8|Bright Spark|Reach level 8. Please stop glowing near mobs.
+xp/9|Cloud of Wisdom|Reach level 9. Forecast calls for orbs.
+xp/10|Decent Exposure|Reach level 10. Put that on your r�sum�.
+xp/11|Overqualified|Reach level 11. Dirt identification comes naturally.
+xp/12|Shelf Awareness|Reach level 12. Bookshelves seem important now.
+xp/13|Bad Omen Scholar|Reach level 13. Knowledge has consequences.
+xp/14|Book Smart|Reach level 14. Still punches trees.
+xp/15|Middle Management|Reach level 15. Delegate the mining to yourself.
+xp/16|Sweet Experience|Reach level 16. No cake was provided.
+xp/17|Orbital Mechanics|Reach level 17. Everything revolves around you.
+xp/18|Adult Education|Reach level 18. Legally responsible for creeper damage.
+xp/19|Almost Respectable|Reach level 19. Try wearing trousers.
+xp/20|Hindsight|Reach level 20. Should've brought a water bucket.
+xp/21|Coming of Mage|Reach level 21. Brew responsibly.
+xp/22|Double Vision|Reach level 22. Those creepers are both real.
+xp/23|Oddly Specific|Reach level 23. This was on the syllabus.
+xp/24|Around the Clock|Reach level 24. Sleep is extracurricular.
+xp/25|Quarter Master|Reach level 25. Three quarters remain hypothetical.
+xp/26|Alphabet Soup|Reach level 26. Still can't read enchanting tables.
+xp/27|Cubed Knowledge|Reach level 27. Finally, a sensible shape.
+xp/28|Nearly Enchanting|Reach level 28. The table remains unimpressed.
+xp/29|One Orb Away|Reach level 29. Probably several orbs, actually.
+xp/30|Table Manners|Reach level 30. Please pass the lapis.
+xp/31|Spare Change|Reach level 31. Keep something for the anvil.
+xp/32|Half a Stack|Reach level 32. Experience refuses to stack.
+xp/33|Senior Apprentice|Reach level 33. Still fetching the books.
+xp/34|Applied Wisdom|Reach level 34. Apply directly to pickaxe.
+xp/35|Higher Learning|Reach level 35. Try mining uphill.
+xp/36|Full Curriculum|Reach level 36. Every subject was mining.
+xp/37|Prime Candidate|Reach level 37. Indivisible by reasonable expectations.
+xp/38|Enlightened|Reach level 38. Torches are still recommended.
+xp/39|Anvil Anxiety|Reach level 39. Watch that repair bill.
+xp/40|Too Expensive!|Reach level 40. The anvil knows your budget.
+xp/41|Postgraduate|Reach level 41. Your thesis needs more lapis.
+xp/42|Universal Answer|Reach level 42. The question was about gravel.
+xp/43|Deep Thinker|Reach level 43. Bedrock ends the discussion.
+xp/44|Seasoned Miner|Reach level 44. Add salt to taste.
+xp/45|Orb Hoarder|Reach level 45. Green is a retirement plan.
+xp/46|Expert Opinion|Reach level 46. Digging down remains inadvisable.
+xp/47|Old School|Reach level 47. Back when coal gave nothing.
+xp/48|Master of None|Reach level 48. Jack has all the trades.
+xp/49|Perfectly Square|Reach level 49. The world approves.
+xp/50|Know It All|Reach level 50. Still checks the crafting book.
+slots/1|Travel Light|Occupy 1 slot. Make it a good one.
+slots/2|Pair of Pockets|Occupy 2 slots. One for each hand.
+slots/3|Third Wheel|Occupy 3 slots. Somebody brought gravel.
+slots/4|Pocket Square|Occupy 4 slots. Fashion meets storage.
+slots/5|Handful|Occupy 5 slots. Fingers sold separately.
+slots/6|Mixed Bag|Occupy 6 slots. Mostly different kinds of rock.
+slots/7|Lucky Dip|Occupy 7 slots. Pick a pocket.
+slots/8|Loose Change|Occupy 8 slots. None of it stacks.
+slots/9|Hotbar Potential|Occupy 9 slots. Enough for a quick getaway.
+slots/10|Extra Baggage|Occupy 10 slots. The hotbar has limits.
+slots/11|Pocket Lint|Occupy 11 slots. Where'd that string come from?
+slots/12|Dirty Dozen|Occupy 12 slots. Wash your inventory.
+slots/13|Unwanted Guest|Occupy 13 slots. Rotten flesh invited itself.
+slots/14|Carry On|Occupy 14 slots. No checked baggage required.
+slots/15|Packed Lunch|Occupy 15 slots. Somewhere in here is bread.
+slots/16|Short Stack|Occupy 16 slots. Ender pearls understand.
+slots/17|Odds and Ends|Occupy 17 slots. Mostly odds.
+slots/18|Half a Haul|Occupy 18 slots. Equally empty and full.
+slots/19|Over the Hill|Occupy 19 slots. Brought the hill with you.
+slots/20|Plenty of Room|Occupy 20 slots. Famous last words.
+slots/21|Collector's Edition|Occupy 21 slots. Every pebble is unique.
+slots/22|Pocket Dimension|Occupy 22 slots. Physics has left the server.
+slots/23|Just in Case|Occupy 23 slots. That poisonous potato seems essential.
+slots/24|Moving Day|Occupy 24 slots. Did you pack the furnace?
+slots/25|Clutter Club|Occupy 25 slots. Membership includes complimentary seeds.
+slots/26|Chest Pending|Occupy 26 slots. Start looking for wood.
+slots/27|Walking Chest|Occupy 27 slots. Hinges not included.
+slots/28|Overflowing Talent|Occupy 28 slots. Outgrown a single chest.
+slots/29|Burden of Proof|Occupy 29 slots. Evidence suggests a hoarding problem.
+slots/30|Heavy Pockets|Occupy 30 slots. Belt durability looking questionable.
+slots/31|Storage Crisis|Occupy 31 slots. Five vacancies, no interviews.
+slots/32|Packed Like Cod|Occupy 32 slots. Something smells fishy.
+slots/33|Tight Squeeze|Occupy 33 slots. Breathe in before looting.
+slots/34|Limited Space|Occupy 34 slots. Choose your next rocks wisely.
+slots/35|Final Vacancy|Occupy 35 slots. Applications close at pickup.
+slots/36|No Vacancy|Occupy 36 slots. Please leave items outside.
+biome/badlands|Bad to the Bone|Even the dirt has a criminal record.
+biome/bamboo_jungle|Canes and Able|Pandas run the local bamboo racket.
+biome/basalt_deltas|Basalt and Battery|The floor has anger issues.
+biome/beach|Shore Thing|The sand gets everywhere. Especially inventory.
+biome/birch_forest|Bark Code|Every tree comes with a receipt.
+biome/cherry_grove|Petal to the Metal|Nature left the confetti machine running.
+biome/cold_ocean|Chilly Reception|The cod gave me the cold shoulder.
+biome/crimson_forest|Seeing Red|Even the mushrooms look furious.
+biome/dark_forest|Shady Business|These trees are covering something up.
+biome/deep_cold_ocean|Cold Hard Depths|Rock bottom has a freezer section.
+biome/deep_dark|Sound Financial Advice|Silence is worth several diamonds.
+biome/deep_frozen_ocean|Iceberg Theory|Most of the problem is underwater.
+biome/deep_lukewarm_ocean|Mildly Concerning|Unremarkable temperatures. Remarkable drowning.
+biome/deep_ocean|Under Pressure|The seabed has crushing expectations.
+biome/desert|Dry Humour|The weather hasn't changed its joke.
+biome/dripstone_caves|Point Taken|The ceiling makes some sharp observations.
+biome/end_barrens|End of the Lawn|Nothing grows on you here.
+biome/end_highlands|High End Property|Great views. Terrible downstairs neighbours.
+biome/end_midlands|Middle of Nowhere|Nowhere has surprisingly distinct suburbs.
+biome/eroded_badlands|Weathering Heights|The landscape has seen better layers.
+biome/flower_forest|Pollen Around|Local bees enjoy excellent job security.
+biome/forest|Branch Office|Management is rooted in tradition.
+biome/frozen_ocean|Solid Water|The sea has hardened its position.
+biome/frozen_peaks|Peak Refrigeration|The summit keeps leftovers fresh.
+biome/frozen_river|Current Affairs|The current is currently unavailable.
+biome/grove|Spruce Yourself Up|The snow is deeper than advertised.
+biome/ice_spikes|Icicle Attraction|Winter got carried away with punctuation.
+biome/jagged_peaks|Rough Around the Alps|The mountain needs a nail file.
+biome/jungle|Vine Dining|Everything comes with complimentary string.
+biome/lukewarm_ocean|Room Temperature|The world's largest disappointing bath.
+biome/lush_caves|Underground Gardening|The basement has excellent natural decor.
+biome/mangrove_swamp|Root Canal|Even the trees need plumbing.
+biome/meadow|Pasture Bedtime|The sheep have already counted themselves.
+biome/mushroom_fields|Fungal Ownership|The cows have acquired tenants.
+biome/nether_wastes|Waste Management|Someone really should empty this dimension.
+biome/ocean|Water Feature|The planet appears to be leaking.
+biome/old_growth_birch_forest|Tall Tales|These trees exaggerate for a living.
+biome/old_growth_pine_taiga|Pining for the Past|The trees remember cheaper emeralds.
+biome/old_growth_spruce_taiga|Senior Timber|Respect your elders. Then craft planks.
+biome/pale_garden|Fifty Shades of Bark|The colour budget ran out.
+biome/plains|Plain and Simple|The terrain declined further comment.
+biome/river|Stream Service|No subscription. Plenty of buffering salmon.
+biome/savanna|Acacia Point|The trees lean into their work.
+biome/savanna_plateau|Table for Two|The landscape comes fully furnished.
+biome/small_end_islands|Floating Crumbs|Someone dropped the rest of the End.
+biome/snowy_beach|Cold Coast|Sunburn has been replaced by frostbite.
+biome/snowy_plains|Blank Canvas|The grass has entered witness protection.
+biome/snowy_slopes|Powder Room|The floor accepts unexpected guests.
+biome/snowy_taiga|Fir Below Zero|The trees are wearing little hats.
+biome/soul_sand_valley|Sole Survivor|The ground has unresolved personal issues.
+biome/sparse_jungle|Thinning Out|The jungle is experiencing staff shortages.
+biome/stony_peaks|Rock Bottom Above|Geology has reached new heights.
+biome/stony_shore|Pebble Beach|Bring a considerably thicker towel.
+biome/sulfur_caves|Smells Like Trouble|The eggs have been underground awhile.
+biome/sunflower_plains|Facing Facts|The entire field agrees on east.
+biome/swamp|Bog Standard|The water comes pre-seasoned.
+biome/taiga|Needle Exchange|The trees have plenty to spare.
+biome/the_end|Closing Remarks|The dragon would like a word.
+biome/warm_ocean|Reef Encounter|The coral has expensive taste.
+biome/warped_forest|Feeling Blue|Even the fungus looks confused.
+biome/windswept_forest|Blown Away|The leaves have travel plans.
+biome/windswept_gravelly_hills|Loose Foundations|The mountain is held together by optimism.
+biome/windswept_hills|Drafty Neighbourhood|The hills could use double glazing.
+biome/windswept_savanna|Bad Hair Day|The acacias woke up like this.
+biome/wooded_badlands|Outlaw Arborists|Even the trees took the high ground.
+kill/allay|Allay to Rest|That really wasn't the assigned item.
+kill/armadillo|That's a Wrap|The packaging offered limited protection.
+kill/axolotl|Axed a Lotl|Playing dead got surprisingly convincing.
+kill/bat|Quiet Please|The cave has lost its squeaker.
+kill/bee|Buzz Off|The hive is drafting a complaint.
+kill/blaze|Fired on the Spot|The position is open for ignition.
+kill/bogged|Mushroom for Error|That skeleton had questionable morels.
+kill/breeze|Wind Down|The forecast just became considerably calmer.
+kill/camel|Over the Hump|That was the last straw.
+kill/camel_husk|Double Deserted|Even the undead need a lift.
+kill/cat|Purrmanent Damage|Apparently the other lives were decorative.
+kill/cave_spider|Web of Lies|The mineshaft promised smaller problems.
+kill/chicken|Fowl Play|The feathers are purely circumstantial.
+kill/cod|Cod Rest Ye|Something fishy happened at sea.
+kill/copper_golem|Sorted for Good|The chest will have to wait.
+kill/cow|Ground Beef|The steaks were raised outdoors.
+kill/creaking|Timber Tantrum|The heart of the matter was wooden.
+kill/creeper|Short Fuse|An explosive personality meets poor timing.
+kill/dolphin|Finishing School|The swimming lessons ended abruptly.
+kill/donkey|Unstable Employment|Another pack animal made redundant.
+kill/drowned|Water Under the Bridge|Death didn't take the first time.
+kill/elder_guardian|Off His Perch|Mining fatigue has lost its manager.
+kill/ender_dragon|Dragon and Out|The egg inherits the entire island.
+kill/enderman|Personal Blockage|He took that rather personally.
+kill/endermite|Mite Be Gone|A small tear in pest control.
+kill/evoker|Spell Check|That last incantation contained a fatal typo.
+kill/fox|For Fox Sake|The chicken has withdrawn its statement.
+kill/frog|Croaked It|The pond observed a moment's ribbit.
+kill/ghast|Good Grief|The tears were entirely genuine.
+kill/glow_squid|Lights Out|The ocean lost its nightlight.
+kill/goat|Ramifications|The mountain has fewer collision hazards.
+kill/guardian|Eye for an Eye|The monument needs a new camera.
+kill/happy_ghast|Mood Swing|The atmosphere just got considerably heavier.
+kill/hoglin|Pork and Disorder|The Nether's bacon fought back.
+kill/horse|Neigh More|The stable has an opening.
+kill/husk|Dry Bones Pending|The desert has claimed another pedestrian.
+kill/iron_golem|Scrap Decision|Village security has been recycled.
+kill/llama|Spitting Image|The carpet survived the argument.
+kill/magma_cube|Hot and Bothered|The smaller problems are still molten.
+kill/mooshroom|Stew Late|The soup kitchen has closed.
+kill/mule|Hybrid Warfare|Neither parent is particularly pleased.
+kill/nautilus|Shell Shocked|The submarine came without a warranty.
+kill/ocelot|Spot Removal|The jungle misplaced a few dots.
+kill/panda|Unbearable Conduct|The bamboo buffet has fewer customers.
+kill/parched|Thirst Things First|Water would have been more helpful.
+kill/parrot|Dead Air|The impressions have finally stopped.
+kill/phantom|Rest Assured|Insomnia has lost its wings.
+kill/pig|Pork Chop|The carrot dangled for nothing.
+kill/piglin|Gold Digger Down|The exchange rate just collapsed.
+kill/piglin_brute|Brute Force Quit|The axe has left management.
+kill/pillager|Pillage Idiot|The crossbow came with poor instructions.
+kill/polar_bear|Ice to Meet You|The Arctic has one fewer rug.
+kill/pufferfish|Burst Your Bubble|The inflatable defence budget was wasted.
+kill/rabbit|Hare Today|The magician wants his deposit back.
+kill/ravager|Wrecking Crew Cut|Demolition services have been suspended.
+kill/salmon|Against the Current|The upstream commute ended early.
+kill/sheep|Baa-d Ending|Shears would have been sufficient.
+kill/shulker|Return to Sender|The parcel contained structural hostility.
+kill/silverfish|Bookworm Burial|The stairs were crawling with tenants.
+kill/skeleton|Bone Idle|No muscles. No hustle. No pulse.
+kill/skeleton_horse|Stable Condition|A second opinion suggests otherwise.
+kill/slime|Split Decision|The jury has multiplied.
+kill/sniffer|Scent Packing|The ancient nose knows no more.
+kill/snow_golem|Cold Blooded|The pumpkin has lost its snowman.
+kill/spider|Web Developer Fired|The site is no longer supported.
+kill/squid|Ink Spot|The ocean signed in black.
+kill/stray|Stray Bullet|The arrows have stopped chilling.
+kill/strider|Lava and Let Die|The ferry service has melted down.
+kill/sulfur_cube|Cube and Sulfur|Something about that smelled suspicious.
+kill/tadpole|Short of a Leap|The legs were still on order.
+kill/trader_llama|Spit and Run|The leads are now complimentary.
+kill/tropical_fish|Reef Refund|The aquarium has a vacancy.
+kill/turtle|Shell We Mourn|The beach has lost a commuter.
+kill/vex|Vexed to Death|The tiny sword was overcompensating.
+kill/villager|Hrrm Reduction|Local property values remain inexplicably high.
+kill/vindicator|Axe of Violence|Johnny has left the mansion.
+kill/wandering_trader|No Deal|Six emeralds was pushing it.
+kill/warden|Soundly Defeated|The silence is finally mutual.
+kill/witch|Brewtal Ending|The health potion arrived fashionably late.
+kill/wither|Wither or Not|Three heads couldn't agree on survival.
+kill/wither_skeleton|Skull Issue|The fortress has a staffing shortage.
+kill/wolf|Howl Could You|The bones were meant for friendship.
+kill/zoglin|Dead Meat Again|Some pork simply refuses to expire.
+kill/zombie|Rest in Pieces|The arms can come down now.
+kill/zombie_horse|Rein of Terror|The dead ride no longer.
+kill/zombie_nautilus|Depths of Despair|The undead fleet lost a vessel.
+kill/zombie_villager|Cure Not Found|The apple was right there.
+kill/zombified_piglin|Grave Missteak|The entire family has been notified.

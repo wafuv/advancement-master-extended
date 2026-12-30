@@ -1,0 +1,219 @@
+sneak|Sneak and Carry|Two hands full of plausible deniability.
+sprint|Run With Scissors|Neither hand is available for braking.
+swim|Freestyle Baggage|The lifeguard has several questions.
+burning|Hot Pockets|Everything you own is now preheated.
+flying|Excess Baggage|Elytra airlines charges per hand.
+underwater|Wet Inventory|Your valuables are now water features.
+overworld|Touch Grass Twice|One handful of reality was not enough.
+nether|Carry-On Inferno|Customs confiscated your water bucket.
+end|The Final Errand|You came all this way for two things.
+deep|Rock Bottom Retail|Even bedrock has a clearance section.
+high|Shelf Esteem|You can put both things on the moon.
+midnight|Graveyard Shift|The zombies brought their own lunch.
+thunder|Conduct Unbecoming|Excellent weather for holding metal.
+beacon|Beam Me Up|The pyramid is doing all the lifting.
+slime|Bounce Check|Your pockets have achieved low orbit.
+honey|Sticky Fingers|Getting here was considerably faster.
+tnt|Standing Ovation|One spark and the crowd goes vertical.
+ice|Slippery Assets|Your feet have resigned from steering.
+diamondblock|Liquid Assets|Nine diamonds and nowhere to sit.
+hay|Bale Out|The horses would like their bed back.
+soul_sand|Sole Collector|The floor has opinions about your pace.
+cactus|Prickly Situation|Both hands busy. Feet filing complaints.
+ancient_city|Quiet Quitting|Even your inventory needs to whisper.
+fortress|Bridge Too Charred|The local skeletons have grown taller.
+end_city|Shulker District|The elevators are actively hostile.
+stronghold|Portal Inspection|Twelve sockets. Somehow still no power.
+monument|Oceanfront Mortgage|The tenants have weaponized eye contact.
+mineshaft|Abandoned Payroll|The spiders are still on the clock.
+trial_chambers|Copper Court|The breeze has entered a not guilty plea.
+bastion_remnant|Hogwarts of Gold|The piglins demand a tuition ingot.
+speed|Fast and Furnished|Your legs have upgraded to piston speed.
+jump_boost|Spring Loaded|The ceiling has become a personal foe.
+regeneration|Health Refund|Your hearts are processing a return.
+poison|Green New Deal|Your last half heart is union protected.
+invisibility|Floating Evidence|Two objects have developed free will.
+night_vision|Carrot Cam|The caves forgot to turn the lights off.
+slow_falling|Gravity on Hold|Your landing is important to us.
+weakness|Noodle Arms|Even the chicken likes its chances.
+glowing|Public Inventory|Walls no longer respect your privacy.
+fire_resistance|Lava Casual|The lava is lovely this time of year.
+zombie|Dead Weight|Put the local groaner back on mute.
+skeleton|Bone Appetit|Return a skeleton to its component parts.
+spider|Web Developer|Terminate an eight-legged contractor.
+creeper|Fuse Denied|Cancel a demolition at the last hiss.
+enderman|Staring Contest|Win the argument without blinking.
+slimekill|Divide and Conquer|Congratulations. You made more slimes.
+husk|Dry Cleaning|Dust off a zombie that skipped sunscreen.
+drowned|Sink or Swim|Send a soggy corpse back to the seabed.
+blaze|Rod Recovery|Dismantle a very angry chandelier.
+magma_cube|Hot Jelly|Serve the Nether a spicy little square.
+witch|Brewtal Justice|Interrupt a very aggressive taste test.
+phantom|Sleep Aid|Beat insomnia with a sharp object.
+pillager|Pillage Cancelled|Revoke a crossbow license permanently.
+vindicator|Axe Retirement|Give the mansion staff a severance hit.
+cave_spider|Small Claims|Squash the reason mineshafts need HR.
+silverfish|Pest in Peace|Evict a tenant from a load-bearing wall.
+guardian|Eye for an Eye|Unplug the underwater laser pointer.
+bogged|Swamp Clearance|Compost a skeleton with a mushroom hat.
+stray|Cold Case Closed|Defrost a skeleton the violent way.
+warden|Sound Investment|Silence the loudest thing underground.
+job_lumberjack|Splinter Intern|Punch oak until the bark files a report.
+job_lumberjack|Log Clerk|Stack enough spruce to block out noon.
+job_lumberjack|Branch Manager|Supervise a suspiciously floating canopy.
+job_lumberjack|Timber Executive|Clear a jungle before the vines notice.
+job_lumberjack|Lord of the Rings|Count tree rings by removing the trees.
+job_miner|Pebble Apprentice|Trade daylight for a wooden pickaxe.
+job_miner|Cobble Goblin|Fill a chest with identical gray regrets.
+job_miner|Iron Regular|Graduate from stone to slightly less stone.
+job_miner|Diamond Inspector|Check beneath every gem for spicy soup.
+job_miner|Bedrock Pensioner|Retire where the pickaxe stops working.
+job_geologist|Rock Bottom Rookie|Discover that dirt is not a mineral.
+job_geologist|Granite Witness|Identify three shades of unwanted rock.
+job_geologist|Tuff Professor|Explain why this gray block is special.
+job_geologist|Geode Whisperer|Hear the crystals complain about mining.
+job_geologist|Gneiss Authority|Publish a paper on suspicious gravel.
+job_farmer|Seed Enthusiast|Punch grass until agriculture happens.
+job_farmer|Hoe Operator|Turn the lawn into organized mud.
+job_farmer|Wheat Accountant|Balance the books in units of bread.
+job_farmer|Pumpkin Baron|Put a face on the entire harvest.
+job_farmer|Crop Overlord|Make villagers fear a competitive market.
+job_rancher|Fence Trainee|Learn why gates need actual hinges.
+job_rancher|Wheat Wrangler|Lead six cows into one tiny square.
+job_rancher|Udder Manager|Convince a cow to cure your poison.
+job_rancher|Pasture Boss|Expand the herd beyond audible reason.
+job_rancher|Cattle Emperor|Own enough beef to lag the countryside.
+job_fisherman|Worm Consultant|Cast a string into the nearest puddle.
+job_fisherman|Cod Collector|Bring home a fish with zero enthusiasm.
+job_fisherman|Boot Angler|Complete half a set of soggy armor.
+job_fisherman|Treasure Trawler|Pull a library book out of a river.
+job_fisherman|Reel Legend|Outfish every cat in a three-biome area.
+job_blacksmith|Anvil Intern|Learn which end of the hammer is loud.
+job_blacksmith|Iron Presser|Flatten ore into wearable cookware.
+job_blacksmith|Blade Supervisor|Give every stick a dangerous promotion.
+job_blacksmith|Netherite Artisan|Charge one template and a small fortune.
+job_blacksmith|Forge Almighty|Make the anvil break before the sword.
+job_alchemist|Bottle Washer|Discover the ocean fits in three bottles.
+job_alchemist|Wart Apprentice|Put a Nether fungus in drinking water.
+job_alchemist|Potion Peddler|Sell suspicious liquids by the splash.
+job_alchemist|Brewmaster General|Make gunpowder a beverage ingredient.
+job_alchemist|Elixir Executive|Turn dragon breath into repeat business.
+job_librarian|Shelf Stocker|Arrange leather and paper into wisdom.
+job_librarian|Page Turner|Read until the enchanting table responds.
+job_librarian|Fine Collector|Demand emeralds for overdue Mending.
+job_librarian|Archive Wizard|Decode a sentence in floating squiggles.
+job_librarian|Dewey Overlord|Alphabetize every curse of binding.
+job_architect|Dirt Designer|Put a roof on four ambitious walls.
+job_architect|Stair Specialist|Discover the secret upside-down setting.
+job_architect|Roof Inspector|Add depth until the budget collapses.
+job_architect|Skyline Sculptor|Make scaffolding the local landmark.
+job_architect|Block Bauhaus|Build a palace nobody can navigate.
+job_electrician|Dust Distributor|Draw a red line and call it engineering.
+job_electrician|Lever Technician|Make a lamp obey the nearest wall.
+job_electrician|Repeater Repairman|Delay the problem by another four ticks.
+job_electrician|Circuit Surgeon|Fix a door by removing half the floor.
+job_electrician|Lord of the Lamps|Light a city with one enormous switch.
+job_engineer|Piston Apprentice|Teach a block to shove another block.
+job_engineer|Hopper Handler|Automate the relocation of one potato.
+job_engineer|Slime Mechanic|Glue a flying machine to the workshop.
+job_engineer|Factory Foreman|Replace manual labor with audible lag.
+job_engineer|Tick Titan|Make the entire server run at half speed.
+job_archaeologist|Dust Apprentice|Brush sand without making it ordinary.
+job_archaeologist|Sherd Hunter|Find a small fraction of a flowerpot.
+job_archaeologist|Ruin Inspector|Excavate the remains of a bad floor plan.
+job_archaeologist|Sniffer Scholar|Hatch a nose from an ancient omelette.
+job_archaeologist|Past Master|Reconstruct history one pot at a time.
+job_cartographer|Paper Tourist|Lose your bearings on a blank square.
+job_cartographer|Compass Carrier|Find home by pointing at somewhere else.
+job_cartographer|Map Expander|Spend eight paper to feel much smaller.
+job_cartographer|Border Inspector|Walk miles to color one stubborn pixel.
+job_cartographer|Atlas Executive|Hang the whole world in the hallway.
+job_merchant|Emerald Intern|Exchange an entire forest for green rocks.
+job_merchant|Trade Rookie|Discover the lucrative stick economy.
+job_merchant|Discount Dealer|Cure a customer for better margins.
+job_merchant|Market Mogul|Corner the pumpkin trade before lunch.
+job_merchant|Villager Capitalist|Turn one loud hmm into generational wealth.
+job_exterminator|Bug Swatter|Resolve a spider complaint with a shovel.
+job_exterminator|Rat Substitute|Remove silverfish from the guest room.
+job_exterminator|Spawner Inspector|Disable the local skeleton subscription.
+job_exterminator|Raid Remover|Clear the village of unsolicited salesmen.
+job_exterminator|Mob Eviction CEO|Make peaceful mode look redundant.
+job_beekeeper|Buzz Intern|Approach the hive with poor judgment.
+job_beekeeper|Smoke Supervisor|Explain campfire safety to angry insects.
+job_beekeeper|Wax Collector|Give copper a permanent youth treatment.
+job_beekeeper|Honey Executive|Bottle the entire output of six flowers.
+job_beekeeper|Queen Consultant|Run a sticky business with zero turnover.
+job_florist|Daisy Recruit|Pick something nice before the sheep do.
+job_florist|Tulip Trader|Turn a meadow into a color chart.
+job_florist|Bouquet Boss|Arrange flowers by suspicious stew effect.
+job_florist|Orchid Curator|Travel two swamps for the correct blue.
+job_florist|Petal Authority|Make the flower forest look underdressed.
+job_chef|Toast Trainee|Convince wheat to become breakfast.
+job_chef|Steak Specialist|Discover the culinary uses of fire.
+job_chef|Soup Supervisor|Serve mushrooms in reusable furniture.
+job_chef|Cake Commander|Spend three buckets on one dessert.
+job_chef|Golden Gourmet|Put eight gold ingots around an apple.
+job_pilot|Runway Rookie|Learn to land directly into a hillside.
+job_pilot|Glide Instructor|Turn falling into a respectable commute.
+job_pilot|Rocket Captain|Keep fireworks pointed away from lunch.
+job_pilot|Cloud Inspector|Check the weather from inside the weather.
+job_pilot|Elytra Elite|Make the Nether roof look like a runway.
+job_sailor|Paddle Apprentice|Turn five planks into a wet chair.
+job_sailor|Coastal Courier|Deliver a villager against all odds.
+job_sailor|Iceboat Skipper|Break the speed limit on a frozen river.
+job_sailor|Ocean Admiral|Park a fleet inside a single chest.
+job_sailor|Seven Seas Menace|Make a dolphin struggle to keep up.
+job_railway|Track Intern|Lay rails to somewhere mildly useful.
+job_railway|Cart Conductor|Issue a one-way ticket to a chicken.
+job_railway|Station Manager|Prevent cows from boarding the express.
+job_railway|Powered Rail Baron|Spend a fortune to avoid holding forward.
+job_railway|Minecart Magnate|Connect two villages and six wrong turns.
+job_fashion|Leather Rookie|Wear a cow with considerable confidence.
+job_fashion|Dye Designer|Make pink boots a survival necessity.
+job_fashion|Trim Tailor|Spend seven diamonds on a spare stencil.
+job_fashion|Runway Raider|Loot a bastion for the perfect accent.
+job_fashion|Couture Creeper|Make full netherite clash spectacularly.
+job_interior|Rug Recruit|Hide a lighting problem under carpet.
+job_interior|Chair Inventor|Put two signs on the sides of a stair.
+job_interior|Pot Placement Pro|Give a dead bush a luxury apartment.
+job_interior|Lighting Director|Replace every torch with expensive fruit.
+job_interior|Feng Shui Master|Rotate a trapdoor until the room works.
+job_pyrotechnician|Spark Intern|Put paper and gunpowder in close contact.
+job_pyrotechnician|Fuse Supervisor|Learn why the launch pad needs a roof.
+job_pyrotechnician|Star Specialist|Add a diamond for a brief sparkle.
+job_pyrotechnician|Blast Director|Choreograph explosions in sixteen colors.
+job_pyrotechnician|Sky Vandal|Make midnight visible from spawn.
+job_necromancer|Bone Recruit|Start a collection of former employees.
+job_necromancer|Graveyard Clerk|Organize the undead by helmet quality.
+job_necromancer|Soul Accountant|Balance three skulls on four soul sand.
+job_necromancer|Wither Whisperer|Summon a boss with no indoor manners.
+job_necromancer|Lich Executive|Convert workplace casualties into beacons.
+job_unemployed|Free Agent|Watch a furnace do all the real work.
+job_unemployed|Break Specialist|Take a nap after moving one chest.
+job_unemployed|Shift Dodger|Spend a full day rotating a composter.
+job_unemployed|Leisure Director|Delegate the harvest to a nearby villager.
+job_unemployed|Retired at Spawn|Achieve financial freedom with dirt.
+bonus|Wrong Neighborhood|Ride a strider through a snowy village.
+bonus|Formal Apology|Wear a pumpkin to an enderman funeral.
+bonus|Deep Sea Delivery|Eat a cake inside an ocean monument.
+bonus|Tuesday in Hell|Milk a cow inside a Nether fortress.
+bonus|Peak Cuisine|Eat a dried kelp at build height.
+bonus|Local Celebrity|Ring a village bell while glowing at noon.
+bonus|Hot Tub Inspector|Drink fire resistance while sitting in lava.
+bonus|Air Mail|Shoot a phantom while gliding upside down.
+bonus|Frosted Breakfast|Eat pumpkin pie on blue ice at sunrise.
+bonus|Very Small Army|Lead seven chickens into a stronghold.
+bonus|The Last Carrot|Breed two pigs inside an End city.
+bonus|Silent Disco|Play a music disc inside an ancient city.
+bonus|Budget Lighthouse|Place a sea pickle atop a woodland mansion.
+bonus|Cold Storage|Put a pufferfish in a chest on an iceberg.
+bonus|Reverse Aquarium|Ride a boat across the top of a monument.
+bonus|Gold Rush Hour|Wear gold boots on a pig in a bastion.
+bonus|Emergency Exit|Throw an ender pearl through a waterfall.
+bonus|Personal Space|Name a silverfish and put it in a boat.
+bonus|Haunted Laundry|Wash dyed armor in a swamp at midnight.
+bonus|Soggy Scholarship|Enchant a fishing rod during a thunderstorm.
+bonus|Unfair Advantage|Kill a blaze with snowballs while invisible.
+bonus|Luxury Landing|Fall 100 blocks onto a single hay bale.
+bonus|Portable Sunrise|Hold two sunflowers in the End at midnight.
+bonus|Customer Service|Cure a zombie villager inside a mineshaft.

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+generator/data/** -text
+*.bin binary
+*.png binary

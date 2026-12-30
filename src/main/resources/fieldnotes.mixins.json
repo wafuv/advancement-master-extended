@@ -1,0 +1,24 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.fieldnotes.mixin",
+  "mixins": [
+    "Packs"
+  ],
+  "client": [
+    "Pixels",
+    "Bindings",
+    "Home",
+    "Replace",
+    "Toasts",
+    "ToastLayout",
+    "ClientTick",
+    "Notifications",
+    "CreateRaceWorld",
+    "RaceProgress",
+    "RaceBossOffset"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

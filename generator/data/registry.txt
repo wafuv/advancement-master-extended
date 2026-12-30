@@ -1,0 +1,2997 @@
+I|air|Air|0
+I|stone|Stone|0
+I|granite|Granite|0
+I|polished_granite|Polished Granite|0
+I|diorite|Diorite|0
+I|polished_diorite|Polished Diorite|0
+I|andesite|Andesite|0
+I|polished_andesite|Polished Andesite|0
+I|deepslate|Deepslate|0
+I|cobbled_deepslate|Cobbled Deepslate|0
+I|polished_deepslate|Polished Deepslate|0
+I|calcite|Calcite|0
+I|calcite_pillar|Calcite Pillar|0
+I|calcite_slab|Calcite Slab|0
+I|calcite_stairs|Calcite Stairs|0
+I|calcite_wall|Calcite Wall|0
+I|polished_calcite|Polished Calcite|0
+I|polished_calcite_slab|Polished Calcite Slab|0
+I|polished_calcite_stairs|Polished Calcite Stairs|0
+I|polished_calcite_wall|Polished Calcite Wall|0
+I|polished_calcite_bricks|Polished Calcite Bricks|0
+I|polished_calcite_brick_slab|Polished Calcite Brick Slab|0
+I|polished_calcite_brick_stairs|Polished Calcite Brick Stairs|0
+I|polished_calcite_brick_wall|Polished Calcite Brick Wall|0
+I|tuff|Tuff|0
+I|tuff_slab|Tuff Slab|0
+I|tuff_stairs|Tuff Stairs|0
+I|tuff_wall|Tuff Wall|0
+I|chiseled_tuff|Chiseled Tuff|0
+I|polished_tuff|Polished Tuff|0
+I|polished_tuff_slab|Polished Tuff Slab|0
+I|polished_tuff_stairs|Polished Tuff Stairs|0
+I|polished_tuff_wall|Polished Tuff Wall|0
+I|tuff_bricks|Tuff Bricks|0
+I|tuff_brick_slab|Tuff Brick Slab|0
+I|tuff_brick_stairs|Tuff Brick Stairs|0
+I|tuff_brick_wall|Tuff Brick Wall|0
+I|chiseled_tuff_bricks|Chiseled Tuff Bricks|0
+I|sulfur|Sulfur|0
+I|potent_sulfur|Potent Sulfur|0
+I|sulfur_slab|Sulfur Slab|0
+I|sulfur_stairs|Sulfur Stairs|0
+I|sulfur_wall|Sulfur Wall|0
+I|polished_sulfur|Polished Sulfur|0
+I|polished_sulfur_slab|Polished Sulfur Slab|0
+I|polished_sulfur_stairs|Polished Sulfur Stairs|0
+I|polished_sulfur_wall|Polished Sulfur Wall|0
+I|sulfur_bricks|Sulfur Bricks|0
+I|sulfur_brick_slab|Sulfur Brick Slab|0
+I|sulfur_brick_stairs|Sulfur Brick Stairs|0
+I|sulfur_brick_wall|Sulfur Brick Wall|0
+I|chiseled_sulfur|Chiseled Sulfur|0
+I|cinnabar|Cinnabar|0
+I|cinnabar_slab|Cinnabar Slab|0
+I|cinnabar_stairs|Cinnabar Stairs|0
+I|cinnabar_wall|Cinnabar Wall|0
+I|polished_cinnabar|Polished Cinnabar|0
+I|polished_cinnabar_slab|Polished Cinnabar Slab|0
+I|polished_cinnabar_stairs|Polished Cinnabar Stairs|0
+I|polished_cinnabar_wall|Polished Cinnabar Wall|0
+I|cinnabar_bricks|Cinnabar Bricks|0
+I|cinnabar_brick_slab|Cinnabar Brick Slab|0
+I|cinnabar_brick_stairs|Cinnabar Brick Stairs|0
+I|cinnabar_brick_wall|Cinnabar Brick Wall|0
+I|chiseled_cinnabar|Chiseled Cinnabar|0
+I|dripstone_block|Dripstone Block|0
+I|grass_block|Grass Block|0
+I|dirt|Dirt|0
+I|coarse_dirt|Coarse Dirt|0
+I|podzol|Podzol|0
+I|rooted_dirt|Rooted Dirt|0
+I|mud|Mud|0
+I|crimson_nylium|Crimson Nylium|0
+I|warped_nylium|Warped Nylium|0
+I|cobblestone|Cobblestone|0
+I|oak_planks|Oak Planks|0
+I|spruce_planks|Spruce Planks|0
+I|birch_planks|Birch Planks|0
+I|jungle_planks|Jungle Planks|0
+I|acacia_planks|Acacia Planks|0
+I|cherry_planks|Cherry Planks|0
+I|dark_oak_planks|Dark Oak Planks|0
+I|pale_oak_planks|Pale Oak Planks|0
+I|mangrove_planks|Mangrove Planks|0
+I|poplar_planks|Poplar Planks|0
+I|bamboo_planks|Bamboo Planks|0
+I|crimson_planks|Crimson Planks|0
+I|warped_planks|Warped Planks|0
+I|bamboo_mosaic|Bamboo Mosaic|0
+I|oak_sapling|Oak Sapling|0
+I|spruce_sapling|Spruce Sapling|0
+I|birch_sapling|Birch Sapling|0
+I|jungle_sapling|Jungle Sapling|0
+I|acacia_sapling|Acacia Sapling|0
+I|cherry_sapling|Cherry Sapling|0
+I|dark_oak_sapling|Dark Oak Sapling|0
+I|pale_oak_sapling|Pale Oak Sapling|0
+I|mangrove_propagule|Mangrove Propagule|0
+I|poplar_sapling|Poplar Sapling|0
+I|bedrock|Bedrock|0
+I|sand|Sand|0
+I|suspicious_sand|Suspicious Sand|0
+I|suspicious_gravel|Suspicious Gravel|0
+I|red_sand|Red Sand|0
+I|gravel|Gravel|0
+I|coal_ore|Coal Ore|0
+I|deepslate_coal_ore|Deepslate Coal Ore|0
+I|iron_ore|Iron Ore|0
+I|deepslate_iron_ore|Deepslate Iron Ore|0
+I|copper_ore|Copper Ore|0
+I|deepslate_copper_ore|Deepslate Copper Ore|0
+I|gold_ore|Gold Ore|0
+I|deepslate_gold_ore|Deepslate Gold Ore|0
+I|redstone_ore|Redstone Ore|0
+I|deepslate_redstone_ore|Deepslate Redstone Ore|0
+I|emerald_ore|Emerald Ore|0
+I|deepslate_emerald_ore|Deepslate Emerald Ore|0
+I|lapis_ore|Lapis Lazuli Ore|0
+I|deepslate_lapis_ore|Deepslate Lapis Lazuli Ore|0
+I|diamond_ore|Diamond Ore|0
+I|deepslate_diamond_ore|Deepslate Diamond Ore|0
+I|nether_gold_ore|Nether Gold Ore|0
+I|nether_quartz_ore|Nether Quartz Ore|0
+I|ancient_debris|Ancient Debris|0
+I|coal_block|Block of Coal|0
+I|raw_iron_block|Block of Raw Iron|0
+I|raw_copper_block|Block of Raw Copper|0
+I|raw_gold_block|Block of Raw Gold|0
+I|heavy_core|Heavy Core|0
+I|amethyst_block|Block of Amethyst|0
+I|budding_amethyst|Budding Amethyst|0
+I|iron_block|Block of Iron|0
+I|copper_block|Block of Copper|0
+I|exposed_copper|Exposed Copper|0
+I|weathered_copper|Weathered Copper|0
+I|oxidized_copper|Oxidized Copper|0
+I|waxed_copper_block|Waxed Block of Copper|0
+I|waxed_exposed_copper|Waxed Exposed Copper|0
+I|waxed_weathered_copper|Waxed Weathered Copper|0
+I|waxed_oxidized_copper|Waxed Oxidized Copper|0
+I|gold_block|Block of Gold|0
+I|diamond_block|Block of Diamond|0
+I|netherite_block|Block of Netherite|0
+I|chiseled_copper|Chiseled Copper|0
+I|exposed_chiseled_copper|Exposed Chiseled Copper|0
+I|weathered_chiseled_copper|Weathered Chiseled Copper|0
+I|oxidized_chiseled_copper|Oxidized Chiseled Copper|0
+I|waxed_chiseled_copper|Waxed Chiseled Copper|0
+I|waxed_exposed_chiseled_copper|Waxed Exposed Chiseled Copper|0
+I|waxed_weathered_chiseled_copper|Waxed Weathered Chiseled Copper|0
+I|waxed_oxidized_chiseled_copper|Waxed Oxidized Chiseled Copper|0
+I|cut_copper|Cut Copper|0
+I|exposed_cut_copper|Exposed Cut Copper|0
+I|weathered_cut_copper|Weathered Cut Copper|0
+I|oxidized_cut_copper|Oxidized Cut Copper|0
+I|waxed_cut_copper|Waxed Cut Copper|0
+I|waxed_exposed_cut_copper|Waxed Exposed Cut Copper|0
+I|waxed_weathered_cut_copper|Waxed Weathered Cut Copper|0
+I|waxed_oxidized_cut_copper|Waxed Oxidized Cut Copper|0
+I|cut_copper_stairs|Cut Copper Stairs|0
+I|exposed_cut_copper_stairs|Exposed Cut Copper Stairs|0
+I|weathered_cut_copper_stairs|Weathered Cut Copper Stairs|0
+I|oxidized_cut_copper_stairs|Oxidized Cut Copper Stairs|0
+I|waxed_cut_copper_stairs|Waxed Cut Copper Stairs|0
+I|waxed_exposed_cut_copper_stairs|Waxed Exposed Cut Copper Stairs|0
+I|waxed_weathered_cut_copper_stairs|Waxed Weathered Cut Copper Stairs|0
+I|waxed_oxidized_cut_copper_stairs|Waxed Oxidized Cut Copper Stairs|0
+I|cut_copper_slab|Cut Copper Slab|0
+I|exposed_cut_copper_slab|Exposed Cut Copper Slab|0
+I|weathered_cut_copper_slab|Weathered Cut Copper Slab|0
+I|oxidized_cut_copper_slab|Oxidized Cut Copper Slab|0
+I|waxed_cut_copper_slab|Waxed Cut Copper Slab|0
+I|waxed_exposed_cut_copper_slab|Waxed Exposed Cut Copper Slab|0
+I|waxed_weathered_cut_copper_slab|Waxed Weathered Cut Copper Slab|0
+I|waxed_oxidized_cut_copper_slab|Waxed Oxidized Cut Copper Slab|0
+I|oak_log|Oak Log|0
+I|spruce_log|Spruce Log|0
+I|birch_log|Birch Log|0
+I|jungle_log|Jungle Log|0
+I|acacia_log|Acacia Log|0
+I|cherry_log|Cherry Log|0
+I|pale_oak_log|Pale Oak Log|0
+I|dark_oak_log|Dark Oak Log|0
+I|mangrove_log|Mangrove Log|0
+I|poplar_log|Poplar Log|0
+I|mangrove_roots|Mangrove Roots|0
+I|muddy_mangrove_roots|Muddy Mangrove Roots|0
+I|crimson_stem|Crimson Stem|0
+I|warped_stem|Warped Stem|0
+I|bamboo_block|Block of Bamboo|0
+I|stripped_oak_log|Stripped Oak Log|0
+I|stripped_spruce_log|Stripped Spruce Log|0
+I|stripped_birch_log|Stripped Birch Log|0
+I|stripped_jungle_log|Stripped Jungle Log|0
+I|stripped_acacia_log|Stripped Acacia Log|0
+I|stripped_cherry_log|Stripped Cherry Log|0
+I|stripped_dark_oak_log|Stripped Dark Oak Log|0
+I|stripped_pale_oak_log|Stripped Pale Oak Log|0
+I|stripped_mangrove_log|Stripped Mangrove Log|0
+I|stripped_poplar_log|Stripped Poplar Log|0
+I|stripped_crimson_stem|Stripped Crimson Stem|0
+I|stripped_warped_stem|Stripped Warped Stem|0
+I|stripped_oak_wood|Stripped Oak Wood|0
+I|stripped_spruce_wood|Stripped Spruce Wood|0
+I|stripped_birch_wood|Stripped Birch Wood|0
+I|stripped_jungle_wood|Stripped Jungle Wood|0
+I|stripped_acacia_wood|Stripped Acacia Wood|0
+I|stripped_cherry_wood|Stripped Cherry Wood|0
+I|stripped_dark_oak_wood|Stripped Dark Oak Wood|0
+I|stripped_pale_oak_wood|Stripped Pale Oak Wood|0
+I|stripped_mangrove_wood|Stripped Mangrove Wood|0
+I|stripped_poplar_wood|Stripped Poplar Wood|0
+I|stripped_crimson_hyphae|Stripped Crimson Hyphae|0
+I|stripped_warped_hyphae|Stripped Warped Hyphae|0
+I|stripped_bamboo_block|Block of Stripped Bamboo|0
+I|oak_wood|Oak Wood|0
+I|spruce_wood|Spruce Wood|0
+I|birch_wood|Birch Wood|0
+I|jungle_wood|Jungle Wood|0
+I|acacia_wood|Acacia Wood|0
+I|cherry_wood|Cherry Wood|0
+I|pale_oak_wood|Pale Oak Wood|0
+I|dark_oak_wood|Dark Oak Wood|0
+I|mangrove_wood|Mangrove Wood|0
+I|poplar_wood|Poplar Wood|0
+I|crimson_hyphae|Crimson Hyphae|0
+I|warped_hyphae|Warped Hyphae|0
+I|oak_leaves|Oak Leaves|0
+I|spruce_leaves|Spruce Leaves|0
+I|birch_leaves|Birch Leaves|0
+I|jungle_leaves|Jungle Leaves|0
+I|acacia_leaves|Acacia Leaves|0
+I|cherry_leaves|Cherry Leaves|0
+I|dark_oak_leaves|Dark Oak Leaves|0
+I|pale_oak_leaves|Pale Oak Leaves|0
+I|mangrove_leaves|Mangrove Leaves|0
+I|red_poplar_leaves|Red Poplar Leaves|0
+I|orange_poplar_leaves|Orange Poplar Leaves|0
+I|yellow_poplar_leaves|Yellow Poplar Leaves|0
+I|azalea_leaves|Azalea Leaves|0
+I|flowering_azalea_leaves|Flowering Azalea Leaves|0
+I|sponge|Sponge|0
+I|wet_sponge|Wet Sponge|0
+I|glass|Glass|0
+I|tinted_glass|Tinted Glass|0
+I|lapis_block|Block of Lapis Lazuli|0
+I|sandstone|Sandstone|0
+I|chiseled_sandstone|Chiseled Sandstone|0
+I|cut_sandstone|Cut Sandstone|0
+I|cobweb|Cobweb|0
+I|short_grass|Short Grass|0
+I|fern|Fern|0
+I|bush|Bush|0
+I|red_shrub|Red Shrub|0
+I|azalea|Azalea|0
+I|flowering_azalea|Flowering Azalea|0
+I|dead_bush|Dead Bush|0
+I|firefly_bush|Firefly Bush|0
+I|short_dry_grass|Short Dry Grass|0
+I|tall_dry_grass|Tall Dry Grass|0
+I|seagrass|Seagrass|0
+I|sea_pickle|Sea Pickle|0
+I|white_wool|White Wool|0
+I|orange_wool|Orange Wool|0
+I|magenta_wool|Magenta Wool|0
+I|light_blue_wool|Light Blue Wool|0
+I|yellow_wool|Yellow Wool|0
+I|lime_wool|Lime Wool|0
+I|pink_wool|Pink Wool|0
+I|gray_wool|Gray Wool|0
+I|light_gray_wool|Light Gray Wool|0
+I|cyan_wool|Cyan Wool|0
+I|purple_wool|Purple Wool|0
+I|blue_wool|Blue Wool|0
+I|brown_wool|Brown Wool|0
+I|green_wool|Green Wool|0
+I|red_wool|Red Wool|0
+I|black_wool|Black Wool|0
+I|white_wool_stairs|White Wool Stairs|0
+I|orange_wool_stairs|Orange Wool Stairs|0
+I|magenta_wool_stairs|Magenta Wool Stairs|0
+I|light_blue_wool_stairs|Light Blue Wool Stairs|0
+I|yellow_wool_stairs|Yellow Wool Stairs|0
+I|lime_wool_stairs|Lime Wool Stairs|0
+I|pink_wool_stairs|Pink Wool Stairs|0
+I|gray_wool_stairs|Gray Wool Stairs|0
+I|light_gray_wool_stairs|Light Gray Wool Stairs|0
+I|cyan_wool_stairs|Cyan Wool Stairs|0
+I|purple_wool_stairs|Purple Wool Stairs|0
+I|blue_wool_stairs|Blue Wool Stairs|0
+I|brown_wool_stairs|Brown Wool Stairs|0
+I|green_wool_stairs|Green Wool Stairs|0
+I|red_wool_stairs|Red Wool Stairs|0
+I|black_wool_stairs|Black Wool Stairs|0
+I|white_wool_slab|White Wool Slab|0
+I|orange_wool_slab|Orange Wool Slab|0
+I|magenta_wool_slab|Magenta Wool Slab|0
+I|light_blue_wool_slab|Light Blue Wool Slab|0
+I|yellow_wool_slab|Yellow Wool Slab|0
+I|lime_wool_slab|Lime Wool Slab|0
+I|pink_wool_slab|Pink Wool Slab|0
+I|gray_wool_slab|Gray Wool Slab|0
+I|light_gray_wool_slab|Light Gray Wool Slab|0
+I|cyan_wool_slab|Cyan Wool Slab|0
+I|purple_wool_slab|Purple Wool Slab|0
+I|blue_wool_slab|Blue Wool Slab|0
+I|brown_wool_slab|Brown Wool Slab|0
+I|green_wool_slab|Green Wool Slab|0
+I|red_wool_slab|Red Wool Slab|0
+I|black_wool_slab|Black Wool Slab|0
+I|dandelion|Dandelion|0
+I|golden_dandelion|Golden Dandelion|0
+I|open_eyeblossom|Open Eyeblossom|0
+I|closed_eyeblossom|Closed Eyeblossom|0
+I|poppy|Poppy|0
+I|blue_orchid|Blue Orchid|0
+I|allium|Allium|0
+I|azure_bluet|Azure Bluet|0
+I|red_tulip|Red Tulip|0
+I|orange_tulip|Orange Tulip|0
+I|white_tulip|White Tulip|0
+I|pink_tulip|Pink Tulip|0
+I|oxeye_daisy|Oxeye Daisy|0
+I|cornflower|Cornflower|0
+I|lily_of_the_valley|Lily of the Valley|0
+I|wither_rose|Wither Rose|0
+I|torchflower|Torchflower|0
+I|pitcher_plant|Pitcher Plant|0
+I|spore_blossom|Spore Blossom|0
+I|brown_mushroom|Brown Mushroom|0
+I|red_mushroom|Red Mushroom|0
+I|shelf_mushroom|Shelf Mushroom|0
+I|crimson_fungus|Crimson Fungus|0
+I|warped_fungus|Warped Fungus|0
+I|crimson_roots|Crimson Roots|0
+I|warped_roots|Warped Roots|0
+I|nether_sprouts|Nether Sprouts|0
+I|weeping_vines|Weeping Vines|0
+I|twisting_vines|Twisting Vines|0
+I|sugar_cane|Sugar Cane|0
+I|kelp|Kelp|0
+I|pink_petals|Pink Petals|0
+I|wildflowers|Wildflowers|0
+I|leaf_litter|Leaf Litter|0
+I|moss_carpet|Moss Carpet|0
+I|moss_block|Moss Block|0
+I|pale_moss_carpet|Pale Moss Carpet|0
+I|pale_hanging_moss|Pale Hanging Moss|0
+I|pale_moss_block|Pale Moss Block|0
+I|hanging_roots|Hanging Roots|0
+I|big_dripleaf|Big Dripleaf|0
+I|small_dripleaf|Small Dripleaf|0
+I|bamboo|Bamboo|0
+I|oak_slab|Oak Slab|0
+I|spruce_slab|Spruce Slab|0
+I|birch_slab|Birch Slab|0
+I|jungle_slab|Jungle Slab|0
+I|acacia_slab|Acacia Slab|0
+I|cherry_slab|Cherry Slab|0
+I|dark_oak_slab|Dark Oak Slab|0
+I|pale_oak_slab|Pale Oak Slab|0
+I|mangrove_slab|Mangrove Slab|0
+I|poplar_slab|Poplar Slab|0
+I|bamboo_slab|Bamboo Slab|0
+I|bamboo_mosaic_slab|Bamboo Mosaic Slab|0
+I|crimson_slab|Crimson Slab|0
+I|warped_slab|Warped Slab|0
+I|stone_slab|Stone Slab|0
+I|smooth_stone_slab|Smooth Stone Slab|0
+I|sandstone_slab|Sandstone Slab|0
+I|cut_sandstone_slab|Cut Sandstone Slab|0
+I|petrified_oak_slab|Petrified Oak Slab|0
+I|cobblestone_slab|Cobblestone Slab|0
+I|brick_slab|Brick Slab|0
+I|stone_brick_slab|Stone Brick Slab|0
+I|mud_brick_slab|Mud Brick Slab|0
+I|nether_brick_slab|Nether Brick Slab|0
+I|quartz_slab|Quartz Slab|0
+I|red_sandstone_slab|Red Sandstone Slab|0
+I|cut_red_sandstone_slab|Cut Red Sandstone Slab|0
+I|purpur_slab|Purpur Slab|0
+I|prismarine_slab|Prismarine Slab|0
+I|prismarine_brick_slab|Prismarine Brick Slab|0
+I|dark_prismarine_slab|Dark Prismarine Slab|0
+I|smooth_quartz|Smooth Quartz Block|0
+I|smooth_red_sandstone|Smooth Red Sandstone|0
+I|smooth_sandstone|Smooth Sandstone|0
+I|smooth_stone|Smooth Stone|0
+I|bricks|Bricks|0
+I|acacia_shelf|Acacia Shelf|0
+I|bamboo_shelf|Bamboo Shelf|0
+I|birch_shelf|Birch Shelf|0
+I|cherry_shelf|Cherry Shelf|0
+I|crimson_shelf|Crimson Shelf|0
+I|dark_oak_shelf|Dark Oak Shelf|0
+I|jungle_shelf|Jungle Shelf|0
+I|mangrove_shelf|Mangrove Shelf|0
+I|poplar_shelf|Poplar Shelf|0
+I|oak_shelf|Oak Shelf|0
+I|pale_oak_shelf|Pale Oak Shelf|0
+I|spruce_shelf|Spruce Shelf|0
+I|warped_shelf|Warped Shelf|0
+I|bookshelf|Bookshelf|0
+I|chiseled_bookshelf|Chiseled Bookshelf|0
+I|decorated_pot|Decorated Pot|0
+I|mossy_cobblestone|Mossy Cobblestone|0
+I|obsidian|Obsidian|0
+I|torch|Torch|0
+I|end_rod|End Rod|0
+I|chorus_plant|Chorus Plant|0
+I|chorus_flower|Chorus Flower|0
+I|purpur_block|Purpur Block|0
+I|purpur_pillar|Purpur Pillar|0
+I|purpur_stairs|Purpur Stairs|0
+I|spawner|Monster Spawner|0
+I|creaking_heart|Creaking Heart|0
+I|chest|Chest|0
+I|crafting_table|Crafting Table|0
+I|farmland|Farmland|0
+I|furnace|Furnace|0
+I|ladder|Ladder|0
+I|cobblestone_stairs|Cobblestone Stairs|0
+I|snow|Snow|0
+I|ice|Ice|0
+I|snow_block|Snow Block|0
+I|snow_bricks|Snow Bricks|0
+I|snow_brick_stairs|Snow Brick Stairs|0
+I|snow_brick_slab|Snow Brick Slab|0
+I|snow_brick_wall|Snow Brick Wall|0
+I|cactus|Cactus|0
+I|cactus_flower|Cactus Flower|0
+I|clay|Clay|0
+I|jukebox|Jukebox|0
+I|oak_fence|Oak Fence|0
+I|spruce_fence|Spruce Fence|0
+I|birch_fence|Birch Fence|0
+I|jungle_fence|Jungle Fence|0
+I|acacia_fence|Acacia Fence|0
+I|cherry_fence|Cherry Fence|0
+I|dark_oak_fence|Dark Oak Fence|0
+I|pale_oak_fence|Pale Oak Fence|0
+I|mangrove_fence|Mangrove Fence|0
+I|poplar_fence|Poplar Fence|0
+I|bamboo_fence|Bamboo Fence|0
+I|crimson_fence|Crimson Fence|0
+I|warped_fence|Warped Fence|0
+I|pumpkin|Pumpkin|0
+I|carved_pumpkin|Carved Pumpkin|0
+I|jack_o_lantern|Jack o'Lantern|0
+I|netherrack|Netherrack|0
+I|soul_sand|Soul Sand|0
+I|soul_soil|Soul Soil|0
+I|basalt|Basalt|0
+I|polished_basalt|Polished Basalt|0
+I|smooth_basalt|Smooth Basalt|0
+I|soul_torch|Soul Torch|0
+I|copper_torch|Copper Torch|0
+I|glowstone|Glowstone|0
+I|infested_stone|Infested Stone|0
+I|infested_cobblestone|Infested Cobblestone|0
+I|infested_stone_bricks|Infested Stone Bricks|0
+I|infested_mossy_stone_bricks|Infested Mossy Stone Bricks|0
+I|infested_cracked_stone_bricks|Infested Cracked Stone Bricks|0
+I|infested_chiseled_stone_bricks|Infested Chiseled Stone Bricks|0
+I|infested_deepslate|Infested Deepslate|0
+I|stone_bricks|Stone Bricks|0
+I|mossy_stone_bricks|Mossy Stone Bricks|0
+I|cracked_stone_bricks|Cracked Stone Bricks|0
+I|chiseled_stone_bricks|Chiseled Stone Bricks|0
+I|packed_mud|Packed Mud|0
+I|mud_bricks|Mud Bricks|0
+I|deepslate_bricks|Deepslate Bricks|0
+I|cracked_deepslate_bricks|Cracked Deepslate Bricks|0
+I|deepslate_tiles|Deepslate Tiles|0
+I|cracked_deepslate_tiles|Cracked Deepslate Tiles|0
+I|chiseled_deepslate|Chiseled Deepslate|0
+I|reinforced_deepslate|Reinforced Deepslate|0
+I|brown_mushroom_block|Brown Mushroom Block|0
+I|red_mushroom_block|Red Mushroom Block|0
+I|mushroom_stem|Mushroom Stem|0
+I|iron_bars|Iron Bars|0
+I|copper_bars|Copper Bars|0
+I|exposed_copper_bars|Exposed Copper Bars|0
+I|weathered_copper_bars|Weathered Copper Bars|0
+I|oxidized_copper_bars|Oxidized Copper Bars|0
+I|waxed_copper_bars|Waxed Copper Bars|0
+I|waxed_exposed_copper_bars|Waxed Exposed Copper Bars|0
+I|waxed_weathered_copper_bars|Waxed Weathered Copper Bars|0
+I|waxed_oxidized_copper_bars|Waxed Oxidized Copper Bars|0
+I|iron_chain|Iron Chain|0
+I|copper_chain|Copper Chain|0
+I|exposed_copper_chain|Exposed Copper Chain|0
+I|weathered_copper_chain|Weathered Copper Chain|0
+I|oxidized_copper_chain|Oxidized Copper Chain|0
+I|waxed_copper_chain|Waxed Copper Chain|0
+I|waxed_exposed_copper_chain|Waxed Exposed Copper Chain|0
+I|waxed_weathered_copper_chain|Waxed Weathered Copper Chain|0
+I|waxed_oxidized_copper_chain|Waxed Oxidized Copper Chain|0
+I|glass_pane|Glass Pane|0
+I|melon|Melon|0
+I|vine|Vines|0
+I|glow_lichen|Glow Lichen|0
+I|resin_clump|Resin Clump|0
+I|resin_block|Block of Resin|0
+I|resin_bricks|Resin Bricks|0
+I|resin_brick_stairs|Resin Brick Stairs|0
+I|resin_brick_slab|Resin Brick Slab|0
+I|resin_brick_wall|Resin Brick Wall|0
+I|chiseled_resin_bricks|Chiseled Resin Bricks|0
+I|brick_stairs|Brick Stairs|0
+I|stone_brick_stairs|Stone Brick Stairs|0
+I|mud_brick_stairs|Mud Brick Stairs|0
+I|mycelium|Mycelium|0
+I|lily_pad|Lily Pad|0
+I|nether_bricks|Nether Bricks|0
+I|cracked_nether_bricks|Cracked Nether Bricks|0
+I|chiseled_nether_bricks|Chiseled Nether Bricks|0
+I|nether_brick_fence|Nether Brick Fence|0
+I|nether_brick_stairs|Nether Brick Stairs|0
+I|sculk|Sculk|0
+I|sculk_vein|Sculk Vein|0
+I|sculk_catalyst|Sculk Catalyst|0
+I|sculk_shrieker|Sculk Shrieker|0
+I|chiseled_soulshale|Chiseled Soulshale|0
+I|enchanting_table|Enchanting Table|0
+I|end_portal_frame|End Portal Frame|0
+I|end_stone|End Stone|0
+I|end_stone_bricks|End Stone Bricks|0
+I|dragon_egg|Dragon Egg|0
+I|sandstone_stairs|Sandstone Stairs|0
+I|ender_chest|Ender Chest|0
+I|emerald_block|Block of Emerald|0
+I|oak_stairs|Oak Stairs|0
+I|spruce_stairs|Spruce Stairs|0
+I|birch_stairs|Birch Stairs|0
+I|jungle_stairs|Jungle Stairs|0
+I|acacia_stairs|Acacia Stairs|0
+I|cherry_stairs|Cherry Stairs|0
+I|dark_oak_stairs|Dark Oak Stairs|0
+I|pale_oak_stairs|Pale Oak Stairs|0
+I|mangrove_stairs|Mangrove Stairs|0
+I|poplar_stairs|Poplar Stairs|0
+I|bamboo_stairs|Bamboo Stairs|0
+I|bamboo_mosaic_stairs|Bamboo Mosaic Stairs|0
+I|crimson_stairs|Crimson Stairs|0
+I|warped_stairs|Warped Stairs|0
+I|command_block|Command Block|0
+I|beacon|Beacon|0
+I|cobblestone_wall|Cobblestone Wall|0
+I|mossy_cobblestone_wall|Mossy Cobblestone Wall|0
+I|brick_wall|Brick Wall|0
+I|prismarine_wall|Prismarine Wall|0
+I|red_sandstone_wall|Red Sandstone Wall|0
+I|mossy_stone_brick_wall|Mossy Stone Brick Wall|0
+I|granite_wall|Granite Wall|0
+I|stone_brick_wall|Stone Brick Wall|0
+I|mud_brick_wall|Mud Brick Wall|0
+I|nether_brick_wall|Nether Brick Wall|0
+I|andesite_wall|Andesite Wall|0
+I|red_nether_brick_wall|Red Nether Brick Wall|0
+I|sandstone_wall|Sandstone Wall|0
+I|end_stone_brick_wall|End Stone Brick Wall|0
+I|diorite_wall|Diorite Wall|0
+I|blackstone_wall|Blackstone Wall|0
+I|polished_blackstone_wall|Polished Blackstone Wall|0
+I|polished_blackstone_brick_wall|Polished Blackstone Brick Wall|0
+I|cobbled_deepslate_wall|Cobbled Deepslate Wall|0
+I|polished_deepslate_wall|Polished Deepslate Wall|0
+I|deepslate_brick_wall|Deepslate Brick Wall|0
+I|deepslate_tile_wall|Deepslate Tile Wall|0
+I|anvil|Anvil|0
+I|chipped_anvil|Chipped Anvil|0
+I|damaged_anvil|Damaged Anvil|0
+I|chiseled_quartz_block|Chiseled Quartz Block|0
+I|quartz_block|Block of Quartz|0
+I|quartz_bricks|Quartz Bricks|0
+I|quartz_pillar|Quartz Pillar|0
+I|quartz_stairs|Quartz Stairs|0
+I|white_terracotta|White Terracotta|0
+I|orange_terracotta|Orange Terracotta|0
+I|magenta_terracotta|Magenta Terracotta|0
+I|light_blue_terracotta|Light Blue Terracotta|0
+I|yellow_terracotta|Yellow Terracotta|0
+I|lime_terracotta|Lime Terracotta|0
+I|pink_terracotta|Pink Terracotta|0
+I|gray_terracotta|Gray Terracotta|0
+I|light_gray_terracotta|Light Gray Terracotta|0
+I|cyan_terracotta|Cyan Terracotta|0
+I|purple_terracotta|Purple Terracotta|0
+I|blue_terracotta|Blue Terracotta|0
+I|brown_terracotta|Brown Terracotta|0
+I|green_terracotta|Green Terracotta|0
+I|red_terracotta|Red Terracotta|0
+I|black_terracotta|Black Terracotta|0
+I|barrier|Barrier|0
+I|light|Light|0
+I|hay_block|Hay Bale|0
+I|white_carpet|White Carpet|0
+I|orange_carpet|Orange Carpet|0
+I|magenta_carpet|Magenta Carpet|0
+I|light_blue_carpet|Light Blue Carpet|0
+I|yellow_carpet|Yellow Carpet|0
+I|lime_carpet|Lime Carpet|0
+I|pink_carpet|Pink Carpet|0
+I|gray_carpet|Gray Carpet|0
+I|light_gray_carpet|Light Gray Carpet|0
+I|cyan_carpet|Cyan Carpet|0
+I|purple_carpet|Purple Carpet|0
+I|blue_carpet|Blue Carpet|0
+I|brown_carpet|Brown Carpet|0
+I|green_carpet|Green Carpet|0
+I|red_carpet|Red Carpet|0
+I|black_carpet|Black Carpet|0
+I|terracotta|Terracotta|0
+I|packed_ice|Packed Ice|0
+I|packed_ice_bricks|Packed Ice Bricks|0
+I|packed_ice_brick_slab|Packed Ice Brick Slab|0
+I|packed_ice_brick_stairs|Packed Ice Brick Stairs|0
+I|packed_ice_brick_wall|Packed Ice Brick Wall|0
+I|chiseled_packed_ice|Chiseled Packed Ice|0
+I|dirt_path|Dirt Path|0
+I|sunflower|Sunflower|0
+I|lilac|Lilac|0
+I|rose_bush|Rose Bush|0
+I|peony|Peony|0
+I|tall_grass|Tall Grass|0
+I|large_fern|Large Fern|0
+I|white_stained_glass|White Stained Glass|0
+I|orange_stained_glass|Orange Stained Glass|0
+I|magenta_stained_glass|Magenta Stained Glass|0
+I|light_blue_stained_glass|Light Blue Stained Glass|0
+I|yellow_stained_glass|Yellow Stained Glass|0
+I|lime_stained_glass|Lime Stained Glass|0
+I|pink_stained_glass|Pink Stained Glass|0
+I|gray_stained_glass|Gray Stained Glass|0
+I|light_gray_stained_glass|Light Gray Stained Glass|0
+I|cyan_stained_glass|Cyan Stained Glass|0
+I|purple_stained_glass|Purple Stained Glass|0
+I|blue_stained_glass|Blue Stained Glass|0
+I|brown_stained_glass|Brown Stained Glass|0
+I|green_stained_glass|Green Stained Glass|0
+I|red_stained_glass|Red Stained Glass|0
+I|black_stained_glass|Black Stained Glass|0
+I|white_stained_glass_pane|White Stained Glass Pane|0
+I|orange_stained_glass_pane|Orange Stained Glass Pane|0
+I|magenta_stained_glass_pane|Magenta Stained Glass Pane|0
+I|light_blue_stained_glass_pane|Light Blue Stained Glass Pane|0
+I|yellow_stained_glass_pane|Yellow Stained Glass Pane|0
+I|lime_stained_glass_pane|Lime Stained Glass Pane|0
+I|pink_stained_glass_pane|Pink Stained Glass Pane|0
+I|gray_stained_glass_pane|Gray Stained Glass Pane|0
+I|light_gray_stained_glass_pane|Light Gray Stained Glass Pane|0
+I|cyan_stained_glass_pane|Cyan Stained Glass Pane|0
+I|purple_stained_glass_pane|Purple Stained Glass Pane|0
+I|blue_stained_glass_pane|Blue Stained Glass Pane|0
+I|brown_stained_glass_pane|Brown Stained Glass Pane|0
+I|green_stained_glass_pane|Green Stained Glass Pane|0
+I|red_stained_glass_pane|Red Stained Glass Pane|0
+I|black_stained_glass_pane|Black Stained Glass Pane|0
+I|prismarine|Prismarine|0
+I|prismarine_bricks|Prismarine Bricks|0
+I|dark_prismarine|Dark Prismarine|0
+I|prismarine_stairs|Prismarine Stairs|0
+I|prismarine_brick_stairs|Prismarine Brick Stairs|0
+I|dark_prismarine_stairs|Dark Prismarine Stairs|0
+I|sea_lantern|Sea Lantern|0
+I|red_sandstone|Red Sandstone|0
+I|chiseled_red_sandstone|Chiseled Red Sandstone|0
+I|cut_red_sandstone|Cut Red Sandstone|0
+I|red_sandstone_stairs|Red Sandstone Stairs|0
+I|repeating_command_block|Repeating Command Block|0
+I|chain_command_block|Chain Command Block|0
+I|magma_block|Magma Block|0
+I|nether_wart_block|Nether Wart Block|0
+I|warped_wart_block|Warped Wart Block|0
+I|red_nether_bricks|Red Nether Bricks|0
+I|bone_block|Bone Block|0
+I|structure_void|Structure Void|0
+I|shulker_box|Shulker Box|0
+I|white_shulker_box|White Shulker Box|0
+I|orange_shulker_box|Orange Shulker Box|0
+I|magenta_shulker_box|Magenta Shulker Box|0
+I|light_blue_shulker_box|Light Blue Shulker Box|0
+I|yellow_shulker_box|Yellow Shulker Box|0
+I|lime_shulker_box|Lime Shulker Box|0
+I|pink_shulker_box|Pink Shulker Box|0
+I|gray_shulker_box|Gray Shulker Box|0
+I|light_gray_shulker_box|Light Gray Shulker Box|0
+I|cyan_shulker_box|Cyan Shulker Box|0
+I|purple_shulker_box|Purple Shulker Box|0
+I|blue_shulker_box|Blue Shulker Box|0
+I|brown_shulker_box|Brown Shulker Box|0
+I|green_shulker_box|Green Shulker Box|0
+I|red_shulker_box|Red Shulker Box|0
+I|black_shulker_box|Black Shulker Box|0
+I|white_glazed_terracotta|White Glazed Terracotta|0
+I|orange_glazed_terracotta|Orange Glazed Terracotta|0
+I|magenta_glazed_terracotta|Magenta Glazed Terracotta|0
+I|light_blue_glazed_terracotta|Light Blue Glazed Terracotta|0
+I|yellow_glazed_terracotta|Yellow Glazed Terracotta|0
+I|lime_glazed_terracotta|Lime Glazed Terracotta|0
+I|pink_glazed_terracotta|Pink Glazed Terracotta|0
+I|gray_glazed_terracotta|Gray Glazed Terracotta|0
+I|light_gray_glazed_terracotta|Light Gray Glazed Terracotta|0
+I|cyan_glazed_terracotta|Cyan Glazed Terracotta|0
+I|purple_glazed_terracotta|Purple Glazed Terracotta|0
+I|blue_glazed_terracotta|Blue Glazed Terracotta|0
+I|brown_glazed_terracotta|Brown Glazed Terracotta|0
+I|green_glazed_terracotta|Green Glazed Terracotta|0
+I|red_glazed_terracotta|Red Glazed Terracotta|0
+I|black_glazed_terracotta|Black Glazed Terracotta|0
+I|white_concrete|White Concrete|0
+I|orange_concrete|Orange Concrete|0
+I|magenta_concrete|Magenta Concrete|0
+I|light_blue_concrete|Light Blue Concrete|0
+I|yellow_concrete|Yellow Concrete|0
+I|lime_concrete|Lime Concrete|0
+I|pink_concrete|Pink Concrete|0
+I|gray_concrete|Gray Concrete|0
+I|light_gray_concrete|Light Gray Concrete|0
+I|cyan_concrete|Cyan Concrete|0
+I|purple_concrete|Purple Concrete|0
+I|blue_concrete|Blue Concrete|0
+I|brown_concrete|Brown Concrete|0
+I|green_concrete|Green Concrete|0
+I|red_concrete|Red Concrete|0
+I|black_concrete|Black Concrete|0
+I|white_concrete_stairs|White Concrete Stairs|0
+I|orange_concrete_stairs|Orange Concrete Stairs|0
+I|magenta_concrete_stairs|Magenta Concrete Stairs|0
+I|light_blue_concrete_stairs|Light Blue Concrete Stairs|0
+I|yellow_concrete_stairs|Yellow Concrete Stairs|0
+I|lime_concrete_stairs|Lime Concrete Stairs|0
+I|pink_concrete_stairs|Pink Concrete Stairs|0
+I|gray_concrete_stairs|Gray Concrete Stairs|0
+I|light_gray_concrete_stairs|Light Gray Concrete Stairs|0
+I|cyan_concrete_stairs|Cyan Concrete Stairs|0
+I|purple_concrete_stairs|Purple Concrete Stairs|0
+I|blue_concrete_stairs|Blue Concrete Stairs|0
+I|brown_concrete_stairs|Brown Concrete Stairs|0
+I|green_concrete_stairs|Green Concrete Stairs|0
+I|red_concrete_stairs|Red Concrete Stairs|0
+I|black_concrete_stairs|Black Concrete Stairs|0
+I|white_concrete_slab|White Concrete Slab|0
+I|orange_concrete_slab|Orange Concrete Slab|0
+I|magenta_concrete_slab|Magenta Concrete Slab|0
+I|light_blue_concrete_slab|Light Blue Concrete Slab|0
+I|yellow_concrete_slab|Yellow Concrete Slab|0
+I|lime_concrete_slab|Lime Concrete Slab|0
+I|pink_concrete_slab|Pink Concrete Slab|0
+I|gray_concrete_slab|Gray Concrete Slab|0
+I|light_gray_concrete_slab|Light Gray Concrete Slab|0
+I|cyan_concrete_slab|Cyan Concrete Slab|0
+I|purple_concrete_slab|Purple Concrete Slab|0
+I|blue_concrete_slab|Blue Concrete Slab|0
+I|brown_concrete_slab|Brown Concrete Slab|0
+I|green_concrete_slab|Green Concrete Slab|0
+I|red_concrete_slab|Red Concrete Slab|0
+I|black_concrete_slab|Black Concrete Slab|0
+I|white_concrete_powder|White Concrete Powder|0
+I|orange_concrete_powder|Orange Concrete Powder|0
+I|magenta_concrete_powder|Magenta Concrete Powder|0
+I|light_blue_concrete_powder|Light Blue Concrete Powder|0
+I|yellow_concrete_powder|Yellow Concrete Powder|0
+I|lime_concrete_powder|Lime Concrete Powder|0
+I|pink_concrete_powder|Pink Concrete Powder|0
+I|gray_concrete_powder|Gray Concrete Powder|0
+I|light_gray_concrete_powder|Light Gray Concrete Powder|0
+I|cyan_concrete_powder|Cyan Concrete Powder|0
+I|purple_concrete_powder|Purple Concrete Powder|0
+I|blue_concrete_powder|Blue Concrete Powder|0
+I|brown_concrete_powder|Brown Concrete Powder|0
+I|green_concrete_powder|Green Concrete Powder|0
+I|red_concrete_powder|Red Concrete Powder|0
+I|black_concrete_powder|Black Concrete Powder|0
+I|turtle_egg|Turtle Egg|0
+I|sniffer_egg|Sniffer Egg|0
+I|dried_ghast|Dried Ghast|0
+I|dead_tube_coral_block|Dead Tube Coral Block|0
+I|dead_brain_coral_block|Dead Brain Coral Block|0
+I|dead_bubble_coral_block|Dead Bubble Coral Block|0
+I|dead_fire_coral_block|Dead Fire Coral Block|0
+I|dead_horn_coral_block|Dead Horn Coral Block|0
+I|tube_coral_block|Tube Coral Block|0
+I|brain_coral_block|Brain Coral Block|0
+I|bubble_coral_block|Bubble Coral Block|0
+I|fire_coral_block|Fire Coral Block|0
+I|horn_coral_block|Horn Coral Block|0
+I|tube_coral|Tube Coral|0
+I|brain_coral|Brain Coral|0
+I|bubble_coral|Bubble Coral|0
+I|fire_coral|Fire Coral|0
+I|horn_coral|Horn Coral|0
+I|dead_brain_coral|Dead Brain Coral|0
+I|dead_bubble_coral|Dead Bubble Coral|0
+I|dead_fire_coral|Dead Fire Coral|0
+I|dead_horn_coral|Dead Horn Coral|0
+I|dead_tube_coral|Dead Tube Coral|0
+I|tube_coral_fan|Tube Coral Fan|0
+I|brain_coral_fan|Brain Coral Fan|0
+I|bubble_coral_fan|Bubble Coral Fan|0
+I|fire_coral_fan|Fire Coral Fan|0
+I|horn_coral_fan|Horn Coral Fan|0
+I|dead_tube_coral_fan|Dead Tube Coral Fan|0
+I|dead_brain_coral_fan|Dead Brain Coral Fan|0
+I|dead_bubble_coral_fan|Dead Bubble Coral Fan|0
+I|dead_fire_coral_fan|Dead Fire Coral Fan|0
+I|dead_horn_coral_fan|Dead Horn Coral Fan|0
+I|blue_ice|Blue Ice|0
+I|brittle_ice|Brittle Ice|0
+I|conduit|Conduit|0
+I|polished_granite_stairs|Polished Granite Stairs|0
+I|smooth_red_sandstone_stairs|Smooth Red Sandstone Stairs|0
+I|mossy_stone_brick_stairs|Mossy Stone Brick Stairs|0
+I|polished_diorite_stairs|Polished Diorite Stairs|0
+I|mossy_cobblestone_stairs|Mossy Cobblestone Stairs|0
+I|end_stone_brick_stairs|End Stone Brick Stairs|0
+I|stone_stairs|Stone Stairs|0
+I|smooth_sandstone_stairs|Smooth Sandstone Stairs|0
+I|smooth_quartz_stairs|Smooth Quartz Stairs|0
+I|granite_stairs|Granite Stairs|0
+I|andesite_stairs|Andesite Stairs|0
+I|red_nether_brick_stairs|Red Nether Brick Stairs|0
+I|polished_andesite_stairs|Polished Andesite Stairs|0
+I|diorite_stairs|Diorite Stairs|0
+I|cobbled_deepslate_stairs|Cobbled Deepslate Stairs|0
+I|polished_deepslate_stairs|Polished Deepslate Stairs|0
+I|deepslate_brick_stairs|Deepslate Brick Stairs|0
+I|deepslate_tile_stairs|Deepslate Tile Stairs|0
+I|polished_granite_slab|Polished Granite Slab|0
+I|smooth_red_sandstone_slab|Smooth Red Sandstone Slab|0
+I|mossy_stone_brick_slab|Mossy Stone Brick Slab|0
+I|polished_diorite_slab|Polished Diorite Slab|0
+I|mossy_cobblestone_slab|Mossy Cobblestone Slab|0
+I|end_stone_brick_slab|End Stone Brick Slab|0
+I|smooth_sandstone_slab|Smooth Sandstone Slab|0
+I|smooth_quartz_slab|Smooth Quartz Slab|0
+I|granite_slab|Granite Slab|0
+I|andesite_slab|Andesite Slab|0
+I|red_nether_brick_slab|Red Nether Brick Slab|0
+I|polished_andesite_slab|Polished Andesite Slab|0
+I|diorite_slab|Diorite Slab|0
+I|cobbled_deepslate_slab|Cobbled Deepslate Slab|0
+I|polished_deepslate_slab|Polished Deepslate Slab|0
+I|deepslate_brick_slab|Deepslate Brick Slab|0
+I|deepslate_tile_slab|Deepslate Tile Slab|0
+I|scaffolding|Scaffolding|0
+I|redstone|Redstone Dust|0
+I|redstone_torch|Redstone Torch|0
+I|redstone_block|Block of Redstone|0
+I|repeater|Redstone Repeater|0
+I|comparator|Redstone Comparator|0
+I|piston|Piston|0
+I|sticky_piston|Sticky Piston|0
+I|slime_block|Slime Block|0
+I|honey_block|Honey Block|0
+I|observer|Observer|0
+I|hopper|Hopper|0
+I|dispenser|Dispenser|0
+I|dropper|Dropper|0
+I|lectern|Lectern|0
+I|target|Target|0
+I|lever|Lever|0
+I|lightning_rod|Lightning Rod|0
+I|exposed_lightning_rod|Exposed Lightning Rod|0
+I|weathered_lightning_rod|Weathered Lightning Rod|0
+I|oxidized_lightning_rod|Oxidized Lightning Rod|0
+I|waxed_lightning_rod|Waxed Lightning Rod|0
+I|waxed_exposed_lightning_rod|Waxed Exposed Lightning Rod|0
+I|waxed_weathered_lightning_rod|Waxed Weathered Lightning Rod|0
+I|waxed_oxidized_lightning_rod|Waxed Oxidized Lightning Rod|0
+I|daylight_detector|Daylight Detector|0
+I|sculk_sensor|Sculk Sensor|0
+I|calibrated_sculk_sensor|Calibrated Sculk Sensor|0
+I|tripwire_hook|Tripwire Hook|0
+I|trapped_chest|Trapped Chest|0
+I|tnt|TNT|0
+I|redstone_lamp|Redstone Lamp|0
+I|note_block|Note Block|0
+I|stone_button|Stone Button|0
+I|polished_blackstone_button|Polished Blackstone Button|0
+I|oak_button|Oak Button|0
+I|spruce_button|Spruce Button|0
+I|birch_button|Birch Button|0
+I|jungle_button|Jungle Button|0
+I|acacia_button|Acacia Button|0
+I|cherry_button|Cherry Button|0
+I|dark_oak_button|Dark Oak Button|0
+I|pale_oak_button|Pale Oak Button|0
+I|mangrove_button|Mangrove Button|0
+I|poplar_button|Poplar Button|0
+I|bamboo_button|Bamboo Button|0
+I|crimson_button|Crimson Button|0
+I|warped_button|Warped Button|0
+I|stone_pressure_plate|Stone Pressure Plate|0
+I|polished_blackstone_pressure_plate|Polished Blackstone Pressure Plate|0
+I|light_weighted_pressure_plate|Light Weighted Pressure Plate|0
+I|heavy_weighted_pressure_plate|Heavy Weighted Pressure Plate|0
+I|oak_pressure_plate|Oak Pressure Plate|0
+I|spruce_pressure_plate|Spruce Pressure Plate|0
+I|birch_pressure_plate|Birch Pressure Plate|0
+I|jungle_pressure_plate|Jungle Pressure Plate|0
+I|acacia_pressure_plate|Acacia Pressure Plate|0
+I|cherry_pressure_plate|Cherry Pressure Plate|0
+I|dark_oak_pressure_plate|Dark Oak Pressure Plate|0
+I|pale_oak_pressure_plate|Pale Oak Pressure Plate|0
+I|mangrove_pressure_plate|Mangrove Pressure Plate|0
+I|poplar_pressure_plate|Poplar Pressure Plate|0
+I|bamboo_pressure_plate|Bamboo Pressure Plate|0
+I|crimson_pressure_plate|Crimson Pressure Plate|0
+I|warped_pressure_plate|Warped Pressure Plate|0
+I|iron_door|Iron Door|0
+I|oak_door|Oak Door|0
+I|spruce_door|Spruce Door|0
+I|birch_door|Birch Door|0
+I|jungle_door|Jungle Door|0
+I|acacia_door|Acacia Door|0
+I|cherry_door|Cherry Door|0
+I|dark_oak_door|Dark Oak Door|0
+I|pale_oak_door|Pale Oak Door|0
+I|mangrove_door|Mangrove Door|0
+I|poplar_door|Poplar Door|0
+I|bamboo_door|Bamboo Door|0
+I|crimson_door|Crimson Door|0
+I|warped_door|Warped Door|0
+I|copper_door|Copper Door|0
+I|exposed_copper_door|Exposed Copper Door|0
+I|weathered_copper_door|Weathered Copper Door|0
+I|oxidized_copper_door|Oxidized Copper Door|0
+I|waxed_copper_door|Waxed Copper Door|0
+I|waxed_exposed_copper_door|Waxed Exposed Copper Door|0
+I|waxed_weathered_copper_door|Waxed Weathered Copper Door|0
+I|waxed_oxidized_copper_door|Waxed Oxidized Copper Door|0
+I|iron_trapdoor|Iron Trapdoor|0
+I|oak_trapdoor|Oak Trapdoor|0
+I|spruce_trapdoor|Spruce Trapdoor|0
+I|birch_trapdoor|Birch Trapdoor|0
+I|jungle_trapdoor|Jungle Trapdoor|0
+I|acacia_trapdoor|Acacia Trapdoor|0
+I|cherry_trapdoor|Cherry Trapdoor|0
+I|dark_oak_trapdoor|Dark Oak Trapdoor|0
+I|pale_oak_trapdoor|Pale Oak Trapdoor|0
+I|mangrove_trapdoor|Mangrove Trapdoor|0
+I|poplar_trapdoor|Poplar Trapdoor|0
+I|bamboo_trapdoor|Bamboo Trapdoor|0
+I|crimson_trapdoor|Crimson Trapdoor|0
+I|warped_trapdoor|Warped Trapdoor|0
+I|copper_trapdoor|Copper Trapdoor|0
+I|exposed_copper_trapdoor|Exposed Copper Trapdoor|0
+I|weathered_copper_trapdoor|Weathered Copper Trapdoor|0
+I|oxidized_copper_trapdoor|Oxidized Copper Trapdoor|0
+I|waxed_copper_trapdoor|Waxed Copper Trapdoor|0
+I|waxed_exposed_copper_trapdoor|Waxed Exposed Copper Trapdoor|0
+I|waxed_weathered_copper_trapdoor|Waxed Weathered Copper Trapdoor|0
+I|waxed_oxidized_copper_trapdoor|Waxed Oxidized Copper Trapdoor|0
+I|oak_fence_gate|Oak Fence Gate|0
+I|spruce_fence_gate|Spruce Fence Gate|0
+I|birch_fence_gate|Birch Fence Gate|0
+I|jungle_fence_gate|Jungle Fence Gate|0
+I|acacia_fence_gate|Acacia Fence Gate|0
+I|cherry_fence_gate|Cherry Fence Gate|0
+I|dark_oak_fence_gate|Dark Oak Fence Gate|0
+I|pale_oak_fence_gate|Pale Oak Fence Gate|0
+I|mangrove_fence_gate|Mangrove Fence Gate|0
+I|poplar_fence_gate|Poplar Fence Gate|0
+I|bamboo_fence_gate|Bamboo Fence Gate|0
+I|crimson_fence_gate|Crimson Fence Gate|0
+I|warped_fence_gate|Warped Fence Gate|0
+I|powered_rail|Powered Rail|0
+I|detector_rail|Detector Rail|0
+I|rail|Rail|0
+I|activator_rail|Activator Rail|0
+I|saddle|Saddle|0
+I|white_harness|White Harness|0
+I|orange_harness|Orange Harness|0
+I|magenta_harness|Magenta Harness|0
+I|light_blue_harness|Light Blue Harness|0
+I|yellow_harness|Yellow Harness|0
+I|lime_harness|Lime Harness|0
+I|pink_harness|Pink Harness|0
+I|gray_harness|Gray Harness|0
+I|light_gray_harness|Light Gray Harness|0
+I|cyan_harness|Cyan Harness|0
+I|purple_harness|Purple Harness|0
+I|blue_harness|Blue Harness|0
+I|brown_harness|Brown Harness|0
+I|green_harness|Green Harness|0
+I|red_harness|Red Harness|0
+I|black_harness|Black Harness|0
+I|minecart|Minecart|0
+I|chest_minecart|Minecart with Chest|0
+I|furnace_minecart|Minecart with Furnace|0
+I|tnt_minecart|Minecart with TNT|0
+I|hopper_minecart|Minecart with Hopper|0
+I|carrot_on_a_stick|Carrot on a Stick|25
+I|warped_fungus_on_a_stick|Warped Fungus on a Stick|100
+I|phantom_membrane|Phantom Membrane|0
+I|elytra|Elytra|432
+I|oak_boat|Oak Boat|0
+I|oak_chest_boat|Oak Boat with Chest|0
+I|spruce_boat|Spruce Boat|0
+I|spruce_chest_boat|Spruce Boat with Chest|0
+I|birch_boat|Birch Boat|0
+I|birch_chest_boat|Birch Boat with Chest|0
+I|jungle_boat|Jungle Boat|0
+I|jungle_chest_boat|Jungle Boat with Chest|0
+I|acacia_boat|Acacia Boat|0
+I|acacia_chest_boat|Acacia Boat with Chest|0
+I|cherry_boat|Cherry Boat|0
+I|cherry_chest_boat|Cherry Boat with Chest|0
+I|dark_oak_boat|Dark Oak Boat|0
+I|dark_oak_chest_boat|Dark Oak Boat with Chest|0
+I|pale_oak_boat|Pale Oak Boat|0
+I|pale_oak_chest_boat|Pale Oak Boat with Chest|0
+I|mangrove_boat|Mangrove Boat|0
+I|mangrove_chest_boat|Mangrove Boat with Chest|0
+I|poplar_boat|Poplar Boat|0
+I|poplar_chest_boat|Poplar Boat with Chest|0
+I|bamboo_raft|Bamboo Raft|0
+I|bamboo_chest_raft|Bamboo Raft with Chest|0
+I|structure_block|Structure Block|0
+I|jigsaw|Jigsaw Block|0
+I|test_block|Test Block|0
+I|test_instance_block|Test Instance Block|0
+I|turtle_helmet|Turtle Shell|275
+I|turtle_scute|Turtle Scute|0
+I|armadillo_scute|Armadillo Scute|0
+I|wolf_armor|Wolf Armor|64
+I|flint_and_steel|Flint and Steel|64
+I|bowl|Bowl|0
+I|apple|Apple|0
+I|bow|Bow|384
+I|arrow|Arrow|0
+I|coal|Coal|0
+I|charcoal|Charcoal|0
+I|diamond|Diamond|0
+I|emerald|Emerald|0
+I|lapis_lazuli|Lapis Lazuli|0
+I|quartz|Nether Quartz|0
+I|amethyst_shard|Amethyst Shard|0
+I|raw_iron|Raw Iron|0
+I|iron_ingot|Iron Ingot|0
+I|raw_copper|Raw Copper|0
+I|copper_ingot|Copper Ingot|0
+I|raw_gold|Raw Gold|0
+I|gold_ingot|Gold Ingot|0
+I|netherite_ingot|Netherite Ingot|0
+I|netherite_scrap|Netherite Scrap|0
+I|wooden_sword|Wooden Sword|59
+I|wooden_shovel|Wooden Shovel|59
+I|wooden_pickaxe|Wooden Pickaxe|59
+I|wooden_axe|Wooden Axe|59
+I|wooden_hoe|Wooden Hoe|59
+I|copper_sword|Copper Sword|190
+I|copper_shovel|Copper Shovel|190
+I|copper_pickaxe|Copper Pickaxe|190
+I|copper_axe|Copper Axe|190
+I|copper_hoe|Copper Hoe|190
+I|stone_sword|Stone Sword|131
+I|stone_shovel|Stone Shovel|131
+I|stone_pickaxe|Stone Pickaxe|131
+I|stone_axe|Stone Axe|131
+I|stone_hoe|Stone Hoe|131
+I|golden_sword|Golden Sword|32
+I|golden_shovel|Golden Shovel|32
+I|golden_pickaxe|Golden Pickaxe|32
+I|golden_axe|Golden Axe|32
+I|golden_hoe|Golden Hoe|32
+I|iron_sword|Iron Sword|250
+I|iron_shovel|Iron Shovel|250
+I|iron_pickaxe|Iron Pickaxe|250
+I|iron_axe|Iron Axe|250
+I|iron_hoe|Iron Hoe|250
+I|diamond_sword|Diamond Sword|1561
+I|diamond_shovel|Diamond Shovel|1561
+I|diamond_pickaxe|Diamond Pickaxe|1561
+I|diamond_axe|Diamond Axe|1561
+I|diamond_hoe|Diamond Hoe|1561
+I|netherite_sword|Netherite Sword|2031
+I|netherite_shovel|Netherite Shovel|2031
+I|netherite_pickaxe|Netherite Pickaxe|2031
+I|netherite_axe|Netherite Axe|2031
+I|netherite_hoe|Netherite Hoe|2031
+I|stick|Stick|0
+I|mushroom_stew|Mushroom Stew|0
+I|string|String|0
+I|feather|Feather|0
+I|gunpowder|Gunpowder|0
+I|wheat_seeds|Wheat Seeds|0
+I|wheat|Wheat|0
+I|bread|Bread|0
+I|leather_helmet|Leather Cap|55
+I|leather_chestplate|Leather Tunic|80
+I|leather_leggings|Leather Pants|75
+I|leather_boots|Leather Boots|65
+I|copper_helmet|Copper Helmet|121
+I|copper_chestplate|Copper Chestplate|176
+I|copper_leggings|Copper Leggings|165
+I|copper_boots|Copper Boots|143
+I|chainmail_helmet|Chainmail Helmet|165
+I|chainmail_chestplate|Chainmail Chestplate|240
+I|chainmail_leggings|Chainmail Leggings|225
+I|chainmail_boots|Chainmail Boots|195
+I|iron_helmet|Iron Helmet|165
+I|iron_chestplate|Iron Chestplate|240
+I|iron_leggings|Iron Leggings|225
+I|iron_boots|Iron Boots|195
+I|diamond_helmet|Diamond Helmet|363
+I|diamond_chestplate|Diamond Chestplate|528
+I|diamond_leggings|Diamond Leggings|495
+I|diamond_boots|Diamond Boots|429
+I|golden_helmet|Golden Helmet|77
+I|golden_chestplate|Golden Chestplate|112
+I|golden_leggings|Golden Leggings|105
+I|golden_boots|Golden Boots|91
+I|netherite_helmet|Netherite Helmet|407
+I|netherite_chestplate|Netherite Chestplate|592
+I|netherite_leggings|Netherite Leggings|555
+I|netherite_boots|Netherite Boots|481
+I|flint|Flint|0
+I|porkchop|Raw Porkchop|0
+I|cooked_porkchop|Cooked Porkchop|0
+I|painting|Painting|0
+I|golden_apple|Golden Apple|0
+I|enchanted_golden_apple|Enchanted Golden Apple|0
+I|oak_sign|Oak Sign|0
+I|spruce_sign|Spruce Sign|0
+I|birch_sign|Birch Sign|0
+I|jungle_sign|Jungle Sign|0
+I|acacia_sign|Acacia Sign|0
+I|cherry_sign|Cherry Sign|0
+I|dark_oak_sign|Dark Oak Sign|0
+I|pale_oak_sign|Pale Oak Sign|0
+I|mangrove_sign|Mangrove Sign|0
+I|poplar_sign|Poplar Sign|0
+I|bamboo_sign|Bamboo Sign|0
+I|crimson_sign|Crimson Sign|0
+I|warped_sign|Warped Sign|0
+I|oak_hanging_sign|Oak Hanging Sign|0
+I|spruce_hanging_sign|Spruce Hanging Sign|0
+I|birch_hanging_sign|Birch Hanging Sign|0
+I|jungle_hanging_sign|Jungle Hanging Sign|0
+I|acacia_hanging_sign|Acacia Hanging Sign|0
+I|cherry_hanging_sign|Cherry Hanging Sign|0
+I|dark_oak_hanging_sign|Dark Oak Hanging Sign|0
+I|pale_oak_hanging_sign|Pale Oak Hanging Sign|0
+I|mangrove_hanging_sign|Mangrove Hanging Sign|0
+I|poplar_hanging_sign|Poplar Hanging Sign|0
+I|bamboo_hanging_sign|Bamboo Hanging Sign|0
+I|crimson_hanging_sign|Crimson Hanging Sign|0
+I|warped_hanging_sign|Warped Hanging Sign|0
+I|bucket|Bucket|0
+I|water_bucket|Water Bucket|0
+I|lava_bucket|Lava Bucket|0
+I|powder_snow_bucket|Powder Snow Bucket|0
+I|snowball|Snowball|0
+I|ice_ball|Ice Ball|0
+I|leather|Leather|0
+I|milk_bucket|Milk Bucket|0
+I|pufferfish_bucket|Bucket of Pufferfish|0
+I|salmon_bucket|Bucket of Salmon|0
+I|cod_bucket|Bucket of Cod|0
+I|tropical_fish_bucket|Bucket of Tropical Fish|0
+I|axolotl_bucket|Bucket of Axolotl|0
+I|sulfur_cube_bucket|Bucket of Sulfur Cube|0
+I|tadpole_bucket|Bucket of Tadpole|0
+I|brick|Brick|0
+I|clay_ball|Clay Ball|0
+I|dried_kelp_block|Dried Kelp Block|0
+I|paper|Paper|0
+I|book|Book|0
+I|slime_ball|Slimeball|0
+I|egg|Egg|0
+I|blue_egg|Blue Egg|0
+I|brown_egg|Brown Egg|0
+I|compass|Compass|0
+I|recovery_compass|Recovery Compass|0
+I|bundle|Bundle|0
+I|white_bundle|White Bundle|0
+I|orange_bundle|Orange Bundle|0
+I|magenta_bundle|Magenta Bundle|0
+I|light_blue_bundle|Light Blue Bundle|0
+I|yellow_bundle|Yellow Bundle|0
+I|lime_bundle|Lime Bundle|0
+I|pink_bundle|Pink Bundle|0
+I|gray_bundle|Gray Bundle|0
+I|light_gray_bundle|Light Gray Bundle|0
+I|cyan_bundle|Cyan Bundle|0
+I|purple_bundle|Purple Bundle|0
+I|blue_bundle|Blue Bundle|0
+I|brown_bundle|Brown Bundle|0
+I|green_bundle|Green Bundle|0
+I|red_bundle|Red Bundle|0
+I|black_bundle|Black Bundle|0
+I|white_cushion|White Cushion|0
+I|orange_cushion|Orange Cushion|0
+I|magenta_cushion|Magenta Cushion|0
+I|light_blue_cushion|Light Blue Cushion|0
+I|yellow_cushion|Yellow Cushion|0
+I|lime_cushion|Lime Cushion|0
+I|pink_cushion|Pink Cushion|0
+I|gray_cushion|Gray Cushion|0
+I|light_gray_cushion|Light Gray Cushion|0
+I|cyan_cushion|Cyan Cushion|0
+I|purple_cushion|Purple Cushion|0
+I|blue_cushion|Blue Cushion|0
+I|brown_cushion|Brown Cushion|0
+I|green_cushion|Green Cushion|0
+I|red_cushion|Red Cushion|0
+I|black_cushion|Black Cushion|0
+I|fishing_rod|Fishing Rod|64
+I|clock|Clock|0
+I|spyglass|Spyglass|0
+I|glowstone_dust|Glowstone Dust|0
+I|cod|Raw Cod|0
+I|salmon|Raw Salmon|0
+I|tropical_fish|Tropical Fish|0
+I|pufferfish|Pufferfish|0
+I|cooked_cod|Cooked Cod|0
+I|cooked_salmon|Cooked Salmon|0
+I|ink_sac|Ink Sac|0
+I|glow_ink_sac|Glow Ink Sac|0
+I|cocoa_beans|Cocoa Beans|0
+I|white_dye|White Dye|0
+I|orange_dye|Orange Dye|0
+I|magenta_dye|Magenta Dye|0
+I|light_blue_dye|Light Blue Dye|0
+I|yellow_dye|Yellow Dye|0
+I|lime_dye|Lime Dye|0
+I|pink_dye|Pink Dye|0
+I|gray_dye|Gray Dye|0
+I|light_gray_dye|Light Gray Dye|0
+I|cyan_dye|Cyan Dye|0
+I|purple_dye|Purple Dye|0
+I|blue_dye|Blue Dye|0
+I|brown_dye|Brown Dye|0
+I|green_dye|Green Dye|0
+I|red_dye|Red Dye|0
+I|black_dye|Black Dye|0
+I|bone_meal|Bone Meal|0
+I|bone|Bone|0
+I|sugar|Sugar|0
+I|cake|Cake|0
+I|white_bed|White Bed|0
+I|orange_bed|Orange Bed|0
+I|magenta_bed|Magenta Bed|0
+I|light_blue_bed|Light Blue Bed|0
+I|yellow_bed|Yellow Bed|0
+I|lime_bed|Lime Bed|0
+I|pink_bed|Pink Bed|0
+I|gray_bed|Gray Bed|0
+I|light_gray_bed|Light Gray Bed|0
+I|cyan_bed|Cyan Bed|0
+I|purple_bed|Purple Bed|0
+I|blue_bed|Blue Bed|0
+I|brown_bed|Brown Bed|0
+I|green_bed|Green Bed|0
+I|red_bed|Red Bed|0
+I|black_bed|Black Bed|0
+I|straw_bed|Straw Bed|0
+I|cookie|Cookie|0
+I|crafter|Crafter|0
+I|filled_map|Map|0
+I|ocean_monument_map|Ocean Monument Map|0
+I|woodland_mansion_map|Woodland Mansion Map|0
+I|buried_trial_chambers_map|Buried Trial Chambers Map|0
+I|jungle_pyramid_map|Jungle Pyramid Map|0
+I|swamp_hut_map|Swamp Hut Map|0
+I|desert_village_map|Desert Village Map|0
+I|plains_village_map|Plains Village Map|0
+I|savanna_village_map|Savanna Village Map|0
+I|snowy_village_map|Snowy Village Map|0
+I|taiga_village_map|Taiga Village Map|0
+I|buried_treasure_map|Buried Treasure Map|0
+I|buried_ancient_city_map|Buried Ancient City Map|0
+I|buried_mineshaft_map|Buried Mineshaft Map|0
+I|desert_pyramid_map|Desert Pyramid Map|0
+I|abandoned_camp_map|Abandoned Camp Map|0
+I|warm_ocean_ruins_map|Warm Ocean Ruins Map|0
+I|shears|Shears|238
+I|melon_slice|Melon Slice|0
+I|dried_kelp|Dried Kelp|0
+I|pumpkin_seeds|Pumpkin Seeds|0
+I|melon_seeds|Melon Seeds|0
+I|beef|Raw Beef|0
+I|cooked_beef|Steak|0
+I|chicken|Raw Chicken|0
+I|cooked_chicken|Cooked Chicken|0
+I|rotten_flesh|Rotten Flesh|0
+I|ender_pearl|Ender Pearl|0
+I|blaze_rod|Blaze Rod|0
+I|ghast_tear|Ghast Tear|0
+I|gold_nugget|Gold Nugget|0
+I|nether_wart|Nether Wart|0
+I|glass_bottle|Glass Bottle|0
+I|potion|Water Bottle|0
+I|spider_eye|Spider Eye|0
+I|fermented_spider_eye|Fermented Spider Eye|0
+I|blaze_powder|Blaze Powder|0
+I|magma_cream|Magma Cream|0
+I|brewing_stand|Brewing Stand|0
+I|cauldron|Cauldron|0
+I|ender_eye|Eye of Ender|0
+I|glistering_melon_slice|Glistering Melon Slice|0
+I|chicken_spawn_egg|Chicken Spawn Egg|0
+I|cow_spawn_egg|Cow Spawn Egg|0
+I|pig_spawn_egg|Pig Spawn Egg|0
+I|sheep_spawn_egg|Sheep Spawn Egg|0
+I|camel_spawn_egg|Camel Spawn Egg|0
+I|donkey_spawn_egg|Donkey Spawn Egg|0
+I|horse_spawn_egg|Horse Spawn Egg|0
+I|mule_spawn_egg|Mule Spawn Egg|0
+I|cat_spawn_egg|Cat Spawn Egg|0
+I|parrot_spawn_egg|Parrot Spawn Egg|0
+I|wolf_spawn_egg|Wolf Spawn Egg|0
+I|armadillo_spawn_egg|Armadillo Spawn Egg|0
+I|bat_spawn_egg|Bat Spawn Egg|0
+I|bee_spawn_egg|Bee Spawn Egg|0
+I|fox_spawn_egg|Fox Spawn Egg|0
+I|goat_spawn_egg|Goat Spawn Egg|0
+I|llama_spawn_egg|Llama Spawn Egg|0
+I|ocelot_spawn_egg|Ocelot Spawn Egg|0
+I|panda_spawn_egg|Panda Spawn Egg|0
+I|polar_bear_spawn_egg|Polar Bear Spawn Egg|0
+I|rabbit_spawn_egg|Rabbit Spawn Egg|0
+I|axolotl_spawn_egg|Axolotl Spawn Egg|0
+I|cod_spawn_egg|Cod Spawn Egg|0
+I|dolphin_spawn_egg|Dolphin Spawn Egg|0
+I|frog_spawn_egg|Frog Spawn Egg|0
+I|glow_squid_spawn_egg|Glow Squid Spawn Egg|0
+I|nautilus_spawn_egg|Nautilus Spawn Egg|0
+I|pufferfish_spawn_egg|Pufferfish Spawn Egg|0
+I|salmon_spawn_egg|Salmon Spawn Egg|0
+I|squid_spawn_egg|Squid Spawn Egg|0
+I|tadpole_spawn_egg|Tadpole Spawn Egg|0
+I|tropical_fish_spawn_egg|Tropical Fish Spawn Egg|0
+I|turtle_spawn_egg|Turtle Spawn Egg|0
+I|allay_spawn_egg|Allay Spawn Egg|0
+I|mooshroom_spawn_egg|Mooshroom Spawn Egg|0
+I|sniffer_spawn_egg|Sniffer Spawn Egg|0
+I|sulfur_cube_spawn_egg|Sulfur Cube Spawn Egg|0
+I|copper_golem_spawn_egg|Copper Golem Spawn Egg|0
+I|iron_golem_spawn_egg|Iron Golem Spawn Egg|0
+I|snow_golem_spawn_egg|Snow Golem Spawn Egg|0
+I|trader_llama_spawn_egg|Trader Llama Spawn Egg|0
+I|villager_spawn_egg|Villager Spawn Egg|0
+I|wandering_trader_spawn_egg|Wandering Trader Spawn Egg|0
+I|bogged_spawn_egg|Bogged Spawn Egg|0
+I|camel_husk_spawn_egg|Camel Husk Spawn Egg|0
+I|drowned_spawn_egg|Drowned Spawn Egg|0
+I|frostbite_spawn_egg|Frostbite Spawn Egg|0
+I|husk_spawn_egg|Husk Spawn Egg|0
+I|parched_spawn_egg|Parched Spawn Egg|0
+I|skeleton_spawn_egg|Skeleton Spawn Egg|0
+I|skeleton_horse_spawn_egg|Skeleton Horse Spawn Egg|0
+I|stray_spawn_egg|Stray Spawn Egg|0
+I|wither_spawn_egg|Wither Spawn Egg|0
+I|wither_skeleton_spawn_egg|Wither Skeleton Spawn Egg|0
+I|zombie_spawn_egg|Zombie Spawn Egg|0
+I|zombie_horse_spawn_egg|Zombie Horse Spawn Egg|0
+I|zombie_nautilus_spawn_egg|Zombie Nautilus Spawn Egg|0
+I|zombie_villager_spawn_egg|Zombie Villager Spawn Egg|0
+I|cave_spider_spawn_egg|Cave Spider Spawn Egg|0
+I|spider_spawn_egg|Spider Spawn Egg|0
+I|breeze_spawn_egg|Breeze Spawn Egg|0
+I|creaking_spawn_egg|Creaking Spawn Egg|0
+I|creeper_spawn_egg|Creeper Spawn Egg|0
+I|elder_guardian_spawn_egg|Elder Guardian Spawn Egg|0
+I|guardian_spawn_egg|Guardian Spawn Egg|0
+I|phantom_spawn_egg|Phantom Spawn Egg|0
+I|silverfish_spawn_egg|Silverfish Spawn Egg|0
+I|slime_spawn_egg|Slime Spawn Egg|0
+I|warden_spawn_egg|Warden Spawn Egg|0
+I|witch_spawn_egg|Witch Spawn Egg|0
+I|evoker_spawn_egg|Evoker Spawn Egg|0
+I|pillager_spawn_egg|Pillager Spawn Egg|0
+I|ravager_spawn_egg|Ravager Spawn Egg|0
+I|vindicator_spawn_egg|Vindicator Spawn Egg|0
+I|vex_spawn_egg|Vex Spawn Egg|0
+I|blaze_spawn_egg|Blaze Spawn Egg|0
+I|ghast_spawn_egg|Ghast Spawn Egg|0
+I|happy_ghast_spawn_egg|Happy Ghast Spawn Egg|0
+I|hoglin_spawn_egg|Hoglin Spawn Egg|0
+I|magma_cube_spawn_egg|Magma Cube Spawn Egg|0
+I|piglin_spawn_egg|Piglin Spawn Egg|0
+I|piglin_brute_spawn_egg|Piglin Brute Spawn Egg|0
+I|strider_spawn_egg|Strider Spawn Egg|0
+I|zoglin_spawn_egg|Zoglin Spawn Egg|0
+I|zombified_piglin_spawn_egg|Zombified Piglin Spawn Egg|0
+I|ender_dragon_spawn_egg|Ender Dragon Spawn Egg|0
+I|enderman_spawn_egg|Enderman Spawn Egg|0
+I|endermite_spawn_egg|Endermite Spawn Egg|0
+I|shulker_spawn_egg|Shulker Spawn Egg|0
+I|experience_bottle|Bottle o' Enchanting|0
+I|fire_charge|Fire Charge|0
+I|wind_charge|Wind Charge|0
+I|writable_book|Book and Quill|0
+I|written_book|Written Book|0
+I|breeze_rod|Breeze Rod|0
+I|mace|Mace|500
+I|item_frame|Item Frame|0
+I|glow_item_frame|Glow Item Frame|0
+I|flower_pot|Flower Pot|0
+I|carrot|Carrot|0
+I|potato|Potato|0
+I|baked_potato|Baked Potato|0
+I|poisonous_potato|Poisonous Potato|0
+I|map|Empty Map|0
+I|golden_carrot|Golden Carrot|0
+I|skeleton_skull|Skeleton Skull|0
+I|wither_skeleton_skull|Wither Skeleton Skull|0
+I|player_head|Player Head|0
+I|zombie_head|Zombie Head|0
+I|creeper_head|Creeper Head|0
+I|dragon_head|Dragon Head|0
+I|piglin_head|Piglin Head|0
+I|nether_star|Nether Star|0
+I|pumpkin_pie|Pumpkin Pie|0
+I|firework_rocket|Firework Rocket|0
+I|firework_star|Firework Star|0
+I|enchanted_book|Enchanted Book|0
+I|nether_brick|Nether Brick|0
+I|resin_brick|Resin Brick|0
+I|prismarine_shard|Prismarine Shard|0
+I|prismarine_crystals|Prismarine Crystals|0
+I|rabbit|Raw Rabbit|0
+I|cooked_rabbit|Cooked Rabbit|0
+I|rabbit_stew|Rabbit Stew|0
+I|rabbit_foot|Rabbit's Foot|0
+I|rabbit_hide|Rabbit Hide|0
+I|armor_stand|Armor Stand|0
+I|copper_horse_armor|Copper Horse Armor|0
+I|iron_horse_armor|Iron Horse Armor|0
+I|golden_horse_armor|Golden Horse Armor|0
+I|diamond_horse_armor|Diamond Horse Armor|0
+I|netherite_horse_armor|Netherite Horse Armor|0
+I|leather_horse_armor|Leather Horse Armor|0
+I|lead|Lead|0
+I|name_tag|Name Tag|0
+I|command_block_minecart|Minecart with Command Block|0
+I|mutton|Raw Mutton|0
+I|cooked_mutton|Cooked Mutton|0
+I|white_banner|White Banner|0
+I|orange_banner|Orange Banner|0
+I|magenta_banner|Magenta Banner|0
+I|light_blue_banner|Light Blue Banner|0
+I|yellow_banner|Yellow Banner|0
+I|lime_banner|Lime Banner|0
+I|pink_banner|Pink Banner|0
+I|gray_banner|Gray Banner|0
+I|light_gray_banner|Light Gray Banner|0
+I|cyan_banner|Cyan Banner|0
+I|purple_banner|Purple Banner|0
+I|blue_banner|Blue Banner|0
+I|brown_banner|Brown Banner|0
+I|green_banner|Green Banner|0
+I|red_banner|Red Banner|0
+I|black_banner|Black Banner|0
+I|end_crystal|End Crystal|0
+I|chorus_fruit|Chorus Fruit|0
+I|popped_chorus_fruit|Popped Chorus Fruit|0
+I|torchflower_seeds|Torchflower Seeds|0
+I|pitcher_pod|Pitcher Pod|0
+I|beetroot|Beetroot|0
+I|beetroot_seeds|Beetroot Seeds|0
+I|beetroot_soup|Beetroot Soup|0
+I|dragon_breath|Dragon's Breath|0
+I|splash_potion|Splash Water Bottle|0
+I|spectral_arrow|Spectral Arrow|0
+I|tipped_arrow|Arrow of Poison|0
+I|lingering_potion|Lingering Water Bottle|0
+I|shield|Shield|336
+I|wooden_spear|Wooden Spear|59
+I|stone_spear|Stone Spear|131
+I|copper_spear|Copper Spear|190
+I|iron_spear|Iron Spear|250
+I|golden_spear|Golden Spear|32
+I|diamond_spear|Diamond Spear|1561
+I|netherite_spear|Netherite Spear|2031
+I|totem_of_undying|Totem of Undying|0
+I|shulker_shell|Shulker Shell|0
+I|iron_nugget|Iron Nugget|0
+I|copper_nugget|Copper Nugget|0
+I|knowledge_book|Knowledge Book|0
+I|debug_stick|Debug Stick|0
+I|music_disc_13|Music Disc|0
+I|music_disc_cat|Music Disc|0
+I|music_disc_blocks|Music Disc|0
+I|music_disc_bounce|Music Disc|0
+I|music_disc_chirp|Music Disc|0
+I|music_disc_creator|Music Disc|0
+I|music_disc_creator_music_box|Music Disc|0
+I|music_disc_far|Music Disc|0
+I|music_disc_flurry|Music Disc|0
+I|music_disc_lava_chicken|Music Disc|0
+I|music_disc_mall|Music Disc|0
+I|music_disc_mellohi|Music Disc|0
+I|music_disc_stal|Music Disc|0
+I|music_disc_strad|Music Disc|0
+I|music_disc_ward|Music Disc|0
+I|music_disc_11|Music Disc|0
+I|music_disc_wait|Music Disc|0
+I|music_disc_otherside|Music Disc|0
+I|music_disc_relic|Music Disc|0
+I|music_disc_5|Music Disc|0
+I|music_disc_pigstep|Music Disc|0
+I|music_disc_precipice|Music Disc|0
+I|music_disc_tears|Music Disc|0
+I|disc_fragment_5|Disc Fragment|0
+I|trident|Trident|250
+I|nautilus_shell|Nautilus Shell|0
+I|iron_nautilus_armor|Iron Nautilus Armor|0
+I|golden_nautilus_armor|Golden Nautilus Armor|0
+I|diamond_nautilus_armor|Diamond Nautilus Armor|0
+I|netherite_nautilus_armor|Netherite Nautilus Armor|0
+I|copper_nautilus_armor|Copper Nautilus Armor|0
+I|heart_of_the_sea|Heart of the Sea|0
+I|crossbow|Crossbow|465
+I|suspicious_stew|Suspicious Stew|0
+I|loom|Loom|0
+I|flower_banner_pattern|Flower Charge Banner Pattern|0
+I|creeper_banner_pattern|Creeper Charge Banner Pattern|0
+I|skull_banner_pattern|Skull Charge Banner Pattern|0
+I|mojang_banner_pattern|Thing Banner Pattern|0
+I|globe_banner_pattern|Globe Banner Pattern|0
+I|piglin_banner_pattern|Snout Banner Pattern|0
+I|flow_banner_pattern|Flow Banner Pattern|0
+I|guster_banner_pattern|Guster Banner Pattern|0
+I|field_masoned_banner_pattern|Field Masoned Banner Pattern|0
+I|bordure_indented_banner_pattern|Bordure Indented Banner Pattern|0
+I|goat_horn|Goat Horn|0
+I|composter|Composter|0
+I|barrel|Barrel|0
+I|smoker|Smoker|0
+I|blast_furnace|Blast Furnace|0
+I|cartography_table|Cartography Table|0
+I|fletching_table|Fletching Table|0
+I|grindstone|Grindstone|0
+I|smithing_table|Smithing Table|0
+I|stonecutter|Stonecutter|0
+I|bell|Bell|0
+I|lantern|Lantern|0
+I|soul_lantern|Soul Lantern|0
+I|copper_lantern|Copper Lantern|0
+I|exposed_copper_lantern|Exposed Copper Lantern|0
+I|weathered_copper_lantern|Weathered Copper Lantern|0
+I|oxidized_copper_lantern|Oxidized Copper Lantern|0
+I|waxed_copper_lantern|Waxed Copper Lantern|0
+I|waxed_exposed_copper_lantern|Waxed Exposed Copper Lantern|0
+I|waxed_weathered_copper_lantern|Waxed Weathered Copper Lantern|0
+I|waxed_oxidized_copper_lantern|Waxed Oxidized Copper Lantern|0
+I|sweet_berries|Sweet Berries|0
+I|glow_berries|Glow Berries|0
+I|campfire|Campfire|0
+I|soul_campfire|Soul Campfire|0
+I|shroomlight|Shroomlight|0
+I|honeycomb|Honeycomb|0
+I|bee_nest|Bee Nest|0
+I|beehive|Beehive|0
+I|honey_bottle|Honey Bottle|0
+I|honeycomb_block|Honeycomb Block|0
+I|lodestone|Lodestone|0
+I|crying_obsidian|Crying Obsidian|0
+I|blackstone|Blackstone|0
+I|blackstone_slab|Blackstone Slab|0
+I|blackstone_stairs|Blackstone Stairs|0
+I|gilded_blackstone|Gilded Blackstone|0
+I|polished_blackstone|Polished Blackstone|0
+I|polished_blackstone_slab|Polished Blackstone Slab|0
+I|polished_blackstone_stairs|Polished Blackstone Stairs|0
+I|chiseled_polished_blackstone|Chiseled Polished Blackstone|0
+I|polished_blackstone_bricks|Polished Blackstone Bricks|0
+I|polished_blackstone_brick_slab|Polished Blackstone Brick Slab|0
+I|polished_blackstone_brick_stairs|Polished Blackstone Brick Stairs|0
+I|cracked_polished_blackstone_bricks|Cracked Polished Blackstone Bricks|0
+I|respawn_anchor|Respawn Anchor|0
+I|candle|Candle|0
+I|white_candle|White Candle|0
+I|orange_candle|Orange Candle|0
+I|magenta_candle|Magenta Candle|0
+I|light_blue_candle|Light Blue Candle|0
+I|yellow_candle|Yellow Candle|0
+I|lime_candle|Lime Candle|0
+I|pink_candle|Pink Candle|0
+I|gray_candle|Gray Candle|0
+I|light_gray_candle|Light Gray Candle|0
+I|cyan_candle|Cyan Candle|0
+I|purple_candle|Purple Candle|0
+I|blue_candle|Blue Candle|0
+I|brown_candle|Brown Candle|0
+I|green_candle|Green Candle|0
+I|red_candle|Red Candle|0
+I|black_candle|Black Candle|0
+I|small_amethyst_bud|Small Amethyst Bud|0
+I|medium_amethyst_bud|Medium Amethyst Bud|0
+I|large_amethyst_bud|Large Amethyst Bud|0
+I|amethyst_cluster|Amethyst Cluster|0
+I|ice_crystal|Ice Crystal|0
+I|icicle|Icicle|0
+I|pointed_dripstone|Pointed Dripstone|0
+I|sulfur_spike|Sulfur Spike|0
+I|ochre_froglight|Ochre Froglight|0
+I|verdant_froglight|Verdant Froglight|0
+I|pearlescent_froglight|Pearlescent Froglight|0
+I|frogspawn|Frogspawn|0
+I|echo_shard|Echo Shard|0
+I|brush|Brush|64
+I|netherite_upgrade_smithing_template|Netherite Upgrade|0
+I|sentry_armor_trim_smithing_template|Sentry Armor Trim|0
+I|dune_armor_trim_smithing_template|Dune Armor Trim|0
+I|coast_armor_trim_smithing_template|Coast Armor Trim|0
+I|wild_armor_trim_smithing_template|Wild Armor Trim|0
+I|ward_armor_trim_smithing_template|Ward Armor Trim|0
+I|eye_armor_trim_smithing_template|Eye Armor Trim|0
+I|vex_armor_trim_smithing_template|Vex Armor Trim|0
+I|tide_armor_trim_smithing_template|Tide Armor Trim|0
+I|snout_armor_trim_smithing_template|Snout Armor Trim|0
+I|rib_armor_trim_smithing_template|Rib Armor Trim|0
+I|spire_armor_trim_smithing_template|Spire Armor Trim|0
+I|wayfinder_armor_trim_smithing_template|Wayfinder Armor Trim|0
+I|shaper_armor_trim_smithing_template|Shaper Armor Trim|0
+I|silence_armor_trim_smithing_template|Silence Armor Trim|0
+I|raiser_armor_trim_smithing_template|Raiser Armor Trim|0
+I|host_armor_trim_smithing_template|Host Armor Trim|0
+I|flow_armor_trim_smithing_template|Flow Armor Trim|0
+I|bolt_armor_trim_smithing_template|Bolt Armor Trim|0
+I|angler_pottery_sherd|Angler Pottery Sherd|0
+I|archer_pottery_sherd|Archer Pottery Sherd|0
+I|arms_up_pottery_sherd|Arms Up Pottery Sherd|0
+I|blade_pottery_sherd|Blade Pottery Sherd|0
+I|brewer_pottery_sherd|Brewer Pottery Sherd|0
+I|burn_pottery_sherd|Burn Pottery Sherd|0
+I|danger_pottery_sherd|Danger Pottery Sherd|0
+I|explorer_pottery_sherd|Explorer Pottery Sherd|0
+I|flow_pottery_sherd|Flow Pottery Sherd|0
+I|friend_pottery_sherd|Friend Pottery Sherd|0
+I|guster_pottery_sherd|Guster Pottery Sherd|0
+I|heart_pottery_sherd|Heart Pottery Sherd|0
+I|heartbreak_pottery_sherd|Heartbreak Pottery Sherd|0
+I|howl_pottery_sherd|Howl Pottery Sherd|0
+I|miner_pottery_sherd|Miner Pottery Sherd|0
+I|mourner_pottery_sherd|Mourner Pottery Sherd|0
+I|plenty_pottery_sherd|Plenty Pottery Sherd|0
+I|prize_pottery_sherd|Prize Pottery Sherd|0
+I|scrape_pottery_sherd|Scrape Pottery Sherd|0
+I|sheaf_pottery_sherd|Sheaf Pottery Sherd|0
+I|shelter_pottery_sherd|Shelter Pottery Sherd|0
+I|skull_pottery_sherd|Skull Pottery Sherd|0
+I|snort_pottery_sherd|Snort Pottery Sherd|0
+I|copper_grate|Copper Grate|0
+I|exposed_copper_grate|Exposed Copper Grate|0
+I|weathered_copper_grate|Weathered Copper Grate|0
+I|oxidized_copper_grate|Oxidized Copper Grate|0
+I|waxed_copper_grate|Waxed Copper Grate|0
+I|waxed_exposed_copper_grate|Waxed Exposed Copper Grate|0
+I|waxed_weathered_copper_grate|Waxed Weathered Copper Grate|0
+I|waxed_oxidized_copper_grate|Waxed Oxidized Copper Grate|0
+I|copper_bulb|Copper Bulb|0
+I|exposed_copper_bulb|Exposed Copper Bulb|0
+I|weathered_copper_bulb|Weathered Copper Bulb|0
+I|oxidized_copper_bulb|Oxidized Copper Bulb|0
+I|waxed_copper_bulb|Waxed Copper Bulb|0
+I|waxed_exposed_copper_bulb|Waxed Exposed Copper Bulb|0
+I|waxed_weathered_copper_bulb|Waxed Weathered Copper Bulb|0
+I|waxed_oxidized_copper_bulb|Waxed Oxidized Copper Bulb|0
+I|copper_chest|Copper Chest|0
+I|exposed_copper_chest|Exposed Copper Chest|0
+I|weathered_copper_chest|Weathered Copper Chest|0
+I|oxidized_copper_chest|Oxidized Copper Chest|0
+I|waxed_copper_chest|Waxed Copper Chest|0
+I|waxed_exposed_copper_chest|Waxed Exposed Copper Chest|0
+I|waxed_weathered_copper_chest|Waxed Weathered Copper Chest|0
+I|waxed_oxidized_copper_chest|Waxed Oxidized Copper Chest|0
+I|copper_golem_statue|Copper Golem Statue|0
+I|exposed_copper_golem_statue|Exposed Copper Golem Statue|0
+I|weathered_copper_golem_statue|Weathered Copper Golem Statue|0
+I|oxidized_copper_golem_statue|Oxidized Copper Golem Statue|0
+I|waxed_copper_golem_statue|Waxed Copper Golem Statue|0
+I|waxed_exposed_copper_golem_statue|Waxed Exposed Copper Golem Statue|0
+I|waxed_weathered_copper_golem_statue|Waxed Weathered Copper Golem Statue|0
+I|waxed_oxidized_copper_golem_statue|Waxed Oxidized Copper Golem Statue|0
+I|trial_spawner|Trial Spawner|0
+I|trial_key|Trial Key|0
+I|ominous_trial_key|Ominous Trial Key|0
+I|vault|Vault|0
+I|ominous_bottle|Ominous Bottle|0
+B|air|air|false||AirBlock
+B|stone|stone|true||Block
+B|granite|granite|true||Block
+B|polished_granite|polished_granite|true||Block
+B|diorite|diorite|true||Block
+B|polished_diorite|polished_diorite|true||Block
+B|andesite|andesite|true||Block
+B|polished_andesite|polished_andesite|true||Block
+B|grass_block|grass_block|true||GrassBlock
+B|dirt|dirt|true||Block
+B|coarse_dirt|coarse_dirt|true||Block
+B|podzol|podzol|true||SnowyBlock
+B|cobblestone|cobblestone|true||Block
+B|oak_planks|oak_planks|true||Block
+B|spruce_planks|spruce_planks|true||Block
+B|birch_planks|birch_planks|true||Block
+B|jungle_planks|jungle_planks|true||Block
+B|acacia_planks|acacia_planks|true||Block
+B|cherry_planks|cherry_planks|true||Block
+B|dark_oak_planks|dark_oak_planks|true||Block
+B|pale_oak_wood|pale_oak_wood|true||RotatedPillarBlock
+B|pale_oak_planks|pale_oak_planks|true||Block
+B|mangrove_planks|mangrove_planks|true||Block
+B|poplar_planks|poplar_planks|true||Block
+B|bamboo_planks|bamboo_planks|true||Block
+B|bamboo_mosaic|bamboo_mosaic|true||Block
+B|oak_sapling|oak_sapling|false||SaplingBlock
+B|spruce_sapling|spruce_sapling|false||SaplingBlock
+B|birch_sapling|birch_sapling|false||SaplingBlock
+B|jungle_sapling|jungle_sapling|false||SaplingBlock
+B|acacia_sapling|acacia_sapling|false||SaplingBlock
+B|cherry_sapling|cherry_sapling|false||SaplingBlock
+B|dark_oak_sapling|dark_oak_sapling|false||SaplingBlock
+B|pale_oak_sapling|pale_oak_sapling|false||SaplingBlock
+B|mangrove_propagule|mangrove_propagule|false||MangrovePropaguleBlock
+B|poplar_sapling|poplar_sapling|false||SaplingBlock
+B|bedrock|bedrock|true||Block
+B|water|air|false||LiquidBlock
+B|lava|air|false||LiquidBlock
+B|sand|sand|true||SandBlock
+B|suspicious_sand|suspicious_sand|true||BrushableBlock
+B|red_sand|red_sand|true||SandBlock
+B|gravel|gravel|true||ColoredFallingBlock
+B|suspicious_gravel|suspicious_gravel|true||BrushableBlock
+B|gold_ore|gold_ore|true||DropExperienceBlock
+B|deepslate_gold_ore|deepslate_gold_ore|true||DropExperienceBlock
+B|iron_ore|iron_ore|true||DropExperienceBlock
+B|deepslate_iron_ore|deepslate_iron_ore|true||DropExperienceBlock
+B|coal_ore|coal_ore|true||DropExperienceBlock
+B|deepslate_coal_ore|deepslate_coal_ore|true||DropExperienceBlock
+B|nether_gold_ore|nether_gold_ore|true||DropExperienceBlock
+B|oak_log|oak_log|true||RotatedPillarBlock
+B|spruce_log|spruce_log|true||RotatedPillarBlock
+B|birch_log|birch_log|true||RotatedPillarBlock
+B|jungle_log|jungle_log|true||RotatedPillarBlock
+B|acacia_log|acacia_log|true||RotatedPillarBlock
+B|cherry_log|cherry_log|true||RotatedPillarBlock
+B|dark_oak_log|dark_oak_log|true||RotatedPillarBlock
+B|pale_oak_log|pale_oak_log|true||RotatedPillarBlock
+B|mangrove_log|mangrove_log|true||RotatedPillarBlock
+B|poplar_log|poplar_log|true||RotatedPillarBlock
+B|mangrove_roots|mangrove_roots|true||MangroveRootsBlock
+B|muddy_mangrove_roots|muddy_mangrove_roots|true||RotatedPillarBlock
+B|bamboo_block|bamboo_block|true||RotatedPillarBlock
+B|stripped_spruce_log|stripped_spruce_log|true||RotatedPillarBlock
+B|stripped_birch_log|stripped_birch_log|true||RotatedPillarBlock
+B|stripped_jungle_log|stripped_jungle_log|true||RotatedPillarBlock
+B|stripped_acacia_log|stripped_acacia_log|true||RotatedPillarBlock
+B|stripped_cherry_log|stripped_cherry_log|true||RotatedPillarBlock
+B|stripped_dark_oak_log|stripped_dark_oak_log|true||RotatedPillarBlock
+B|stripped_pale_oak_log|stripped_pale_oak_log|true||RotatedPillarBlock
+B|stripped_oak_log|stripped_oak_log|true||RotatedPillarBlock
+B|stripped_mangrove_log|stripped_mangrove_log|true||RotatedPillarBlock
+B|stripped_poplar_log|stripped_poplar_log|true||RotatedPillarBlock
+B|stripped_bamboo_block|stripped_bamboo_block|true||RotatedPillarBlock
+B|oak_wood|oak_wood|true||RotatedPillarBlock
+B|spruce_wood|spruce_wood|true||RotatedPillarBlock
+B|birch_wood|birch_wood|true||RotatedPillarBlock
+B|jungle_wood|jungle_wood|true||RotatedPillarBlock
+B|acacia_wood|acacia_wood|true||RotatedPillarBlock
+B|cherry_wood|cherry_wood|true||RotatedPillarBlock
+B|dark_oak_wood|dark_oak_wood|true||RotatedPillarBlock
+B|mangrove_wood|mangrove_wood|true||RotatedPillarBlock
+B|poplar_wood|poplar_wood|true||RotatedPillarBlock
+B|stripped_oak_wood|stripped_oak_wood|true||RotatedPillarBlock
+B|stripped_spruce_wood|stripped_spruce_wood|true||RotatedPillarBlock
+B|stripped_birch_wood|stripped_birch_wood|true||RotatedPillarBlock
+B|stripped_jungle_wood|stripped_jungle_wood|true||RotatedPillarBlock
+B|stripped_acacia_wood|stripped_acacia_wood|true||RotatedPillarBlock
+B|stripped_cherry_wood|stripped_cherry_wood|true||RotatedPillarBlock
+B|stripped_dark_oak_wood|stripped_dark_oak_wood|true||RotatedPillarBlock
+B|stripped_pale_oak_wood|stripped_pale_oak_wood|true||RotatedPillarBlock
+B|stripped_mangrove_wood|stripped_mangrove_wood|true||RotatedPillarBlock
+B|stripped_poplar_wood|stripped_poplar_wood|true||RotatedPillarBlock
+B|oak_leaves|oak_leaves|true||TintedParticleLeavesBlock
+B|spruce_leaves|spruce_leaves|true||LeavesBlock
+B|birch_leaves|birch_leaves|true||TintedParticleLeavesBlock
+B|jungle_leaves|jungle_leaves|true||TintedParticleLeavesBlock
+B|acacia_leaves|acacia_leaves|true||TintedParticleLeavesBlock
+B|cherry_leaves|cherry_leaves|true||UntintedParticleLeavesBlock
+B|dark_oak_leaves|dark_oak_leaves|true||TintedParticleLeavesBlock
+B|pale_oak_leaves|pale_oak_leaves|true||UntintedParticleLeavesBlock
+B|mangrove_leaves|mangrove_leaves|true||MangroveLeavesBlock
+B|red_poplar_leaves|red_poplar_leaves|true||UntintedParticleLeavesBlock
+B|orange_poplar_leaves|orange_poplar_leaves|true||UntintedParticleLeavesBlock
+B|yellow_poplar_leaves|yellow_poplar_leaves|true||UntintedParticleLeavesBlock
+B|azalea_leaves|azalea_leaves|true||UntintedParticleLeavesBlock
+B|flowering_azalea_leaves|flowering_azalea_leaves|true||UntintedParticleLeavesBlock
+B|sponge|sponge|true||SpongeBlock
+B|wet_sponge|wet_sponge|true||WetSpongeBlock
+B|glass|glass|true||TransparentBlock
+B|lapis_ore|lapis_ore|true||DropExperienceBlock
+B|deepslate_lapis_ore|deepslate_lapis_ore|true||DropExperienceBlock
+B|lapis_block|lapis_block|true||Block
+B|dispenser|dispenser|true|DispenserBlock|DispenserBlock
+B|sandstone|sandstone|true||Block
+B|chiseled_sandstone|chiseled_sandstone|true||Block
+B|cut_sandstone|cut_sandstone|true||Block
+B|note_block|note_block|true|NoteBlock|NoteBlock
+B|white_bed|white_bed|true|AbstractBedBlock|BedBlock
+B|orange_bed|orange_bed|true|AbstractBedBlock|BedBlock
+B|magenta_bed|magenta_bed|true|AbstractBedBlock|BedBlock
+B|light_blue_bed|light_blue_bed|true|AbstractBedBlock|BedBlock
+B|yellow_bed|yellow_bed|true|AbstractBedBlock|BedBlock
+B|lime_bed|lime_bed|true|AbstractBedBlock|BedBlock
+B|pink_bed|pink_bed|true|AbstractBedBlock|BedBlock
+B|gray_bed|gray_bed|true|AbstractBedBlock|BedBlock
+B|light_gray_bed|light_gray_bed|true|AbstractBedBlock|BedBlock
+B|cyan_bed|cyan_bed|true|AbstractBedBlock|BedBlock
+B|purple_bed|purple_bed|true|AbstractBedBlock|BedBlock
+B|blue_bed|blue_bed|true|AbstractBedBlock|BedBlock
+B|brown_bed|brown_bed|true|AbstractBedBlock|BedBlock
+B|green_bed|green_bed|true|AbstractBedBlock|BedBlock
+B|red_bed|red_bed|true|AbstractBedBlock|BedBlock
+B|black_bed|black_bed|true|AbstractBedBlock|BedBlock
+B|straw_bed|straw_bed|true|AbstractBedBlock|StrawBedBlock
+B|powered_rail|powered_rail|false||PoweredRailBlock
+B|detector_rail|detector_rail|false||DetectorRailBlock
+B|sticky_piston|sticky_piston|true||PistonBaseBlock
+B|cobweb|cobweb|false||WebBlock
+B|short_grass|short_grass|false||TallGrassBlock
+B|fern|fern|false||TallGrassBlock
+B|dead_bush|dead_bush|false||DryVegetationBlock
+B|bush|bush|false||BushBlock
+B|red_shrub|red_shrub|false||BushBlock
+B|short_dry_grass|short_dry_grass|false||ShortDryGrassBlock
+B|tall_dry_grass|tall_dry_grass|false||TallDryGrassBlock
+B|seagrass|seagrass|false||SeagrassBlock
+B|tall_seagrass|air|false||TallSeagrassBlock
+B|piston|piston|true||PistonBaseBlock
+B|piston_head|air|true||PistonHeadBlock
+B|white_wool|white_wool|true||Block
+B|orange_wool|orange_wool|true||Block
+B|magenta_wool|magenta_wool|true||Block
+B|light_blue_wool|light_blue_wool|true||Block
+B|yellow_wool|yellow_wool|true||Block
+B|lime_wool|lime_wool|true||Block
+B|pink_wool|pink_wool|true||Block
+B|gray_wool|gray_wool|true||Block
+B|light_gray_wool|light_gray_wool|true||Block
+B|cyan_wool|cyan_wool|true||Block
+B|purple_wool|purple_wool|true||Block
+B|blue_wool|blue_wool|true||Block
+B|brown_wool|brown_wool|true||Block
+B|green_wool|green_wool|true||Block
+B|red_wool|red_wool|true||Block
+B|black_wool|black_wool|true||Block
+B|white_wool_stairs|white_wool_stairs|true||StairBlock
+B|orange_wool_stairs|orange_wool_stairs|true||StairBlock
+B|magenta_wool_stairs|magenta_wool_stairs|true||StairBlock
+B|light_blue_wool_stairs|light_blue_wool_stairs|true||StairBlock
+B|yellow_wool_stairs|yellow_wool_stairs|true||StairBlock
+B|lime_wool_stairs|lime_wool_stairs|true||StairBlock
+B|pink_wool_stairs|pink_wool_stairs|true||StairBlock
+B|gray_wool_stairs|gray_wool_stairs|true||StairBlock
+B|light_gray_wool_stairs|light_gray_wool_stairs|true||StairBlock
+B|cyan_wool_stairs|cyan_wool_stairs|true||StairBlock
+B|purple_wool_stairs|purple_wool_stairs|true||StairBlock
+B|blue_wool_stairs|blue_wool_stairs|true||StairBlock
+B|brown_wool_stairs|brown_wool_stairs|true||StairBlock
+B|green_wool_stairs|green_wool_stairs|true||StairBlock
+B|red_wool_stairs|red_wool_stairs|true||StairBlock
+B|black_wool_stairs|black_wool_stairs|true||StairBlock
+B|white_wool_slab|white_wool_slab|true||SlabBlock
+B|orange_wool_slab|orange_wool_slab|true||SlabBlock
+B|magenta_wool_slab|magenta_wool_slab|true||SlabBlock
+B|light_blue_wool_slab|light_blue_wool_slab|true||SlabBlock
+B|yellow_wool_slab|yellow_wool_slab|true||SlabBlock
+B|lime_wool_slab|lime_wool_slab|true||SlabBlock
+B|pink_wool_slab|pink_wool_slab|true||SlabBlock
+B|gray_wool_slab|gray_wool_slab|true||SlabBlock
+B|light_gray_wool_slab|light_gray_wool_slab|true||SlabBlock
+B|cyan_wool_slab|cyan_wool_slab|true||SlabBlock
+B|purple_wool_slab|purple_wool_slab|true||SlabBlock
+B|blue_wool_slab|blue_wool_slab|true||SlabBlock
+B|brown_wool_slab|brown_wool_slab|true||SlabBlock
+B|green_wool_slab|green_wool_slab|true||SlabBlock
+B|red_wool_slab|red_wool_slab|true||SlabBlock
+B|black_wool_slab|black_wool_slab|true||SlabBlock
+B|moving_piston|air|false|MovingPistonBlock|MovingPistonBlock
+B|dandelion|dandelion|false||FlowerBlock
+B|golden_dandelion|golden_dandelion|false||FlowerBlock
+B|torchflower|torchflower|false||FlowerBlock
+B|poppy|poppy|false||FlowerBlock
+B|blue_orchid|blue_orchid|false||FlowerBlock
+B|allium|allium|false||FlowerBlock
+B|azure_bluet|azure_bluet|false||FlowerBlock
+B|red_tulip|red_tulip|false||FlowerBlock
+B|orange_tulip|orange_tulip|false||FlowerBlock
+B|white_tulip|white_tulip|false||FlowerBlock
+B|pink_tulip|pink_tulip|false||FlowerBlock
+B|oxeye_daisy|oxeye_daisy|false||FlowerBlock
+B|cornflower|cornflower|false||FlowerBlock
+B|wither_rose|wither_rose|false||WitherRoseBlock
+B|lily_of_the_valley|lily_of_the_valley|false||FlowerBlock
+B|brown_mushroom|brown_mushroom|false||MushroomBlock
+B|red_mushroom|red_mushroom|false||MushroomBlock
+B|gold_block|gold_block|true||Block
+B|iron_block|iron_block|true||Block
+B|bricks|bricks|true||Block
+B|tnt|tnt|true|TntBlock|TntBlock
+B|bookshelf|bookshelf|true||Block
+B|chiseled_bookshelf|chiseled_bookshelf|true|ChiseledBookShelfBlock|ChiseledBookShelfBlock
+B|acacia_shelf|acacia_shelf|true|ShelfBlock|ShelfBlock
+B|bamboo_shelf|bamboo_shelf|true|ShelfBlock|ShelfBlock
+B|birch_shelf|birch_shelf|true|ShelfBlock|ShelfBlock
+B|cherry_shelf|cherry_shelf|true|ShelfBlock|ShelfBlock
+B|crimson_shelf|crimson_shelf|true|ShelfBlock|ShelfBlock
+B|dark_oak_shelf|dark_oak_shelf|true|ShelfBlock|ShelfBlock
+B|jungle_shelf|jungle_shelf|true|ShelfBlock|ShelfBlock
+B|mangrove_shelf|mangrove_shelf|true|ShelfBlock|ShelfBlock
+B|oak_shelf|oak_shelf|true|ShelfBlock|ShelfBlock
+B|pale_oak_shelf|pale_oak_shelf|true|ShelfBlock|ShelfBlock
+B|poplar_shelf|poplar_shelf|true|ShelfBlock|ShelfBlock
+B|spruce_shelf|spruce_shelf|true|ShelfBlock|ShelfBlock
+B|warped_shelf|warped_shelf|true|ShelfBlock|ShelfBlock
+B|mossy_cobblestone|mossy_cobblestone|true||Block
+B|obsidian|obsidian|true||Block
+B|torch|torch|false||TorchBlock
+B|wall_torch|torch|false||WallTorchBlock
+B|fire|air|false||FireBlock
+B|soul_fire|air|false||SoulFireBlock
+B|spawner|spawner|true||SpawnerBlock
+B|creaking_heart|creaking_heart|true||CreakingHeartBlock
+B|oak_stairs|oak_stairs|true||StairBlock
+B|chest|chest|true|ChestBlock|ChestBlock
+B|redstone_wire|redstone|false|RedstoneWireBlock|RedstoneWireBlock
+B|diamond_ore|diamond_ore|true||DropExperienceBlock
+B|deepslate_diamond_ore|deepslate_diamond_ore|true||DropExperienceBlock
+B|diamond_block|diamond_block|true||Block
+B|crafting_table|crafting_table|true|CraftingTableBlock|CraftingTableBlock
+B|wheat|wheat_seeds|false||CropBlock
+B|farmland|farmland|true||FarmlandBlock
+B|furnace|furnace|true|AbstractFurnaceBlock|FurnaceBlock
+B|oak_sign|oak_sign|false|SignBlock|StandingSignBlock
+B|spruce_sign|spruce_sign|false|SignBlock|StandingSignBlock
+B|birch_sign|birch_sign|false|SignBlock|StandingSignBlock
+B|acacia_sign|acacia_sign|false|SignBlock|StandingSignBlock
+B|cherry_sign|cherry_sign|false|SignBlock|StandingSignBlock
+B|jungle_sign|jungle_sign|false|SignBlock|StandingSignBlock
+B|dark_oak_sign|dark_oak_sign|false|SignBlock|StandingSignBlock
+B|pale_oak_sign|pale_oak_sign|false|SignBlock|StandingSignBlock
+B|mangrove_sign|mangrove_sign|false|SignBlock|StandingSignBlock
+B|poplar_sign|poplar_sign|false|SignBlock|StandingSignBlock
+B|bamboo_sign|bamboo_sign|false|SignBlock|StandingSignBlock
+B|oak_door|oak_door|true|DoorBlock|DoorBlock
+B|ladder|ladder|true||LadderBlock
+B|rail|rail|false||RailBlock
+B|cobblestone_stairs|cobblestone_stairs|true||StairBlock
+B|oak_wall_sign|oak_sign|false|SignBlock|WallSignBlock
+B|spruce_wall_sign|spruce_sign|false|SignBlock|WallSignBlock
+B|birch_wall_sign|birch_sign|false|SignBlock|WallSignBlock
+B|acacia_wall_sign|acacia_sign|false|SignBlock|WallSignBlock
+B|cherry_wall_sign|cherry_sign|false|SignBlock|WallSignBlock
+B|jungle_wall_sign|jungle_sign|false|SignBlock|WallSignBlock
+B|dark_oak_wall_sign|dark_oak_sign|false|SignBlock|WallSignBlock
+B|pale_oak_wall_sign|pale_oak_sign|false|SignBlock|WallSignBlock
+B|mangrove_wall_sign|mangrove_sign|false|SignBlock|WallSignBlock
+B|poplar_wall_sign|poplar_sign|false|SignBlock|WallSignBlock
+B|bamboo_wall_sign|bamboo_sign|false|SignBlock|WallSignBlock
+B|oak_hanging_sign|oak_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|spruce_hanging_sign|spruce_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|birch_hanging_sign|birch_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|acacia_hanging_sign|acacia_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|cherry_hanging_sign|cherry_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|jungle_hanging_sign|jungle_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|dark_oak_hanging_sign|dark_oak_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|pale_oak_hanging_sign|pale_oak_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|crimson_hanging_sign|crimson_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|warped_hanging_sign|warped_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|mangrove_hanging_sign|mangrove_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|poplar_hanging_sign|poplar_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|bamboo_hanging_sign|bamboo_hanging_sign|false|CeilingHangingSignBlock,SignBlock|CeilingHangingSignBlock
+B|oak_wall_hanging_sign|oak_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|spruce_wall_hanging_sign|spruce_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|birch_wall_hanging_sign|birch_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|acacia_wall_hanging_sign|acacia_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|cherry_wall_hanging_sign|cherry_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|jungle_wall_hanging_sign|jungle_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|dark_oak_wall_hanging_sign|dark_oak_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|pale_oak_wall_hanging_sign|pale_oak_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|mangrove_wall_hanging_sign|mangrove_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|poplar_wall_hanging_sign|poplar_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|crimson_wall_hanging_sign|crimson_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|warped_wall_hanging_sign|warped_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|bamboo_wall_hanging_sign|bamboo_hanging_sign|true|SignBlock,WallHangingSignBlock|WallHangingSignBlock
+B|lever|lever|false|LeverBlock|LeverBlock
+B|stone_pressure_plate|stone_pressure_plate|false||PressurePlateBlock
+B|iron_door|iron_door|true|DoorBlock|DoorBlock
+B|oak_pressure_plate|oak_pressure_plate|false||PressurePlateBlock
+B|spruce_pressure_plate|spruce_pressure_plate|false||PressurePlateBlock
+B|birch_pressure_plate|birch_pressure_plate|false||PressurePlateBlock
+B|jungle_pressure_plate|jungle_pressure_plate|false||PressurePlateBlock
+B|acacia_pressure_plate|acacia_pressure_plate|false||PressurePlateBlock
+B|cherry_pressure_plate|cherry_pressure_plate|false||PressurePlateBlock
+B|dark_oak_pressure_plate|dark_oak_pressure_plate|false||PressurePlateBlock
+B|pale_oak_pressure_plate|pale_oak_pressure_plate|false||PressurePlateBlock
+B|mangrove_pressure_plate|mangrove_pressure_plate|false||PressurePlateBlock
+B|poplar_pressure_plate|poplar_pressure_plate|false||PressurePlateBlock
+B|bamboo_pressure_plate|bamboo_pressure_plate|false||PressurePlateBlock
+B|redstone_ore|redstone_ore|true|RedStoneOreBlock|RedStoneOreBlock
+B|deepslate_redstone_ore|deepslate_redstone_ore|true|RedStoneOreBlock|RedStoneOreBlock
+B|redstone_torch|redstone_torch|false||RedstoneTorchBlock
+B|redstone_wall_torch|redstone_torch|false||RedstoneWallTorchBlock
+B|stone_button|stone_button|false|ButtonBlock|ButtonBlock
+B|snow|snow|true||SnowLayerBlock
+B|ice|ice|true||IceBlock
+B|snow_block|snow_block|true||Block
+B|snow_bricks|snow_bricks|true||Block
+B|snow_brick_slab|snow_brick_slab|true||SlabBlock
+B|snow_brick_stairs|snow_brick_stairs|true||StairBlock
+B|snow_brick_wall|snow_brick_wall|true||WallBlock
+B|cactus|cactus|true||CactusBlock
+B|cactus_flower|cactus_flower|false||CactusFlowerBlock
+B|clay|clay|true||Block
+B|sugar_cane|sugar_cane|false||SugarCaneBlock
+B|jukebox|jukebox|true|JukeboxBlock|JukeboxBlock
+B|oak_fence|oak_fence|true|FenceBlock|FenceBlock
+B|netherrack|netherrack|true||NetherrackBlock
+B|soul_sand|soul_sand|true||SoulSandBlock
+B|soul_soil|soul_soil|true||Block
+B|basalt|basalt|true||RotatedPillarBlock
+B|polished_basalt|polished_basalt|true||RotatedPillarBlock
+B|soul_torch|soul_torch|false||TorchBlock
+B|soul_wall_torch|soul_torch|false||WallTorchBlock
+B|copper_torch|copper_torch|false||TorchBlock
+B|copper_wall_torch|copper_torch|false||WallTorchBlock
+B|glowstone|glowstone|true||Block
+B|nether_portal|air|false||NetherPortalBlock
+B|carved_pumpkin|carved_pumpkin|true||CarvedPumpkinBlock
+B|jack_o_lantern|jack_o_lantern|true||CarvedPumpkinBlock
+B|cake|cake|true|CakeBlock|CakeBlock
+B|repeater|repeater|true|RepeaterBlock|RepeaterBlock
+B|white_stained_glass|white_stained_glass|true||StainedGlassBlock
+B|orange_stained_glass|orange_stained_glass|true||StainedGlassBlock
+B|magenta_stained_glass|magenta_stained_glass|true||StainedGlassBlock
+B|light_blue_stained_glass|light_blue_stained_glass|true||StainedGlassBlock
+B|yellow_stained_glass|yellow_stained_glass|true||StainedGlassBlock
+B|lime_stained_glass|lime_stained_glass|true||StainedGlassBlock
+B|pink_stained_glass|pink_stained_glass|true||StainedGlassBlock
+B|gray_stained_glass|gray_stained_glass|true||StainedGlassBlock
+B|light_gray_stained_glass|light_gray_stained_glass|true||StainedGlassBlock
+B|cyan_stained_glass|cyan_stained_glass|true||StainedGlassBlock
+B|purple_stained_glass|purple_stained_glass|true||StainedGlassBlock
+B|blue_stained_glass|blue_stained_glass|true||StainedGlassBlock
+B|brown_stained_glass|brown_stained_glass|true||StainedGlassBlock
+B|green_stained_glass|green_stained_glass|true||StainedGlassBlock
+B|red_stained_glass|red_stained_glass|true||StainedGlassBlock
+B|black_stained_glass|black_stained_glass|true||StainedGlassBlock
+B|oak_trapdoor|oak_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|spruce_trapdoor|spruce_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|birch_trapdoor|birch_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|jungle_trapdoor|jungle_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|acacia_trapdoor|acacia_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|cherry_trapdoor|cherry_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|dark_oak_trapdoor|dark_oak_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|pale_oak_trapdoor|pale_oak_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|mangrove_trapdoor|mangrove_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|poplar_trapdoor|poplar_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|bamboo_trapdoor|bamboo_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|stone_bricks|stone_bricks|true||Block
+B|mossy_stone_bricks|mossy_stone_bricks|true||Block
+B|cracked_stone_bricks|cracked_stone_bricks|true||Block
+B|chiseled_stone_bricks|chiseled_stone_bricks|true||Block
+B|packed_mud|packed_mud|true||Block
+B|mud_bricks|mud_bricks|true||Block
+B|infested_stone|infested_stone|true||InfestedBlock
+B|infested_cobblestone|infested_cobblestone|true||InfestedBlock
+B|infested_stone_bricks|infested_stone_bricks|true||InfestedBlock
+B|infested_mossy_stone_bricks|infested_mossy_stone_bricks|true||InfestedBlock
+B|infested_cracked_stone_bricks|infested_cracked_stone_bricks|true||InfestedBlock
+B|infested_chiseled_stone_bricks|infested_chiseled_stone_bricks|true||InfestedBlock
+B|brown_mushroom_block|brown_mushroom_block|true||HugeMushroomBlock
+B|red_mushroom_block|red_mushroom_block|true||HugeMushroomBlock
+B|mushroom_stem|mushroom_stem|true||HugeMushroomBlock
+B|iron_bars|iron_bars|true||IronBarsBlock
+B|copper_bars|copper_bars|true||WeatheringCopperBarsBlock
+B|exposed_copper_bars|exposed_copper_bars|true||WeatheringCopperBarsBlock
+B|weathered_copper_bars|weathered_copper_bars|true||WeatheringCopperBarsBlock
+B|oxidized_copper_bars|oxidized_copper_bars|true||WeatheringCopperBarsBlock
+B|waxed_copper_bars|waxed_copper_bars|true||IronBarsBlock
+B|waxed_exposed_copper_bars|waxed_exposed_copper_bars|true||IronBarsBlock
+B|waxed_weathered_copper_bars|waxed_weathered_copper_bars|true||IronBarsBlock
+B|waxed_oxidized_copper_bars|waxed_oxidized_copper_bars|true||IronBarsBlock
+B|iron_chain|iron_chain|true||ChainBlock
+B|copper_chain|copper_chain|true||WeatheringCopperChainBlock
+B|exposed_copper_chain|exposed_copper_chain|true||WeatheringCopperChainBlock
+B|weathered_copper_chain|weathered_copper_chain|true||WeatheringCopperChainBlock
+B|oxidized_copper_chain|oxidized_copper_chain|true||WeatheringCopperChainBlock
+B|waxed_copper_chain|waxed_copper_chain|true||ChainBlock
+B|waxed_exposed_copper_chain|waxed_exposed_copper_chain|true||ChainBlock
+B|waxed_weathered_copper_chain|waxed_weathered_copper_chain|true||ChainBlock
+B|waxed_oxidized_copper_chain|waxed_oxidized_copper_chain|true||ChainBlock
+B|glass_pane|glass_pane|true||IronBarsBlock
+B|pumpkin|pumpkin|true|PumpkinBlock|PumpkinBlock
+B|melon|melon|true||Block
+B|attached_pumpkin_stem|air|false||AttachedStemBlock
+B|attached_melon_stem|air|false||AttachedStemBlock
+B|pumpkin_stem|pumpkin_seeds|false||StemBlock
+B|melon_stem|melon_seeds|false||StemBlock
+B|vine|vine|false||VineBlock
+B|glow_lichen|glow_lichen|false||GlowLichenBlock
+B|resin_clump|resin_clump|false||MultifaceBlock
+B|oak_fence_gate|oak_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|brick_stairs|brick_stairs|true||StairBlock
+B|stone_brick_stairs|stone_brick_stairs|true||StairBlock
+B|mud_brick_stairs|mud_brick_stairs|true||StairBlock
+B|mycelium|mycelium|true||MyceliumBlock
+B|lily_pad|lily_pad|true||LilyPadBlock
+B|resin_block|resin_block|true||Block
+B|resin_bricks|resin_bricks|true||Block
+B|resin_brick_stairs|resin_brick_stairs|true||StairBlock
+B|resin_brick_slab|resin_brick_slab|true||SlabBlock
+B|resin_brick_wall|resin_brick_wall|true||WallBlock
+B|chiseled_resin_bricks|chiseled_resin_bricks|true||Block
+B|nether_bricks|nether_bricks|true||Block
+B|nether_brick_fence|nether_brick_fence|true|FenceBlock|FenceBlock
+B|nether_brick_stairs|nether_brick_stairs|true||StairBlock
+B|nether_wart|nether_wart|false||NetherWartBlock
+B|enchanting_table|enchanting_table|true|EnchantingTableBlock|EnchantingTableBlock
+B|brewing_stand|brewing_stand|true|BrewingStandBlock|BrewingStandBlock
+B|cauldron|cauldron|true|AbstractCauldronBlock|CauldronBlock
+B|water_cauldron|cauldron|true|AbstractCauldronBlock|LayeredCauldronBlock
+B|lava_cauldron|cauldron|true|AbstractCauldronBlock|LavaCauldronBlock
+B|powder_snow_cauldron|cauldron|true|AbstractCauldronBlock|LayeredCauldronBlock
+B|end_portal|air|false||EndPortalBlock
+B|end_portal_frame|end_portal_frame|true||EndPortalFrameBlock
+B|end_stone|end_stone|true||Block
+B|dragon_egg|dragon_egg|true|DragonEggBlock|DragonEggBlock
+B|redstone_lamp|redstone_lamp|true||RedstoneLampBlock
+B|cocoa|cocoa_beans|true||CocoaBlock
+B|shelf_mushroom|shelf_mushroom|true||ShelfMushroomBlock
+B|sandstone_stairs|sandstone_stairs|true||StairBlock
+B|emerald_ore|emerald_ore|true||DropExperienceBlock
+B|deepslate_emerald_ore|deepslate_emerald_ore|true||DropExperienceBlock
+B|ender_chest|ender_chest|true|EnderChestBlock|EnderChestBlock
+B|tripwire_hook|tripwire_hook|false||TripWireHookBlock
+B|tripwire|string|false||TripWireBlock
+B|emerald_block|emerald_block|true||Block
+B|spruce_stairs|spruce_stairs|true||StairBlock
+B|birch_stairs|birch_stairs|true||StairBlock
+B|jungle_stairs|jungle_stairs|true||StairBlock
+B|command_block|command_block|true|CommandBlock|CommandBlock
+B|beacon|beacon|true|BeaconBlock|BeaconBlock
+B|cobblestone_wall|cobblestone_wall|true||WallBlock
+B|mossy_cobblestone_wall|mossy_cobblestone_wall|true||WallBlock
+B|flower_pot|flower_pot|true|FlowerPotBlock|FlowerPotBlock
+B|potted_torchflower|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_oak_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_spruce_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_birch_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_jungle_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_acacia_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_cherry_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_dark_oak_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_pale_oak_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_poplar_sapling|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_mangrove_propagule|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_fern|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_dandelion|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_golden_dandelion|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_poppy|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_blue_orchid|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_allium|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_azure_bluet|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_red_tulip|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_orange_tulip|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_white_tulip|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_pink_tulip|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_oxeye_daisy|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_cornflower|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_lily_of_the_valley|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_wither_rose|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_red_mushroom|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_brown_mushroom|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_dead_bush|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_cactus|air|true|FlowerPotBlock|FlowerPotBlock
+B|carrots|carrot|false||CarrotBlock
+B|potatoes|potato|false||PotatoBlock
+B|oak_button|oak_button|false|ButtonBlock|ButtonBlock
+B|spruce_button|spruce_button|false|ButtonBlock|ButtonBlock
+B|birch_button|birch_button|false|ButtonBlock|ButtonBlock
+B|jungle_button|jungle_button|false|ButtonBlock|ButtonBlock
+B|acacia_button|acacia_button|false|ButtonBlock|ButtonBlock
+B|cherry_button|cherry_button|false|ButtonBlock|ButtonBlock
+B|dark_oak_button|dark_oak_button|false|ButtonBlock|ButtonBlock
+B|pale_oak_button|pale_oak_button|false|ButtonBlock|ButtonBlock
+B|mangrove_button|mangrove_button|false|ButtonBlock|ButtonBlock
+B|poplar_button|poplar_button|false|ButtonBlock|ButtonBlock
+B|bamboo_button|bamboo_button|false|ButtonBlock|ButtonBlock
+B|skeleton_skull|skeleton_skull|true||SkullBlock
+B|skeleton_wall_skull|skeleton_skull|true||WallSkullBlock
+B|wither_skeleton_skull|wither_skeleton_skull|true||WitherSkullBlock
+B|wither_skeleton_wall_skull|wither_skeleton_skull|true||WitherWallSkullBlock
+B|zombie_head|zombie_head|true||SkullBlock
+B|zombie_wall_head|zombie_head|true||WallSkullBlock
+B|player_head|player_head|true||PlayerHeadBlock
+B|player_wall_head|player_head|true||PlayerWallHeadBlock
+B|creeper_head|creeper_head|true||SkullBlock
+B|creeper_wall_head|creeper_head|true||WallSkullBlock
+B|dragon_head|dragon_head|true||SkullBlock
+B|dragon_wall_head|dragon_head|true||WallSkullBlock
+B|piglin_head|piglin_head|true||SkullBlock
+B|piglin_wall_head|piglin_head|true||PiglinWallSkullBlock
+B|anvil|anvil|true|AnvilBlock|AnvilBlock
+B|chipped_anvil|chipped_anvil|true|AnvilBlock|AnvilBlock
+B|damaged_anvil|damaged_anvil|true|AnvilBlock|AnvilBlock
+B|trapped_chest|trapped_chest|true|ChestBlock|TrappedChestBlock
+B|light_weighted_pressure_plate|light_weighted_pressure_plate|false||WeightedPressurePlateBlock
+B|heavy_weighted_pressure_plate|heavy_weighted_pressure_plate|false||WeightedPressurePlateBlock
+B|comparator|comparator|true|ComparatorBlock|ComparatorBlock
+B|daylight_detector|daylight_detector|true|DaylightDetectorBlock|DaylightDetectorBlock
+B|redstone_block|redstone_block|true||PoweredBlock
+B|nether_quartz_ore|nether_quartz_ore|true||DropExperienceBlock
+B|hopper|hopper|true|HopperBlock|HopperBlock
+B|quartz_block|quartz_block|true||Block
+B|chiseled_quartz_block|chiseled_quartz_block|true||Block
+B|quartz_pillar|quartz_pillar|true||RotatedPillarBlock
+B|quartz_stairs|quartz_stairs|true||StairBlock
+B|activator_rail|activator_rail|false||PoweredRailBlock
+B|dropper|dropper|true|DispenserBlock|DropperBlock
+B|white_terracotta|white_terracotta|true||Block
+B|orange_terracotta|orange_terracotta|true||Block
+B|magenta_terracotta|magenta_terracotta|true||Block
+B|light_blue_terracotta|light_blue_terracotta|true||Block
+B|yellow_terracotta|yellow_terracotta|true||Block
+B|lime_terracotta|lime_terracotta|true||Block
+B|pink_terracotta|pink_terracotta|true||Block
+B|gray_terracotta|gray_terracotta|true||Block
+B|light_gray_terracotta|light_gray_terracotta|true||Block
+B|cyan_terracotta|cyan_terracotta|true||Block
+B|purple_terracotta|purple_terracotta|true||Block
+B|blue_terracotta|blue_terracotta|true||Block
+B|brown_terracotta|brown_terracotta|true||Block
+B|green_terracotta|green_terracotta|true||Block
+B|red_terracotta|red_terracotta|true||Block
+B|black_terracotta|black_terracotta|true||Block
+B|white_stained_glass_pane|white_stained_glass_pane|true||StainedGlassPaneBlock
+B|orange_stained_glass_pane|orange_stained_glass_pane|true||StainedGlassPaneBlock
+B|magenta_stained_glass_pane|magenta_stained_glass_pane|true||StainedGlassPaneBlock
+B|light_blue_stained_glass_pane|light_blue_stained_glass_pane|true||StainedGlassPaneBlock
+B|yellow_stained_glass_pane|yellow_stained_glass_pane|true||StainedGlassPaneBlock
+B|lime_stained_glass_pane|lime_stained_glass_pane|true||StainedGlassPaneBlock
+B|pink_stained_glass_pane|pink_stained_glass_pane|true||StainedGlassPaneBlock
+B|gray_stained_glass_pane|gray_stained_glass_pane|true||StainedGlassPaneBlock
+B|light_gray_stained_glass_pane|light_gray_stained_glass_pane|true||StainedGlassPaneBlock
+B|cyan_stained_glass_pane|cyan_stained_glass_pane|true||StainedGlassPaneBlock
+B|purple_stained_glass_pane|purple_stained_glass_pane|true||StainedGlassPaneBlock
+B|blue_stained_glass_pane|blue_stained_glass_pane|true||StainedGlassPaneBlock
+B|brown_stained_glass_pane|brown_stained_glass_pane|true||StainedGlassPaneBlock
+B|green_stained_glass_pane|green_stained_glass_pane|true||StainedGlassPaneBlock
+B|red_stained_glass_pane|red_stained_glass_pane|true||StainedGlassPaneBlock
+B|black_stained_glass_pane|black_stained_glass_pane|true||StainedGlassPaneBlock
+B|acacia_stairs|acacia_stairs|true||StairBlock
+B|cherry_stairs|cherry_stairs|true||StairBlock
+B|dark_oak_stairs|dark_oak_stairs|true||StairBlock
+B|pale_oak_stairs|pale_oak_stairs|true||StairBlock
+B|mangrove_stairs|mangrove_stairs|true||StairBlock
+B|poplar_stairs|poplar_stairs|true||StairBlock
+B|bamboo_stairs|bamboo_stairs|true||StairBlock
+B|bamboo_mosaic_stairs|bamboo_mosaic_stairs|true||StairBlock
+B|slime_block|slime_block|true||SlimeBlock
+B|barrier|barrier|true||BarrierBlock
+B|light|light|false|LightBlock|LightBlock
+B|iron_trapdoor|iron_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|prismarine|prismarine|true||Block
+B|prismarine_bricks|prismarine_bricks|true||Block
+B|dark_prismarine|dark_prismarine|true||Block
+B|prismarine_stairs|prismarine_stairs|true||StairBlock
+B|prismarine_brick_stairs|prismarine_brick_stairs|true||StairBlock
+B|dark_prismarine_stairs|dark_prismarine_stairs|true||StairBlock
+B|prismarine_slab|prismarine_slab|true||SlabBlock
+B|prismarine_brick_slab|prismarine_brick_slab|true||SlabBlock
+B|dark_prismarine_slab|dark_prismarine_slab|true||SlabBlock
+B|sea_lantern|sea_lantern|true||Block
+B|hay_block|hay_block|true||HayBlock
+B|white_carpet|white_carpet|true||WoolCarpetBlock
+B|orange_carpet|orange_carpet|true||WoolCarpetBlock
+B|magenta_carpet|magenta_carpet|true||WoolCarpetBlock
+B|light_blue_carpet|light_blue_carpet|true||WoolCarpetBlock
+B|yellow_carpet|yellow_carpet|true||WoolCarpetBlock
+B|lime_carpet|lime_carpet|true||WoolCarpetBlock
+B|pink_carpet|pink_carpet|true||WoolCarpetBlock
+B|gray_carpet|gray_carpet|true||WoolCarpetBlock
+B|light_gray_carpet|light_gray_carpet|true||WoolCarpetBlock
+B|cyan_carpet|cyan_carpet|true||WoolCarpetBlock
+B|purple_carpet|purple_carpet|true||WoolCarpetBlock
+B|blue_carpet|blue_carpet|true||WoolCarpetBlock
+B|brown_carpet|brown_carpet|true||WoolCarpetBlock
+B|green_carpet|green_carpet|true||WoolCarpetBlock
+B|red_carpet|red_carpet|true||WoolCarpetBlock
+B|black_carpet|black_carpet|true||WoolCarpetBlock
+B|terracotta|terracotta|true||Block
+B|coal_block|coal_block|true||Block
+B|packed_ice|packed_ice|true||Block
+B|packed_ice_bricks|packed_ice_bricks|true||Block
+B|packed_ice_brick_slab|packed_ice_brick_slab|true||SlabBlock
+B|packed_ice_brick_stairs|packed_ice_brick_stairs|true||StairBlock
+B|packed_ice_brick_wall|packed_ice_brick_wall|true||WallBlock
+B|chiseled_packed_ice|chiseled_packed_ice|true||Block
+B|sunflower|sunflower|false||TallFlowerBlock
+B|lilac|lilac|false||TallFlowerBlock
+B|rose_bush|rose_bush|false||TallFlowerBlock
+B|peony|peony|false||TallFlowerBlock
+B|tall_grass|tall_grass|false||DoublePlantBlock
+B|large_fern|large_fern|false||DoublePlantBlock
+B|white_banner|white_banner|false||BannerBlock
+B|orange_banner|orange_banner|false||BannerBlock
+B|magenta_banner|magenta_banner|false||BannerBlock
+B|light_blue_banner|light_blue_banner|false||BannerBlock
+B|yellow_banner|yellow_banner|false||BannerBlock
+B|lime_banner|lime_banner|false||BannerBlock
+B|pink_banner|pink_banner|false||BannerBlock
+B|gray_banner|gray_banner|false||BannerBlock
+B|light_gray_banner|light_gray_banner|false||BannerBlock
+B|cyan_banner|cyan_banner|false||BannerBlock
+B|purple_banner|purple_banner|false||BannerBlock
+B|blue_banner|blue_banner|false||BannerBlock
+B|brown_banner|brown_banner|false||BannerBlock
+B|green_banner|green_banner|false||BannerBlock
+B|red_banner|red_banner|false||BannerBlock
+B|black_banner|black_banner|false||BannerBlock
+B|white_wall_banner|white_banner|false||WallBannerBlock
+B|orange_wall_banner|orange_banner|false||WallBannerBlock
+B|magenta_wall_banner|magenta_banner|false||WallBannerBlock
+B|light_blue_wall_banner|light_blue_banner|false||WallBannerBlock
+B|yellow_wall_banner|yellow_banner|false||WallBannerBlock
+B|lime_wall_banner|lime_banner|false||WallBannerBlock
+B|pink_wall_banner|pink_banner|false||WallBannerBlock
+B|gray_wall_banner|gray_banner|false||WallBannerBlock
+B|light_gray_wall_banner|light_gray_banner|false||WallBannerBlock
+B|cyan_wall_banner|cyan_banner|false||WallBannerBlock
+B|purple_wall_banner|purple_banner|false||WallBannerBlock
+B|blue_wall_banner|blue_banner|false||WallBannerBlock
+B|brown_wall_banner|brown_banner|false||WallBannerBlock
+B|green_wall_banner|green_banner|false||WallBannerBlock
+B|red_wall_banner|red_banner|false||WallBannerBlock
+B|black_wall_banner|black_banner|false||WallBannerBlock
+B|red_sandstone|red_sandstone|true||Block
+B|chiseled_red_sandstone|chiseled_red_sandstone|true||Block
+B|cut_red_sandstone|cut_red_sandstone|true||Block
+B|red_sandstone_stairs|red_sandstone_stairs|true||StairBlock
+B|oak_slab|oak_slab|true||SlabBlock
+B|spruce_slab|spruce_slab|true||SlabBlock
+B|birch_slab|birch_slab|true||SlabBlock
+B|jungle_slab|jungle_slab|true||SlabBlock
+B|acacia_slab|acacia_slab|true||SlabBlock
+B|cherry_slab|cherry_slab|true||SlabBlock
+B|dark_oak_slab|dark_oak_slab|true||SlabBlock
+B|pale_oak_slab|pale_oak_slab|true||SlabBlock
+B|mangrove_slab|mangrove_slab|true||SlabBlock
+B|poplar_slab|poplar_slab|true||SlabBlock
+B|bamboo_slab|bamboo_slab|true||SlabBlock
+B|bamboo_mosaic_slab|bamboo_mosaic_slab|true||SlabBlock
+B|stone_slab|stone_slab|true||SlabBlock
+B|sandstone_slab|sandstone_slab|true||SlabBlock
+B|cut_sandstone_slab|cut_sandstone_slab|true||SlabBlock
+B|petrified_oak_slab|petrified_oak_slab|true||SlabBlock
+B|cobblestone_slab|cobblestone_slab|true||SlabBlock
+B|brick_slab|brick_slab|true||SlabBlock
+B|stone_brick_slab|stone_brick_slab|true||SlabBlock
+B|mud_brick_slab|mud_brick_slab|true||SlabBlock
+B|nether_brick_slab|nether_brick_slab|true||SlabBlock
+B|quartz_slab|quartz_slab|true||SlabBlock
+B|red_sandstone_slab|red_sandstone_slab|true||SlabBlock
+B|cut_red_sandstone_slab|cut_red_sandstone_slab|true||SlabBlock
+B|smooth_stone|smooth_stone|true||Block
+B|smooth_stone_slab|smooth_stone_slab|true||SlabBlock
+B|smooth_sandstone|smooth_sandstone|true||Block
+B|smooth_quartz|smooth_quartz|true||Block
+B|smooth_red_sandstone|smooth_red_sandstone|true||Block
+B|spruce_fence_gate|spruce_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|birch_fence_gate|birch_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|jungle_fence_gate|jungle_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|acacia_fence_gate|acacia_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|cherry_fence_gate|cherry_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|dark_oak_fence_gate|dark_oak_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|pale_oak_fence_gate|pale_oak_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|mangrove_fence_gate|mangrove_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|poplar_fence_gate|poplar_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|bamboo_fence_gate|bamboo_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|spruce_fence|spruce_fence|true|FenceBlock|FenceBlock
+B|birch_fence|birch_fence|true|FenceBlock|FenceBlock
+B|jungle_fence|jungle_fence|true|FenceBlock|FenceBlock
+B|acacia_fence|acacia_fence|true|FenceBlock|FenceBlock
+B|cherry_fence|cherry_fence|true|FenceBlock|FenceBlock
+B|dark_oak_fence|dark_oak_fence|true|FenceBlock|FenceBlock
+B|pale_oak_fence|pale_oak_fence|true|FenceBlock|FenceBlock
+B|mangrove_fence|mangrove_fence|true|FenceBlock|FenceBlock
+B|poplar_fence|poplar_fence|true|FenceBlock|FenceBlock
+B|bamboo_fence|bamboo_fence|true|FenceBlock|FenceBlock
+B|spruce_door|spruce_door|true|DoorBlock|DoorBlock
+B|birch_door|birch_door|true|DoorBlock|DoorBlock
+B|jungle_door|jungle_door|true|DoorBlock|DoorBlock
+B|acacia_door|acacia_door|true|DoorBlock|DoorBlock
+B|cherry_door|cherry_door|true|DoorBlock|DoorBlock
+B|dark_oak_door|dark_oak_door|true|DoorBlock|DoorBlock
+B|pale_oak_door|pale_oak_door|true|DoorBlock|DoorBlock
+B|mangrove_door|mangrove_door|true|DoorBlock|DoorBlock
+B|poplar_door|poplar_door|true|DoorBlock|DoorBlock
+B|bamboo_door|bamboo_door|true|DoorBlock|DoorBlock
+B|end_rod|end_rod|true||EndRodBlock
+B|chorus_plant|chorus_plant|true||ChorusPlantBlock
+B|chorus_flower|chorus_flower|true||ChorusFlowerBlock
+B|purpur_block|purpur_block|true||Block
+B|purpur_slab|purpur_slab|true||SlabBlock
+B|purpur_pillar|purpur_pillar|true||RotatedPillarBlock
+B|purpur_stairs|purpur_stairs|true||StairBlock
+B|end_stone_bricks|end_stone_bricks|true||Block
+B|torchflower_crop|torchflower_seeds|false||TorchflowerCropBlock
+B|pitcher_crop|pitcher_pod|true||PitcherCropBlock
+B|pitcher_plant|pitcher_plant|false||DoublePlantBlock
+B|beetroots|beetroot_seeds|false||BeetrootBlock
+B|dirt_path|dirt_path|true||PathBlock
+B|end_gateway|air|false||EndGatewayBlock
+B|repeating_command_block|repeating_command_block|true|CommandBlock|CommandBlock
+B|chain_command_block|chain_command_block|true|CommandBlock|CommandBlock
+B|frosted_ice|air|true||FrostedIceBlock
+B|brittle_ice|brittle_ice|true||BrittleIceBlock
+B|magma_block|magma_block|true||MagmaBlock
+B|nether_wart_block|nether_wart_block|true||Block
+B|red_nether_bricks|red_nether_bricks|true||Block
+B|bone_block|bone_block|true||RotatedPillarBlock
+B|structure_void|structure_void|false||StructureVoidBlock
+B|observer|observer|true||ObserverBlock
+B|shulker_box|shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|white_shulker_box|white_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|orange_shulker_box|orange_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|magenta_shulker_box|magenta_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|light_blue_shulker_box|light_blue_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|yellow_shulker_box|yellow_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|lime_shulker_box|lime_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|pink_shulker_box|pink_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|gray_shulker_box|gray_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|light_gray_shulker_box|light_gray_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|cyan_shulker_box|cyan_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|purple_shulker_box|purple_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|blue_shulker_box|blue_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|brown_shulker_box|brown_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|green_shulker_box|green_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|red_shulker_box|red_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|black_shulker_box|black_shulker_box|true|ShulkerBoxBlock|ShulkerBoxBlock
+B|white_glazed_terracotta|white_glazed_terracotta|true||GlazedTerracottaBlock
+B|orange_glazed_terracotta|orange_glazed_terracotta|true||GlazedTerracottaBlock
+B|magenta_glazed_terracotta|magenta_glazed_terracotta|true||GlazedTerracottaBlock
+B|light_blue_glazed_terracotta|light_blue_glazed_terracotta|true||GlazedTerracottaBlock
+B|yellow_glazed_terracotta|yellow_glazed_terracotta|true||GlazedTerracottaBlock
+B|lime_glazed_terracotta|lime_glazed_terracotta|true||GlazedTerracottaBlock
+B|pink_glazed_terracotta|pink_glazed_terracotta|true||GlazedTerracottaBlock
+B|gray_glazed_terracotta|gray_glazed_terracotta|true||GlazedTerracottaBlock
+B|light_gray_glazed_terracotta|light_gray_glazed_terracotta|true||GlazedTerracottaBlock
+B|cyan_glazed_terracotta|cyan_glazed_terracotta|true||GlazedTerracottaBlock
+B|purple_glazed_terracotta|purple_glazed_terracotta|true||GlazedTerracottaBlock
+B|blue_glazed_terracotta|blue_glazed_terracotta|true||GlazedTerracottaBlock
+B|brown_glazed_terracotta|brown_glazed_terracotta|true||GlazedTerracottaBlock
+B|green_glazed_terracotta|green_glazed_terracotta|true||GlazedTerracottaBlock
+B|red_glazed_terracotta|red_glazed_terracotta|true||GlazedTerracottaBlock
+B|black_glazed_terracotta|black_glazed_terracotta|true||GlazedTerracottaBlock
+B|white_concrete|white_concrete|true||Block
+B|orange_concrete|orange_concrete|true||Block
+B|magenta_concrete|magenta_concrete|true||Block
+B|light_blue_concrete|light_blue_concrete|true||Block
+B|yellow_concrete|yellow_concrete|true||Block
+B|lime_concrete|lime_concrete|true||Block
+B|pink_concrete|pink_concrete|true||Block
+B|gray_concrete|gray_concrete|true||Block
+B|light_gray_concrete|light_gray_concrete|true||Block
+B|cyan_concrete|cyan_concrete|true||Block
+B|purple_concrete|purple_concrete|true||Block
+B|blue_concrete|blue_concrete|true||Block
+B|brown_concrete|brown_concrete|true||Block
+B|green_concrete|green_concrete|true||Block
+B|red_concrete|red_concrete|true||Block
+B|black_concrete|black_concrete|true||Block
+B|white_concrete_stairs|white_concrete_stairs|true||StairBlock
+B|orange_concrete_stairs|orange_concrete_stairs|true||StairBlock
+B|magenta_concrete_stairs|magenta_concrete_stairs|true||StairBlock
+B|light_blue_concrete_stairs|light_blue_concrete_stairs|true||StairBlock
+B|yellow_concrete_stairs|yellow_concrete_stairs|true||StairBlock
+B|lime_concrete_stairs|lime_concrete_stairs|true||StairBlock
+B|pink_concrete_stairs|pink_concrete_stairs|true||StairBlock
+B|gray_concrete_stairs|gray_concrete_stairs|true||StairBlock
+B|light_gray_concrete_stairs|light_gray_concrete_stairs|true||StairBlock
+B|cyan_concrete_stairs|cyan_concrete_stairs|true||StairBlock
+B|purple_concrete_stairs|purple_concrete_stairs|true||StairBlock
+B|blue_concrete_stairs|blue_concrete_stairs|true||StairBlock
+B|brown_concrete_stairs|brown_concrete_stairs|true||StairBlock
+B|green_concrete_stairs|green_concrete_stairs|true||StairBlock
+B|red_concrete_stairs|red_concrete_stairs|true||StairBlock
+B|black_concrete_stairs|black_concrete_stairs|true||StairBlock
+B|white_concrete_slab|white_concrete_slab|true||SlabBlock
+B|orange_concrete_slab|orange_concrete_slab|true||SlabBlock
+B|magenta_concrete_slab|magenta_concrete_slab|true||SlabBlock
+B|light_blue_concrete_slab|light_blue_concrete_slab|true||SlabBlock
+B|yellow_concrete_slab|yellow_concrete_slab|true||SlabBlock
+B|lime_concrete_slab|lime_concrete_slab|true||SlabBlock
+B|pink_concrete_slab|pink_concrete_slab|true||SlabBlock
+B|gray_concrete_slab|gray_concrete_slab|true||SlabBlock
+B|light_gray_concrete_slab|light_gray_concrete_slab|true||SlabBlock
+B|cyan_concrete_slab|cyan_concrete_slab|true||SlabBlock
+B|purple_concrete_slab|purple_concrete_slab|true||SlabBlock
+B|blue_concrete_slab|blue_concrete_slab|true||SlabBlock
+B|brown_concrete_slab|brown_concrete_slab|true||SlabBlock
+B|green_concrete_slab|green_concrete_slab|true||SlabBlock
+B|red_concrete_slab|red_concrete_slab|true||SlabBlock
+B|black_concrete_slab|black_concrete_slab|true||SlabBlock
+B|white_concrete_powder|white_concrete_powder|true||ConcretePowderBlock
+B|orange_concrete_powder|orange_concrete_powder|true||ConcretePowderBlock
+B|magenta_concrete_powder|magenta_concrete_powder|true||ConcretePowderBlock
+B|light_blue_concrete_powder|light_blue_concrete_powder|true||ConcretePowderBlock
+B|yellow_concrete_powder|yellow_concrete_powder|true||ConcretePowderBlock
+B|lime_concrete_powder|lime_concrete_powder|true||ConcretePowderBlock
+B|pink_concrete_powder|pink_concrete_powder|true||ConcretePowderBlock
+B|gray_concrete_powder|gray_concrete_powder|true||ConcretePowderBlock
+B|light_gray_concrete_powder|light_gray_concrete_powder|true||ConcretePowderBlock
+B|cyan_concrete_powder|cyan_concrete_powder|true||ConcretePowderBlock
+B|purple_concrete_powder|purple_concrete_powder|true||ConcretePowderBlock
+B|blue_concrete_powder|blue_concrete_powder|true||ConcretePowderBlock
+B|brown_concrete_powder|brown_concrete_powder|true||ConcretePowderBlock
+B|green_concrete_powder|green_concrete_powder|true||ConcretePowderBlock
+B|red_concrete_powder|red_concrete_powder|true||ConcretePowderBlock
+B|black_concrete_powder|black_concrete_powder|true||ConcretePowderBlock
+B|kelp|kelp|false||KelpBlock
+B|kelp_plant|air|false||KelpPlantBlock
+B|dried_kelp_block|dried_kelp_block|true||Block
+B|turtle_egg|turtle_egg|true||TurtleEggBlock
+B|sniffer_egg|sniffer_egg|true||SnifferEggBlock
+B|dried_ghast|dried_ghast|true||DriedGhastBlock
+B|dead_tube_coral_block|dead_tube_coral_block|true||Block
+B|dead_brain_coral_block|dead_brain_coral_block|true||Block
+B|dead_bubble_coral_block|dead_bubble_coral_block|true||Block
+B|dead_fire_coral_block|dead_fire_coral_block|true||Block
+B|dead_horn_coral_block|dead_horn_coral_block|true||Block
+B|tube_coral_block|tube_coral_block|true||CoralBlock
+B|brain_coral_block|brain_coral_block|true||CoralBlock
+B|bubble_coral_block|bubble_coral_block|true||CoralBlock
+B|fire_coral_block|fire_coral_block|true||CoralBlock
+B|horn_coral_block|horn_coral_block|true||CoralBlock
+B|dead_tube_coral|dead_tube_coral|false||BaseCoralPlantBlock
+B|dead_brain_coral|dead_brain_coral|false||BaseCoralPlantBlock
+B|dead_bubble_coral|dead_bubble_coral|false||BaseCoralPlantBlock
+B|dead_fire_coral|dead_fire_coral|false||BaseCoralPlantBlock
+B|dead_horn_coral|dead_horn_coral|false||BaseCoralPlantBlock
+B|tube_coral|tube_coral|false||CoralPlantBlock
+B|brain_coral|brain_coral|false||CoralPlantBlock
+B|bubble_coral|bubble_coral|false||CoralPlantBlock
+B|fire_coral|fire_coral|false||CoralPlantBlock
+B|horn_coral|horn_coral|false||CoralPlantBlock
+B|dead_tube_coral_fan|dead_tube_coral_fan|false||BaseCoralFanBlock
+B|dead_brain_coral_fan|dead_brain_coral_fan|false||BaseCoralFanBlock
+B|dead_bubble_coral_fan|dead_bubble_coral_fan|false||BaseCoralFanBlock
+B|dead_fire_coral_fan|dead_fire_coral_fan|false||BaseCoralFanBlock
+B|dead_horn_coral_fan|dead_horn_coral_fan|false||BaseCoralFanBlock
+B|tube_coral_fan|tube_coral_fan|false||CoralFanBlock
+B|brain_coral_fan|brain_coral_fan|false||CoralFanBlock
+B|bubble_coral_fan|bubble_coral_fan|false||CoralFanBlock
+B|fire_coral_fan|fire_coral_fan|false||CoralFanBlock
+B|horn_coral_fan|horn_coral_fan|false||CoralFanBlock
+B|dead_tube_coral_wall_fan|dead_tube_coral_fan|false||BaseCoralWallFanBlock
+B|dead_brain_coral_wall_fan|dead_brain_coral_fan|false||BaseCoralWallFanBlock
+B|dead_bubble_coral_wall_fan|dead_bubble_coral_fan|false||BaseCoralWallFanBlock
+B|dead_fire_coral_wall_fan|dead_fire_coral_fan|false||BaseCoralWallFanBlock
+B|dead_horn_coral_wall_fan|dead_horn_coral_fan|false||BaseCoralWallFanBlock
+B|tube_coral_wall_fan|tube_coral_fan|false||CoralWallFanBlock
+B|brain_coral_wall_fan|brain_coral_fan|false||CoralWallFanBlock
+B|bubble_coral_wall_fan|bubble_coral_fan|false||CoralWallFanBlock
+B|fire_coral_wall_fan|fire_coral_fan|false||CoralWallFanBlock
+B|horn_coral_wall_fan|horn_coral_fan|false||CoralWallFanBlock
+B|sea_pickle|sea_pickle|true||SeaPickleBlock
+B|blue_ice|blue_ice|true||HalfTransparentBlock
+B|conduit|conduit|true||ConduitBlock
+B|bamboo_sapling|air|false||BambooSaplingBlock
+B|bamboo|bamboo|true||BambooStalkBlock
+B|potted_bamboo|air|true|FlowerPotBlock|FlowerPotBlock
+B|void_air|air|false||AirBlock
+B|cave_air|air|false||AirBlock
+B|bubble_column|air|false||BubbleColumnBlock
+B|polished_granite_stairs|polished_granite_stairs|true||StairBlock
+B|smooth_red_sandstone_stairs|smooth_red_sandstone_stairs|true||StairBlock
+B|mossy_stone_brick_stairs|mossy_stone_brick_stairs|true||StairBlock
+B|polished_diorite_stairs|polished_diorite_stairs|true||StairBlock
+B|mossy_cobblestone_stairs|mossy_cobblestone_stairs|true||StairBlock
+B|end_stone_brick_stairs|end_stone_brick_stairs|true||StairBlock
+B|stone_stairs|stone_stairs|true||StairBlock
+B|smooth_sandstone_stairs|smooth_sandstone_stairs|true||StairBlock
+B|smooth_quartz_stairs|smooth_quartz_stairs|true||StairBlock
+B|granite_stairs|granite_stairs|true||StairBlock
+B|andesite_stairs|andesite_stairs|true||StairBlock
+B|red_nether_brick_stairs|red_nether_brick_stairs|true||StairBlock
+B|polished_andesite_stairs|polished_andesite_stairs|true||StairBlock
+B|diorite_stairs|diorite_stairs|true||StairBlock
+B|polished_granite_slab|polished_granite_slab|true||SlabBlock
+B|smooth_red_sandstone_slab|smooth_red_sandstone_slab|true||SlabBlock
+B|mossy_stone_brick_slab|mossy_stone_brick_slab|true||SlabBlock
+B|polished_diorite_slab|polished_diorite_slab|true||SlabBlock
+B|mossy_cobblestone_slab|mossy_cobblestone_slab|true||SlabBlock
+B|end_stone_brick_slab|end_stone_brick_slab|true||SlabBlock
+B|smooth_sandstone_slab|smooth_sandstone_slab|true||SlabBlock
+B|smooth_quartz_slab|smooth_quartz_slab|true||SlabBlock
+B|granite_slab|granite_slab|true||SlabBlock
+B|andesite_slab|andesite_slab|true||SlabBlock
+B|red_nether_brick_slab|red_nether_brick_slab|true||SlabBlock
+B|polished_andesite_slab|polished_andesite_slab|true||SlabBlock
+B|diorite_slab|diorite_slab|true||SlabBlock
+B|brick_wall|brick_wall|true||WallBlock
+B|prismarine_wall|prismarine_wall|true||WallBlock
+B|red_sandstone_wall|red_sandstone_wall|true||WallBlock
+B|mossy_stone_brick_wall|mossy_stone_brick_wall|true||WallBlock
+B|granite_wall|granite_wall|true||WallBlock
+B|stone_brick_wall|stone_brick_wall|true||WallBlock
+B|mud_brick_wall|mud_brick_wall|true||WallBlock
+B|nether_brick_wall|nether_brick_wall|true||WallBlock
+B|andesite_wall|andesite_wall|true||WallBlock
+B|red_nether_brick_wall|red_nether_brick_wall|true||WallBlock
+B|sandstone_wall|sandstone_wall|true||WallBlock
+B|end_stone_brick_wall|end_stone_brick_wall|true||WallBlock
+B|diorite_wall|diorite_wall|true||WallBlock
+B|scaffolding|scaffolding|true||ScaffoldingBlock
+B|loom|loom|true|LoomBlock|LoomBlock
+B|barrel|barrel|true|BarrelBlock|BarrelBlock
+B|smoker|smoker|true|AbstractFurnaceBlock|SmokerBlock
+B|blast_furnace|blast_furnace|true|AbstractFurnaceBlock|BlastFurnaceBlock
+B|cartography_table|cartography_table|true|CartographyTableBlock|CartographyTableBlock
+B|fletching_table|fletching_table|true||Block
+B|grindstone|grindstone|true|GrindstoneBlock|GrindstoneBlock
+B|lectern|lectern|true|LecternBlock|LecternBlock
+B|smithing_table|smithing_table|true|SmithingTableBlock,CraftingTableBlock|SmithingTableBlock
+B|stonecutter|stonecutter|true|StonecutterBlock|StonecutterBlock
+B|bell|bell|true|BellBlock|BellBlock
+B|lantern|lantern|true||LanternBlock
+B|soul_lantern|soul_lantern|true||LanternBlock
+B|copper_lantern|copper_lantern|true||WeatheringLanternBlock
+B|exposed_copper_lantern|exposed_copper_lantern|true||WeatheringLanternBlock
+B|weathered_copper_lantern|weathered_copper_lantern|true||WeatheringLanternBlock
+B|oxidized_copper_lantern|oxidized_copper_lantern|true||WeatheringLanternBlock
+B|waxed_copper_lantern|waxed_copper_lantern|true||LanternBlock
+B|waxed_exposed_copper_lantern|waxed_exposed_copper_lantern|true||LanternBlock
+B|waxed_weathered_copper_lantern|waxed_weathered_copper_lantern|true||LanternBlock
+B|waxed_oxidized_copper_lantern|waxed_oxidized_copper_lantern|true||LanternBlock
+B|campfire|campfire|true|CampfireBlock|CampfireBlock
+B|soul_campfire|soul_campfire|true|CampfireBlock|CampfireBlock
+B|sweet_berry_bush|sweet_berries|false|SweetBerryBushBlock|SweetBerryBushBlock
+B|warped_stem|warped_stem|true||RotatedPillarBlock
+B|stripped_warped_stem|stripped_warped_stem|true||RotatedPillarBlock
+B|warped_hyphae|warped_hyphae|true||RotatedPillarBlock
+B|stripped_warped_hyphae|stripped_warped_hyphae|true||RotatedPillarBlock
+B|warped_nylium|warped_nylium|true||NyliumBlock
+B|warped_fungus|warped_fungus|false||NetherFungusBlock
+B|warped_wart_block|warped_wart_block|true||Block
+B|warped_roots|warped_roots|false||NetherRootsBlock
+B|nether_sprouts|nether_sprouts|false||NetherSproutsBlock
+B|crimson_stem|crimson_stem|true||RotatedPillarBlock
+B|stripped_crimson_stem|stripped_crimson_stem|true||RotatedPillarBlock
+B|crimson_hyphae|crimson_hyphae|true||RotatedPillarBlock
+B|stripped_crimson_hyphae|stripped_crimson_hyphae|true||RotatedPillarBlock
+B|crimson_nylium|crimson_nylium|true||NyliumBlock
+B|crimson_fungus|crimson_fungus|false||NetherFungusBlock
+B|shroomlight|shroomlight|true||Block
+B|weeping_vines|weeping_vines|false||WeepingVinesBlock
+B|weeping_vines_plant|air|false||WeepingVinesPlantBlock
+B|twisting_vines|twisting_vines|false||TwistingVinesBlock
+B|twisting_vines_plant|air|false||TwistingVinesPlantBlock
+B|crimson_roots|crimson_roots|false||NetherRootsBlock
+B|crimson_planks|crimson_planks|true||Block
+B|warped_planks|warped_planks|true||Block
+B|crimson_slab|crimson_slab|true||SlabBlock
+B|warped_slab|warped_slab|true||SlabBlock
+B|crimson_pressure_plate|crimson_pressure_plate|false||PressurePlateBlock
+B|warped_pressure_plate|warped_pressure_plate|false||PressurePlateBlock
+B|crimson_fence|crimson_fence|true|FenceBlock|FenceBlock
+B|warped_fence|warped_fence|true|FenceBlock|FenceBlock
+B|crimson_trapdoor|crimson_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|warped_trapdoor|warped_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|crimson_fence_gate|crimson_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|warped_fence_gate|warped_fence_gate|true|FenceGateBlock|FenceGateBlock
+B|crimson_stairs|crimson_stairs|true||StairBlock
+B|warped_stairs|warped_stairs|true||StairBlock
+B|crimson_button|crimson_button|false|ButtonBlock|ButtonBlock
+B|warped_button|warped_button|false|ButtonBlock|ButtonBlock
+B|crimson_door|crimson_door|true|DoorBlock|DoorBlock
+B|warped_door|warped_door|true|DoorBlock|DoorBlock
+B|crimson_sign|crimson_sign|false|SignBlock|StandingSignBlock
+B|warped_sign|warped_sign|false|SignBlock|StandingSignBlock
+B|crimson_wall_sign|crimson_sign|false|SignBlock|WallSignBlock
+B|warped_wall_sign|warped_sign|false|SignBlock|WallSignBlock
+B|structure_block|structure_block|true|StructureBlock|StructureBlock
+B|jigsaw|jigsaw|true|JigsawBlock|JigsawBlock
+B|test_block|test_block|true|TestBlock|TestBlock
+B|test_instance_block|test_instance_block|true|TestInstanceBlock|TestInstanceBlock
+B|composter|composter|true|ComposterBlock|ComposterBlock
+B|target|target|true||TargetBlock
+B|bee_nest|bee_nest|true|BeehiveBlock|BeehiveBlock
+B|beehive|beehive|true|BeehiveBlock|BeehiveBlock
+B|honey_block|honey_block|true||HoneyBlock
+B|honeycomb_block|honeycomb_block|true||Block
+B|netherite_block|netherite_block|true||Block
+B|ancient_debris|ancient_debris|true||Block
+B|crying_obsidian|crying_obsidian|true||CryingObsidianBlock
+B|respawn_anchor|respawn_anchor|true|RespawnAnchorBlock|RespawnAnchorBlock
+B|potted_crimson_fungus|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_warped_fungus|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_crimson_roots|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_warped_roots|air|true|FlowerPotBlock|FlowerPotBlock
+B|lodestone|lodestone|true||Block
+B|blackstone|blackstone|true||Block
+B|blackstone_stairs|blackstone_stairs|true||StairBlock
+B|blackstone_wall|blackstone_wall|true||WallBlock
+B|blackstone_slab|blackstone_slab|true||SlabBlock
+B|polished_blackstone|polished_blackstone|true||Block
+B|polished_blackstone_bricks|polished_blackstone_bricks|true||Block
+B|cracked_polished_blackstone_bricks|cracked_polished_blackstone_bricks|true||Block
+B|chiseled_polished_blackstone|chiseled_polished_blackstone|true||Block
+B|polished_blackstone_brick_slab|polished_blackstone_brick_slab|true||SlabBlock
+B|polished_blackstone_brick_stairs|polished_blackstone_brick_stairs|true||StairBlock
+B|polished_blackstone_brick_wall|polished_blackstone_brick_wall|true||WallBlock
+B|gilded_blackstone|gilded_blackstone|true||Block
+B|polished_blackstone_stairs|polished_blackstone_stairs|true||StairBlock
+B|polished_blackstone_slab|polished_blackstone_slab|true||SlabBlock
+B|polished_blackstone_pressure_plate|polished_blackstone_pressure_plate|false||PressurePlateBlock
+B|polished_blackstone_button|polished_blackstone_button|false|ButtonBlock|ButtonBlock
+B|polished_blackstone_wall|polished_blackstone_wall|true||WallBlock
+B|chiseled_nether_bricks|chiseled_nether_bricks|true||Block
+B|cracked_nether_bricks|cracked_nether_bricks|true||Block
+B|quartz_bricks|quartz_bricks|true||Block
+B|candle|candle|true|CandleBlock|CandleBlock
+B|white_candle|white_candle|true|CandleBlock|CandleBlock
+B|orange_candle|orange_candle|true|CandleBlock|CandleBlock
+B|magenta_candle|magenta_candle|true|CandleBlock|CandleBlock
+B|light_blue_candle|light_blue_candle|true|CandleBlock|CandleBlock
+B|yellow_candle|yellow_candle|true|CandleBlock|CandleBlock
+B|lime_candle|lime_candle|true|CandleBlock|CandleBlock
+B|pink_candle|pink_candle|true|CandleBlock|CandleBlock
+B|gray_candle|gray_candle|true|CandleBlock|CandleBlock
+B|light_gray_candle|light_gray_candle|true|CandleBlock|CandleBlock
+B|cyan_candle|cyan_candle|true|CandleBlock|CandleBlock
+B|purple_candle|purple_candle|true|CandleBlock|CandleBlock
+B|blue_candle|blue_candle|true|CandleBlock|CandleBlock
+B|brown_candle|brown_candle|true|CandleBlock|CandleBlock
+B|green_candle|green_candle|true|CandleBlock|CandleBlock
+B|red_candle|red_candle|true|CandleBlock|CandleBlock
+B|black_candle|black_candle|true|CandleBlock|CandleBlock
+B|candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|white_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|orange_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|magenta_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|light_blue_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|yellow_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|lime_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|pink_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|gray_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|light_gray_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|cyan_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|purple_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|blue_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|brown_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|green_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|red_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|black_candle_cake|air|true|CandleCakeBlock|CandleCakeBlock
+B|amethyst_block|amethyst_block|true||AmethystBlock
+B|ice_crystal|ice_crystal|true||IceCrystalBlock
+B|budding_amethyst|budding_amethyst|true||BuddingAmethystBlock
+B|amethyst_cluster|amethyst_cluster|true||AmethystClusterBlock
+B|large_amethyst_bud|large_amethyst_bud|true||AmethystClusterBlock
+B|medium_amethyst_bud|medium_amethyst_bud|true||AmethystClusterBlock
+B|small_amethyst_bud|small_amethyst_bud|true||AmethystClusterBlock
+B|tuff|tuff|true||Block
+B|tuff_slab|tuff_slab|true||SlabBlock
+B|tuff_stairs|tuff_stairs|true||StairBlock
+B|tuff_wall|tuff_wall|true||WallBlock
+B|polished_tuff|polished_tuff|true||Block
+B|polished_tuff_slab|polished_tuff_slab|true||SlabBlock
+B|polished_tuff_stairs|polished_tuff_stairs|true||StairBlock
+B|polished_tuff_wall|polished_tuff_wall|true||WallBlock
+B|chiseled_tuff|chiseled_tuff|true||Block
+B|tuff_bricks|tuff_bricks|true||Block
+B|tuff_brick_slab|tuff_brick_slab|true||SlabBlock
+B|tuff_brick_stairs|tuff_brick_stairs|true||StairBlock
+B|tuff_brick_wall|tuff_brick_wall|true||WallBlock
+B|chiseled_tuff_bricks|chiseled_tuff_bricks|true||Block
+B|sulfur|sulfur|true||Block
+B|potent_sulfur|potent_sulfur|true||PotentSulfurBlock
+B|sulfur_slab|sulfur_slab|true||SlabBlock
+B|sulfur_stairs|sulfur_stairs|true||StairBlock
+B|sulfur_wall|sulfur_wall|true||WallBlock
+B|polished_sulfur|polished_sulfur|true||Block
+B|polished_sulfur_slab|polished_sulfur_slab|true||SlabBlock
+B|polished_sulfur_stairs|polished_sulfur_stairs|true||StairBlock
+B|polished_sulfur_wall|polished_sulfur_wall|true||WallBlock
+B|sulfur_bricks|sulfur_bricks|true||Block
+B|sulfur_brick_slab|sulfur_brick_slab|true||SlabBlock
+B|sulfur_brick_stairs|sulfur_brick_stairs|true||StairBlock
+B|sulfur_brick_wall|sulfur_brick_wall|true||WallBlock
+B|chiseled_sulfur|chiseled_sulfur|true||Block
+B|cinnabar|cinnabar|true||Block
+B|cinnabar_slab|cinnabar_slab|true||SlabBlock
+B|cinnabar_stairs|cinnabar_stairs|true||StairBlock
+B|cinnabar_wall|cinnabar_wall|true||WallBlock
+B|polished_cinnabar|polished_cinnabar|true||Block
+B|polished_cinnabar_slab|polished_cinnabar_slab|true||SlabBlock
+B|polished_cinnabar_stairs|polished_cinnabar_stairs|true||StairBlock
+B|polished_cinnabar_wall|polished_cinnabar_wall|true||WallBlock
+B|cinnabar_bricks|cinnabar_bricks|true||Block
+B|cinnabar_brick_slab|cinnabar_brick_slab|true||SlabBlock
+B|cinnabar_brick_stairs|cinnabar_brick_stairs|true||StairBlock
+B|cinnabar_brick_wall|cinnabar_brick_wall|true||WallBlock
+B|chiseled_cinnabar|chiseled_cinnabar|true||Block
+B|calcite|calcite|true||Block
+B|calcite_pillar|calcite_pillar|true||RotatedPillarBlock
+B|calcite_slab|calcite_slab|true||SlabBlock
+B|calcite_stairs|calcite_stairs|true||StairBlock
+B|calcite_wall|calcite_wall|true||WallBlock
+B|polished_calcite|polished_calcite|true||Block
+B|polished_calcite_slab|polished_calcite_slab|true||SlabBlock
+B|polished_calcite_stairs|polished_calcite_stairs|true||StairBlock
+B|polished_calcite_wall|polished_calcite_wall|true||WallBlock
+B|polished_calcite_bricks|polished_calcite_bricks|true||Block
+B|polished_calcite_brick_slab|polished_calcite_brick_slab|true||SlabBlock
+B|polished_calcite_brick_stairs|polished_calcite_brick_stairs|true||StairBlock
+B|polished_calcite_brick_wall|polished_calcite_brick_wall|true||WallBlock
+B|tinted_glass|tinted_glass|true||TintedGlassBlock
+B|powder_snow|powder_snow_bucket|false||PowderSnowBlock
+B|sculk_sensor|sculk_sensor|true||SculkSensorBlock
+B|calibrated_sculk_sensor|calibrated_sculk_sensor|true||CalibratedSculkSensorBlock
+B|sculk|sculk|true||SculkBlock
+B|sculk_vein|sculk_vein|false||SculkVeinBlock
+B|sculk_catalyst|sculk_catalyst|true||SculkCatalystBlock
+B|sculk_shrieker|sculk_shrieker|true||SculkShriekerBlock
+B|chiseled_soulshale|chiseled_soulshale|true||Block
+B|copper_block|copper_block|true||WeatheringCopperFullBlock
+B|exposed_copper|exposed_copper|true||WeatheringCopperFullBlock
+B|weathered_copper|weathered_copper|true||WeatheringCopperFullBlock
+B|oxidized_copper|oxidized_copper|true||WeatheringCopperFullBlock
+B|waxed_copper_block|waxed_copper_block|true||Block
+B|waxed_exposed_copper|waxed_exposed_copper|true||Block
+B|waxed_weathered_copper|waxed_weathered_copper|true||Block
+B|waxed_oxidized_copper|waxed_oxidized_copper|true||Block
+B|copper_ore|copper_ore|true||DropExperienceBlock
+B|deepslate_copper_ore|deepslate_copper_ore|true||DropExperienceBlock
+B|cut_copper|cut_copper|true||WeatheringCopperFullBlock
+B|exposed_cut_copper|exposed_cut_copper|true||WeatheringCopperFullBlock
+B|weathered_cut_copper|weathered_cut_copper|true||WeatheringCopperFullBlock
+B|oxidized_cut_copper|oxidized_cut_copper|true||WeatheringCopperFullBlock
+B|waxed_cut_copper|waxed_cut_copper|true||Block
+B|waxed_exposed_cut_copper|waxed_exposed_cut_copper|true||Block
+B|waxed_weathered_cut_copper|waxed_weathered_cut_copper|true||Block
+B|waxed_oxidized_cut_copper|waxed_oxidized_cut_copper|true||Block
+B|chiseled_copper|chiseled_copper|true||WeatheringCopperFullBlock
+B|exposed_chiseled_copper|exposed_chiseled_copper|true||WeatheringCopperFullBlock
+B|weathered_chiseled_copper|weathered_chiseled_copper|true||WeatheringCopperFullBlock
+B|oxidized_chiseled_copper|oxidized_chiseled_copper|true||WeatheringCopperFullBlock
+B|waxed_chiseled_copper|waxed_chiseled_copper|true||Block
+B|waxed_exposed_chiseled_copper|waxed_exposed_chiseled_copper|true||Block
+B|waxed_weathered_chiseled_copper|waxed_weathered_chiseled_copper|true||Block
+B|waxed_oxidized_chiseled_copper|waxed_oxidized_chiseled_copper|true||Block
+B|cut_copper_stairs|cut_copper_stairs|true||WeatheringCopperStairBlock
+B|exposed_cut_copper_stairs|exposed_cut_copper_stairs|true||WeatheringCopperStairBlock
+B|weathered_cut_copper_stairs|weathered_cut_copper_stairs|true||WeatheringCopperStairBlock
+B|oxidized_cut_copper_stairs|oxidized_cut_copper_stairs|true||WeatheringCopperStairBlock
+B|waxed_cut_copper_stairs|waxed_cut_copper_stairs|true||StairBlock
+B|waxed_exposed_cut_copper_stairs|waxed_exposed_cut_copper_stairs|true||StairBlock
+B|waxed_weathered_cut_copper_stairs|waxed_weathered_cut_copper_stairs|true||StairBlock
+B|waxed_oxidized_cut_copper_stairs|waxed_oxidized_cut_copper_stairs|true||StairBlock
+B|cut_copper_slab|cut_copper_slab|true||WeatheringCopperSlabBlock
+B|exposed_cut_copper_slab|exposed_cut_copper_slab|true||WeatheringCopperSlabBlock
+B|weathered_cut_copper_slab|weathered_cut_copper_slab|true||WeatheringCopperSlabBlock
+B|oxidized_cut_copper_slab|oxidized_cut_copper_slab|true||WeatheringCopperSlabBlock
+B|waxed_cut_copper_slab|waxed_cut_copper_slab|true||SlabBlock
+B|waxed_exposed_cut_copper_slab|waxed_exposed_cut_copper_slab|true||SlabBlock
+B|waxed_weathered_cut_copper_slab|waxed_weathered_cut_copper_slab|true||SlabBlock
+B|waxed_oxidized_cut_copper_slab|waxed_oxidized_cut_copper_slab|true||SlabBlock
+B|copper_door|copper_door|true|DoorBlock|WeatheringCopperDoorBlock
+B|exposed_copper_door|exposed_copper_door|true|DoorBlock|WeatheringCopperDoorBlock
+B|weathered_copper_door|weathered_copper_door|true|DoorBlock|WeatheringCopperDoorBlock
+B|oxidized_copper_door|oxidized_copper_door|true|DoorBlock|WeatheringCopperDoorBlock
+B|waxed_copper_door|waxed_copper_door|true|DoorBlock|DoorBlock
+B|waxed_exposed_copper_door|waxed_exposed_copper_door|true|DoorBlock|DoorBlock
+B|waxed_weathered_copper_door|waxed_weathered_copper_door|true|DoorBlock|DoorBlock
+B|waxed_oxidized_copper_door|waxed_oxidized_copper_door|true|DoorBlock|DoorBlock
+B|copper_trapdoor|copper_trapdoor|true|TrapDoorBlock|WeatheringCopperTrapDoorBlock
+B|exposed_copper_trapdoor|exposed_copper_trapdoor|true|TrapDoorBlock|WeatheringCopperTrapDoorBlock
+B|weathered_copper_trapdoor|weathered_copper_trapdoor|true|TrapDoorBlock|WeatheringCopperTrapDoorBlock
+B|oxidized_copper_trapdoor|oxidized_copper_trapdoor|true|TrapDoorBlock|WeatheringCopperTrapDoorBlock
+B|waxed_copper_trapdoor|waxed_copper_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|waxed_exposed_copper_trapdoor|waxed_exposed_copper_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|waxed_weathered_copper_trapdoor|waxed_weathered_copper_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|waxed_oxidized_copper_trapdoor|waxed_oxidized_copper_trapdoor|true|TrapDoorBlock|TrapDoorBlock
+B|copper_grate|copper_grate|true||WeatheringCopperGrateBlock
+B|exposed_copper_grate|exposed_copper_grate|true||WeatheringCopperGrateBlock
+B|weathered_copper_grate|weathered_copper_grate|true||WeatheringCopperGrateBlock
+B|oxidized_copper_grate|oxidized_copper_grate|true||WeatheringCopperGrateBlock
+B|waxed_copper_grate|waxed_copper_grate|true||WaterloggedTransparentBlock
+B|waxed_exposed_copper_grate|waxed_exposed_copper_grate|true||WaterloggedTransparentBlock
+B|waxed_weathered_copper_grate|waxed_weathered_copper_grate|true||WaterloggedTransparentBlock
+B|waxed_oxidized_copper_grate|waxed_oxidized_copper_grate|true||WaterloggedTransparentBlock
+B|copper_bulb|copper_bulb|true||WeatheringCopperBulbBlock
+B|exposed_copper_bulb|exposed_copper_bulb|true||WeatheringCopperBulbBlock
+B|weathered_copper_bulb|weathered_copper_bulb|true||WeatheringCopperBulbBlock
+B|oxidized_copper_bulb|oxidized_copper_bulb|true||WeatheringCopperBulbBlock
+B|waxed_copper_bulb|waxed_copper_bulb|true||CopperBulbBlock
+B|waxed_exposed_copper_bulb|waxed_exposed_copper_bulb|true||CopperBulbBlock
+B|waxed_weathered_copper_bulb|waxed_weathered_copper_bulb|true||CopperBulbBlock
+B|waxed_oxidized_copper_bulb|waxed_oxidized_copper_bulb|true||CopperBulbBlock
+B|copper_chest|copper_chest|true|ChestBlock|WeatheringCopperChestBlock
+B|exposed_copper_chest|exposed_copper_chest|true|ChestBlock|WeatheringCopperChestBlock
+B|weathered_copper_chest|weathered_copper_chest|true|ChestBlock|WeatheringCopperChestBlock
+B|oxidized_copper_chest|oxidized_copper_chest|true|ChestBlock|WeatheringCopperChestBlock
+B|waxed_copper_chest|waxed_copper_chest|true|ChestBlock|CopperChestBlock
+B|waxed_exposed_copper_chest|waxed_exposed_copper_chest|true|ChestBlock|CopperChestBlock
+B|waxed_weathered_copper_chest|waxed_weathered_copper_chest|true|ChestBlock|CopperChestBlock
+B|waxed_oxidized_copper_chest|waxed_oxidized_copper_chest|true|ChestBlock|CopperChestBlock
+B|copper_golem_statue|copper_golem_statue|true|CopperGolemStatueBlock,WeatheringCopperGolemStatueBlock|WeatheringCopperGolemStatueBlock
+B|exposed_copper_golem_statue|exposed_copper_golem_statue|true|CopperGolemStatueBlock,WeatheringCopperGolemStatueBlock|WeatheringCopperGolemStatueBlock
+B|weathered_copper_golem_statue|weathered_copper_golem_statue|true|CopperGolemStatueBlock,WeatheringCopperGolemStatueBlock|WeatheringCopperGolemStatueBlock
+B|oxidized_copper_golem_statue|oxidized_copper_golem_statue|true|CopperGolemStatueBlock,WeatheringCopperGolemStatueBlock|WeatheringCopperGolemStatueBlock
+B|waxed_copper_golem_statue|waxed_copper_golem_statue|true|CopperGolemStatueBlock|CopperGolemStatueBlock
+B|waxed_exposed_copper_golem_statue|waxed_exposed_copper_golem_statue|true|CopperGolemStatueBlock|CopperGolemStatueBlock
+B|waxed_weathered_copper_golem_statue|waxed_weathered_copper_golem_statue|true|CopperGolemStatueBlock|CopperGolemStatueBlock
+B|waxed_oxidized_copper_golem_statue|waxed_oxidized_copper_golem_statue|true|CopperGolemStatueBlock|CopperGolemStatueBlock
+B|lightning_rod|lightning_rod|true||WeatheringLightningRodBlock
+B|exposed_lightning_rod|exposed_lightning_rod|true||WeatheringLightningRodBlock
+B|weathered_lightning_rod|weathered_lightning_rod|true||WeatheringLightningRodBlock
+B|oxidized_lightning_rod|oxidized_lightning_rod|true||WeatheringLightningRodBlock
+B|waxed_lightning_rod|waxed_lightning_rod|true||LightningRodBlock
+B|waxed_exposed_lightning_rod|waxed_exposed_lightning_rod|true||LightningRodBlock
+B|waxed_weathered_lightning_rod|waxed_weathered_lightning_rod|true||LightningRodBlock
+B|waxed_oxidized_lightning_rod|waxed_oxidized_lightning_rod|true||LightningRodBlock
+B|dripstone_block|dripstone_block|true||Block
+B|icicle|icicle|true||IcicleBlock
+B|pointed_dripstone|pointed_dripstone|true||PointedDripstoneBlock
+B|sulfur_spike|sulfur_spike|true||SulfurSpikeBlock
+B|cave_vines|glow_berries|false|CaveVinesBlock|CaveVinesBlock
+B|cave_vines_plant|air|false|CaveVinesPlantBlock|CaveVinesPlantBlock
+B|spore_blossom|spore_blossom|false||SporeBlossomBlock
+B|azalea|azalea|true||AzaleaBlock
+B|flowering_azalea|flowering_azalea|true||AzaleaBlock
+B|moss_carpet|moss_carpet|true||CarpetBlock
+B|pink_petals|pink_petals|false||FlowerBedBlock
+B|wildflowers|wildflowers|false||FlowerBedBlock
+B|leaf_litter|leaf_litter|false||LeafLitterBlock
+B|moss_block|moss_block|true||BonemealableFeaturePlacerBlock
+B|big_dripleaf|big_dripleaf|true||BigDripleafBlock
+B|big_dripleaf_stem|big_dripleaf|false||BigDripleafStemBlock
+B|small_dripleaf|small_dripleaf|false||SmallDripleafBlock
+B|hanging_roots|hanging_roots|false||HangingRootsBlock
+B|rooted_dirt|rooted_dirt|true||RootedDirtBlock
+B|mud|mud|true||MudBlock
+B|deepslate|deepslate|true||RotatedPillarBlock
+B|cobbled_deepslate|cobbled_deepslate|true||Block
+B|cobbled_deepslate_stairs|cobbled_deepslate_stairs|true||StairBlock
+B|cobbled_deepslate_slab|cobbled_deepslate_slab|true||SlabBlock
+B|cobbled_deepslate_wall|cobbled_deepslate_wall|true||WallBlock
+B|polished_deepslate|polished_deepslate|true||Block
+B|polished_deepslate_stairs|polished_deepslate_stairs|true||StairBlock
+B|polished_deepslate_slab|polished_deepslate_slab|true||SlabBlock
+B|polished_deepslate_wall|polished_deepslate_wall|true||WallBlock
+B|deepslate_tiles|deepslate_tiles|true||Block
+B|deepslate_tile_stairs|deepslate_tile_stairs|true||StairBlock
+B|deepslate_tile_slab|deepslate_tile_slab|true||SlabBlock
+B|deepslate_tile_wall|deepslate_tile_wall|true||WallBlock
+B|deepslate_bricks|deepslate_bricks|true||Block
+B|deepslate_brick_stairs|deepslate_brick_stairs|true||StairBlock
+B|deepslate_brick_slab|deepslate_brick_slab|true||SlabBlock
+B|deepslate_brick_wall|deepslate_brick_wall|true||WallBlock
+B|chiseled_deepslate|chiseled_deepslate|true||Block
+B|cracked_deepslate_bricks|cracked_deepslate_bricks|true||Block
+B|cracked_deepslate_tiles|cracked_deepslate_tiles|true||Block
+B|infested_deepslate|infested_deepslate|true||InfestedRotatedPillarBlock
+B|smooth_basalt|smooth_basalt|true||Block
+B|raw_iron_block|raw_iron_block|true||Block
+B|raw_copper_block|raw_copper_block|true||Block
+B|raw_gold_block|raw_gold_block|true||Block
+B|potted_azalea_bush|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_flowering_azalea_bush|air|true|FlowerPotBlock|FlowerPotBlock
+B|ochre_froglight|ochre_froglight|true||RotatedPillarBlock
+B|verdant_froglight|verdant_froglight|true||RotatedPillarBlock
+B|pearlescent_froglight|pearlescent_froglight|true||RotatedPillarBlock
+B|frogspawn|frogspawn|false||FrogspawnBlock
+B|reinforced_deepslate|reinforced_deepslate|true||Block
+B|decorated_pot|decorated_pot|true|DecoratedPotBlock|DecoratedPotBlock
+B|crafter|crafter|true|CrafterBlock|CrafterBlock
+B|trial_spawner|trial_spawner|true||TrialSpawnerBlock
+B|vault|vault|true|VaultBlock|VaultBlock
+B|heavy_core|heavy_core|true||HeavyCoreBlock
+B|pale_moss_block|pale_moss_block|true||BonemealableFeaturePlacerBlock
+B|pale_moss_carpet|pale_moss_carpet|true||MossyCarpetBlock
+B|pale_hanging_moss|pale_hanging_moss|false||HangingMossBlock
+B|open_eyeblossom|open_eyeblossom|false||EyeblossomBlock
+B|closed_eyeblossom|closed_eyeblossom|false||EyeblossomBlock
+B|potted_open_eyeblossom|air|true|FlowerPotBlock|FlowerPotBlock
+B|potted_closed_eyeblossom|air|true|FlowerPotBlock|FlowerPotBlock
+B|firefly_bush|firefly_bush|false||FireflyBushBlock

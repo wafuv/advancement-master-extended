@@ -1,0 +1,162 @@
+craft_piston|Push Comes to Shove|Give your problems a little nudge.
+craft_piston|Mechanical Elbow|Personal space is now automated.
+craft_beacon|Beam Me Up|Sadly, the elevator costs extra.
+craft_beacon|Sky Advertisement|Let everyone know you have a pyramid.
+craft_anvil|Heavy Metal|Your first album weighs 31 ingots.
+craft_anvil|Gravity Tester|Keep this away from the nursery.
+craft_ender_chest|Endless Storage|Well, technically 27 slots.
+craft_ender_chest|Pocket Dimension|Even your luggage has trust issues.
+craft_observer|Eye See You|Blink and it sends a signal.
+craft_observer|Nosy Neighbor|Curtains are no longer optional.
+craft_enchanting_table|Spell Check|Grammar costs three levels now.
+craft_enchanting_table|Forbidden Furniture|The book opened itself. Totally fine.
+craft_rail|Track Record|Your career is finally on rails.
+craft_rail|Budget Transit|Passengers must supply their own cart.
+craft_jukebox|Disc Jockey|Time to face the music.
+craft_jukebox|Diamond Speakers|Financial priorities remain unclear.
+craft_hopper|Hop To It|Put a little spring in your sorting.
+craft_hopper|Industrial Throat|It swallows everything but criticism.
+craft_fire_charge|Fired Up|Your career is off to a blazing start.
+craft_fire_charge|Indoor Fireworks|Insurance has left the server.
+kill_zombie|Dead Again|Some people never learn.
+kill_zombie|Midnight Pest|The lawn is safe until tomorrow.
+kill_skeleton|Bone Voyage|Have a marrow-velous trip.
+kill_skeleton|Archery Dropout|Apparently lessons were not enough.
+kill_creeper|No Fuse Intended|That situation nearly blew up.
+kill_creeper|Green Eviction|The landscaping budget survives.
+kill_blaze|Blaze of Glory|You really extinguished the competition.
+kill_blaze|Angry Chandelier|Terrible lighting, excellent loot.
+kill_enderman|End of the Line|That stare was the last straw.
+kill_enderman|Tall Order|The ceiling is safe at last.
+kill_guardian|Fin-ished|Something fishy just went down.
+kill_guardian|Laser Removal|The aquarium got considerably safer.
+kill_witch|Hex Appeal|That relationship was cursed anyway.
+kill_witch|Potion Recall|Side effects include sudden loot.
+kill_phantom|Rest in Pieces|Sleep deprivation finally paid off.
+kill_phantom|Flying Alarm Clock|Snooze button applied with force.
+kill_warden|Sound Defeat|You made quite an impression.
+kill_warden|Library Fine|That was one expensive whisper.
+kill_wither|Wither or Not|The forecast calls for falling skulls.
+kill_wither|Triple Headache|One star for a terrible experience.
+breed_pig|Hog Heaven|Love is in the sty.
+breed_pig|Bacon Expansion|The grocery list grows legs.
+breed_cow|Moo and Improved|A new calf joins the herd.
+breed_cow|Dairy Dynasty|The family business is booming.
+breed_chicken|Eggs and Kisses|Two lovebirds, one tiny result.
+breed_chicken|Seed Investment|Your portfolio is now peeping.
+breed_sheep|Ewe Complete Me|Wool you be mine forever?
+breed_sheep|Sweater Factory|Management approves the new hire.
+breed_bee|Bee Mine|A little romance creates quite a buzz.
+breed_bee|Tiny Air Force|Another striped pilot reports for duty.
+eat_golden_apple|Core Investment|Your health is worth its weight in gold.
+eat_golden_apple|Luxury Lunch|The dentist drives a nicer cart now.
+eat_pufferfish|Feeling Puffish|That meal really blew up in your face.
+eat_pufferfish|Darwin Buffet|The warning spikes were decorative.
+eat_rabbit_stew|Some Bunny Special|A hare above the usual dinner.
+eat_rabbit_stew|Bowl of Regret|The carrots have requested a lawyer.
+drink_honey_bottle|Bee Beverage|A sweet deal straight from the hive.
+drink_honey_bottle|Liquid Breakfast|Chewing was becoming a chore.
+eat_pumpkin_pie|Piece of Pie|That squash never stood a chance.
+eat_pumpkin_pie|Seasonal Excess|The entire pie counts as one serving.
+trade|Emerald City|Green is the color of commerce.
+trade|Local Economy|The merchant grunted in your favor.
+enchant|Spellbound|Your gear has a way with words.
+enchant|Arcane Lottery|Enjoy your expensive new curse.
+cure_villager|Undead End|That zombie career was going nowhere.
+cure_villager|Medical Miracle|The bill arrives in emeralds.
+tame_wolf|Paw Partners|A fetching friendship begins.
+tame_wolf|Loyal Bodyguard|Payment accepted exclusively in bones.
+tame_cat|Purr Suasion|Fish makes a convincing argument.
+tame_cat|New Landlord|You may continue living in your house.
+catch_cod|Cod Almighty|That was a divine bit of fishing.
+catch_cod|Wet Groceries|Dinner arrived without packaging.
+catch_salmon|Reel Catch|Everything went swimmingly.
+catch_salmon|Upstream Battle|All that effort just to meet a hook.
+use_totem|Idol Thoughts|Death was a golden opportunity.
+use_totem|Spare Life|Please avoid doing that again.
+shoot_crossbow|Bolt Move|You really pulled that one off.
+shoot_crossbow|Pointed Feedback|The complaint arrived at high speed.
+fill_bucket|Pail Success|Your achievements overflow.
+fill_bucket|Portable Plumbing|Running water now walks with you.
+stone|Stony|The floor has no strong opinions.
+cobblestone|Knobbly|Bare feet have filed a complaint.
+moss_block|Velvety|The carpet waters itself.
+oak_planks|Grainy|Every step goes against the grain.
+bricks|Kilnfired|Your feet deserve a proper chimney.
+deepslate|Abyssal|Basement vibes at any altitude.
+glass|Transparent|Downstairs can see your socks.
+quartz_block|Pristine|One muddy boot ruins everything.
+obsidian|Vitreous|Renovations are a lifetime commitment.
+redstone_block|Electric|Even the floor has connections.
+lapis_block|Ultramarine|The ocean looks underdressed.
+gold_block|Gilded|Walking money has a new meaning.
+emerald_block|Verdant|Villagers keep measuring your floor.
+diamond_block|Brilliant|The mortgage lasts six generations.
+iron_block|Ferrous|Every footstep sounds expensive.
+copper_block|Tarnishable|Enjoy the color while it lasts.
+amethyst_block|Resonant|The hallway doubles as an instrument.
+glowstone|Radiant|Your slippers cast dramatic shadows.
+sea_lantern|Aquatic|All the ocean, none of the drowning.
+end_stone|Lunar|Gravity remains disappointingly normal.
+purpur_block|Lavender|The End has a decorating committee.
+crying_obsidian|Weeping|The floor needs a minute.
+prismarine|Iridescent|Even the tiles change their minds.
+nether_bricks|Infernal|The underworld recommends these tiles.
+blackstone|Sooty|Dust has found perfect camouflage.
+basalt|Columnar|Volcanic architecture underfoot.
+hay_block|Strawlike|The horses approve your interior design.
+bone_block|Skeletal|Every step rattles the ancestors.
+dried_kelp_block|Briny|The hallway smells suspiciously coastal.
+slime_block|Bouncy|Walking is now a suggestion.
+packed_ice|Slippery|Braking distance sold separately.
+crafting_table|Artisan|Nine squares and unlimited ambition.
+furnace|Chef|Everything tastes vaguely of coal.
+smoker|Pitmaster|Dinner arrives before the guests.
+blast_furnace|Metallurgist|Lunch breaks are strictly ore only.
+barrel|Cooper|Storage with a wooden personality.
+chest|Treasurer|Every potato is carefully accounted for.
+ender_chest|Banker|Branches available in every dimension.
+bookshelf|Librarian|Silence improves the enchantments.
+chiseled_bookshelf|Archivist|Six books and a suspicious mechanism.
+lectern|Orator|One book commands the entire room.
+loom|Weaver|Your flag needs more personality.
+cartography_table|Navigator|Getting lost now comes with paperwork.
+smithing_table|Armorer|Fashion meets workplace safety.
+fletching_table|Fletcher|Still waiting for a job description.
+anvil|Blacksmith|Repairs cost an emotional fortune.
+stonecutter|Mason|Precision comes with a spinning blade.
+enchanting_table|Wizard|Fluent in expensive nonsense.
+grindstone|Exorcist|Bad magic disappears with some effort.
+composter|Recycler|Yesterday's salad is tomorrow's dust.
+cauldron|Alchemist|Mostly employed as a fancy bucket.
+dispenser|Gunslinger|Customer service at arrow point.
+dropper|Courier|Delivery guaranteed within one block.
+observer|Detective|Every little change gets reported.
+hopper|Porter|Your luggage travels without you.
+note_block|Composer|One note closer to a noise complaint.
+jukebox|Discophile|The entire village hears your taste.
+target|Marksman|Professionally qualified to stand still.
+crafter|Machinist|Your crafting privileges are redundant.
+beacon|Lightkeeper|Ships are not included in the package.
+lodestone|Surveyor|North has officially been reassigned.
+respawn_anchor|Paramedic|Emergency services, Nether branch.
+beehive|Apiarist|The staff are always buzzing around.
+overworld_origin|Zero Hero|Every adventure starts with nothing.
+nether_origin|Ground Zero|The welcome mat is probably lava.
+end_origin|Null and Void|Mind the rather significant gap.
+overworld_border|Worlds Apart|The scenery has reached its limit.
+nether_border|Hot Frontier|Even hell has zoning restrictions.
+end_border|Dead End|The void ran out of room.
+overworld_corner|Square One|Two invisible walls for the price of one.
+nether_corner|Hell Bent|Even the underworld turns right.
+end_corner|Cornered Void|Nothingness has surprisingly neat edges.
+flight_320|Roof Inspector|The building department stops here.
+flight_512|Cloud Eviction|The weather is beneath you now.
+flight_1000|Kilometer High|The chickens look like pixels.
+flight_2048|Tile in the Sky|No merging required.
+flight_4096|Upper Management|Nobody down there can question you.
+flight_8192|Thin Air Club|Membership includes absolutely nothing.
+flight_10000|Five Digit Flight|The ground is now a fond memory.
+all_three_borders|Border Hoarder|Collecting walls nobody can touch.
+after_borders_fly_12000|Vertical Escape|The walls forgot to install a ceiling.
+final_kill_wither_at_origin|Back to Zero|Three heads roll where it all began.

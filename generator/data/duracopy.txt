@@ -1,0 +1,173 @@
+pct/0|Rest in Pieces|Some assembly no longer possible.
+pct/1|Last Legs|One sneeze should finish it.
+pct/2|Held by Hope|Hope is not a crafting material.
+pct/3|Barely There|Mostly held together by proximity.
+pct/4|Final Warning|Previous warnings were apparently decorative.
+pct/5|High Five|Gently. Very gently.
+pct/6|Six Feet Under|Burial arrangements seem a little premature.
+pct/7|Unlucky Seven|Luck has submitted its resignation.
+pct/8|After Eight|Best enjoyed before further damage.
+pct/9|Nine Lives|Unfortunately, this was the ninth.
+pct/10|Ten Percent Off|The other ninety fell off.
+pct/11|Eleventh Hour|The clock is making cracking noises.
+pct/12|Cheaper Dozen|Replacement suddenly seems quite affordable.
+pct/13|Bad Omen|Even the cracks look nervous.
+pct/14|Weak Fortnight|Two weeks might be optimistic.
+pct/15|Wear and Tear|Mostly tear at this point.
+pct/16|Sweet Sixteen|Old enough to drive downhill.
+pct/17|Scrap Happy|The recycling bin looks rather pleased.
+pct/18|Coming of Age|The age in question is ancient.
+pct/19|Minor Miracle|Still legally considered one object.
+pct/20|Fifth Avenue|A particularly rough stretch of road.
+pct/21|Blackjack|The house recommends standing still.
+pct/22|Catch Twenty|The missing two escaped yesterday.
+pct/23|Wearabouts|Most of it remains unaccounted for.
+pct/24|Day Job|Might not last the shift.
+pct/25|Quarter Life|Having a small, expensive crisis.
+pct/26|Alphabet Soup|Several important letters have fallen out.
+pct/27|Cube Root|Three squared would be an improvement.
+pct/28|Short Month|February has seen sturdier equipment.
+pct/29|Prime Concern|Nothing divides it but further use.
+pct/30|Dirty Thirty|The dirt is providing structural support.
+pct/31|End of Month|Maintenance budget already spent.
+pct/32|Half a Stack|The other half called in sick.
+pct/33|Third Rate|Just shy of a proper third.
+pct/34|Over the Third|A fraction better than expected.
+pct/35|Rust Issues|Trust issues have developed alongside them.
+pct/36|Square Deal|Six sides of the same problem.
+pct/37|Odds and Ends|Some ends are getting rather loose.
+pct/38|Wear Wolf|Changes dramatically under heavy use.
+pct/39|Fine Print|Serviceable under very generous definitions.
+pct/40|Over the Hill|The warranty stayed at the summit.
+pct/41|Spare Change|Change into something less damaged.
+pct/42|The Answer|The question was about replacements.
+pct/43|Roughly Fine|The emphasis is on roughly.
+pct/44|Double Trouble|Both fours have visible dents.
+pct/45|Half Past Hope|Running five minutes behind sturdy.
+pct/46|Fair Wear|The judges awarded partial marks.
+pct/47|Oddly Intact|Several witnesses expected otherwise.
+pct/48|Nearly Even|The cracks are remarkably symmetrical.
+pct/49|Minority Share|Damage now controls the board.
+pct/50|Half Baked|The other half was overworked.
+pct/51|Slim Majority|Functionality wins by a narrow margin.
+pct/52|Full Deck|Several cards are badly bent.
+pct/53|Mostly Harmless|Mostly useful, while we're counting.
+pct/54|Deck and Cover|Two jokers included at no charge.
+pct/55|Double Nickels|Worth considerably less than a dime.
+pct/56|Mixed Reviews|Critics praise the surviving portions.
+pct/57|Heinz Sight|Would have repaired it sooner.
+pct/58|Passing Grade|Extra credit for staying together.
+pct/59|Almost Sixty|Retirement brochures have started arriving.
+pct/60|Three Fifths|Two fifths couldn't make it.
+pct/61|Prime Wear|A fine example of ordinary damage.
+pct/62|Loose Change|Something rattles when you turn around.
+pct/63|Stack Shy|One short of a tidy pile.
+pct/64|Stacked Odds|A whole stack of remaining usefulness.
+pct/65|Pension Age|Still reporting for active duty.
+pct/66|Route Sixty-Six|Plenty of mileage already showing.
+pct/67|Two Thirds|Rounded up for good behavior.
+pct/68|Wear to Go|Still some distance before the anvil.
+pct/69|Mutual Wear|Both ends have seen better days.
+pct/70|Seventy Proof|Evidence of thirty percent mischief.
+pct/71|Well Seasoned|The seasoning is mostly scratches.
+pct/72|Room to Spare|The damage has room to expand.
+pct/73|Lucky Scrapes|No serious dents made the shortlist.
+pct/74|Quarter Shy|Just missed the three-quarter mark.
+pct/75|Quarter Gone|Someone took a rather generous slice.
+pct/76|Good Nick|A few bad nicks, too.
+pct/77|Lucky Doubles|Neither seven offers actual protection.
+pct/78|Record Wear|Plays nicely despite the scratches.
+pct/79|Almost Mint|The mint has several bite marks.
+pct/80|Four Fifths|The fifth fifth went exploring.
+pct/81|Nine Squared|Still looking reasonably square.
+pct/82|Light Reading|The damage report fits one page.
+pct/83|Wear Resistant|Resistance has been somewhat successful.
+pct/84|Good Form|The original shape remains recognizable.
+pct/85|Fifteen Off|Discount applied directly to the surface.
+pct/86|Minor Scuffle|The scuffle was slightly overqualified.
+pct/87|Near Miss|Except for the bits that hit.
+pct/88|Double Infinity|Actual lifespan considerably more limited.
+pct/89|Fine Lines|Adds character, according to the seller.
+pct/90|Nine Tenths|Possession is most of the law.
+pct/91|Small Claims|Damages barely worth a hearing.
+pct/92|Easy Eight|Eight percent left without a fuss.
+pct/93|Lucky Break|Fortunately, not a literal one.
+pct/94|Slightly Used|Previous owner admits to six incidents.
+pct/95|Take Five|Someone already did.
+pct/96|Four Gone|A conclusion we saw coming.
+pct/97|Three Marks|Almost enough for a tiny checklist.
+pct/98|Second Hand|Only two percent previously enjoyed.
+pct/99|Mint Minus|One careful mistake since purchase.
+pct/100|Mint Condition|Not a single adventure to report.
+dropped|X Goes Solo|Independence begins at ground level.
+dropped|Farewell to X|The goodbye was remarkably short.
+dropped|X Without Hands|Gravity volunteered to take over.
+dropped|A Gift of X|Recipient to be determined.
+dropped|X Hits the Streets|The streets did not order this.
+dropped|Free Range X|Please allow adequate wandering space.
+dropped|X Out of Pocket|A small but measurable financial loss.
+dropped|Let There Be X|And there it lay, spinning.
+dropped|X on Display|The exhibition closes in five minutes.
+dropped|A Break for X|The floor offered temporary accommodation.
+dropped|X Changes Hands|The new hands are theoretical.
+dropped|The Liberation of X|Freedom comes with a despawn timer.
+picked_up|Finders Keep X|The previous owner may disagree.
+picked_up|X Off the Floor|Five-second rule applied rather generously.
+picked_up|A Home for X|The pockets have accepted another tenant.
+picked_up|X Back in Business|Ground leave has officially ended.
+picked_up|Lost and Found X|Ownership established by standing nearby.
+picked_up|X Comes Along|No invitation was strictly necessary.
+picked_up|A Lift for X|Going up approximately one block.
+picked_up|X in Safe Hands|Safety inspection scheduled for later.
+picked_up|The Rescue of X|Another minute saved from spinning.
+picked_up|X Joins the Team|Uniforms are not currently provided.
+picked_up|A Claim on X|Paperwork completed by walking forward.
+picked_up|X Under New Management|The floor has surrendered its assets.
+death|Death by X|The diagnosis was unusually straightforward.
+death|X Gets the Last Word|The rebuttal appeared at spawn.
+death|A Fatal Flaw in X|The flaw was standing nearby.
+death|X Ends the Tour|Please collect belongings at the scene.
+death|An Obituary for X|The author confused victim and cause.
+death|X Wins Again|A rematch requires another lifetime.
+death|The Price of X|Paid in full, plus experience.
+death|X Claims Another|The claims department is terribly busy.
+death|A Brief Life With X|The emphasis falls on brief.
+death|X Sends Regards|Delivered personally and with considerable force.
+death|An Ending Called X|The sequel starts beside a bed.
+death|X on the Certificate|Handwriting surprisingly legible for a corpse.
+duel|En Garde With X|The fencing instructor walked out.
+duel|X at High Noon|History will omit several embarrassing details.
+duel|A Duel Over X|Honor was never really an option.
+duel|X Enters Combat|Military procurement has some explaining ahead.
+duel|The Battle of X|The monument will need unusual carving.
+duel|X at Dawn|Both seconds requested immediate transfers.
+duel|A Matter of X|The argument became aggressively practical.
+duel|X on the Battlefield|Tactical value remains hotly disputed.
+duel|The Noble Art of X|Traditional schools refuse to teach it.
+duel|X Versus Dignity|Dignity was the first casualty.
+duel|A Salute to X|The armory denies all involvement.
+duel|Victory Featuring X|The ballad is proving difficult to rhyme.
+fall|X Down|Going up would have taken longer.
+fall|A Drop of X|Quite a large drop, actually.
+fall|X Below Expectations|Expectations remained safely on the ledge.
+fall|The Long X|Plenty of time to reconsider.
+fall|X by Gravity|A reliable service with limited controls.
+fall|A Vertical X|Horizontal travel was temporarily unavailable.
+fall|X Without Stairs|An efficient but unpopular shortcut.
+fall|Freefall for X|The descent was complimentary.
+fall|A Plunge of X|The view improved rather briefly.
+fall|X in One Go|No intermediate stops were requested.
+fall|The X Descent|Elevator music would have helped.
+fall|X Straight Down|Navigation difficulty set to minimal.
+near|Close to X|The introductions can no longer wait.
+near|X Next Door|The neighborhood just got interesting.
+near|Within Reach of X|Whose reach remains an important question.
+near|X in the Vicinity|The vicinity has become rather specific.
+near|A Neighbor Called X|The welcome basket is still pending.
+near|X at Arm's Length|Arm lengths may vary considerably.
+near|Personal Space of X|Entry fee not yet established.
+near|X Around the Corner|The corner provided inadequate separation.
+near|A Step Toward X|Diplomatic relations begin with questionable judgment.
+near|X in Walking Distance|The walking portion is now complete.
+near|On the Doorstep of X|A doorstep was not strictly necessary.
+near|X Up Ahead|Ahead is getting noticeably shorter.

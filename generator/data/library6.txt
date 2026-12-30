@@ -1,0 +1,476 @@
+slot/1|First Class Luggage|The sword gets a window seat.
+slot/2|Second Hand Goods|Technically everything here is stolen.
+slot/3|Third Wheel|The pickaxe brought a friend.
+slot/4|Four Lease|Prime real estate. Terrible neighbors.
+slot/5|Middle Management|The bread supervises the tools.
+slot/6|Six Appeal|Even the gravel looks expensive.
+slot/7|Lucky Number Shovel|Fortune was unavailable.
+slot/8|Eight Expectations|Mostly dirt, as predicted.
+slot/9|Last Bar Standing|One scroll from unemployment.
+slot/10|Backpack Tenancy|The rent is four potatoes.
+slot/11|Eleventh Hour|Emergency cobblestone has arrived.
+slot/12|Shelf Esteem|Finally, an organized disaster.
+slot/13|Unlucky Cargo|The rabbit foot seems nervous.
+slot/14|Fourteen Carrot|The jeweler has several concerns.
+slot/15|Fifteen Minutes|Fame is temporary. Gravel isn't.
+slot/16|Sweet Sixteen|Nobody invited the poisonous potato.
+slot/17|Seventeen Again|Still carrying teenage baggage.
+slot/18|Legal Baggage|Old enough to own property.
+slot/19|Cargo Cult|The dirt has gained followers.
+slot/20|Twenty Plenty|Space remains a theoretical concept.
+slot/21|Blackjack Pack|The house always takes diamonds.
+slot/22|Catch Twenty-Two|Storage requires more storage.
+slot/23|Basket Case|The reeds have unionized.
+slot/24|Around the Block|Delivery took one Minecraft day.
+slot/25|Quartermaster|Three quarters remain unsupervised.
+slot/26|Alphabet Soup|The entire alphabet fits here.
+slot/27|Chest Impression|Half a double chest, emotionally.
+slot/28|February Storage|Occasionally expands without warning.
+slot/29|Leap Luggage|Available once every four years.
+slot/30|Dirty Thirty|The dirt took that personally.
+slot/31|Baskin Blocks|Thirty-one flavors of stone.
+slot/32|Half Stack Hotel|Checkout is whenever you die.
+slot/33|Third Floor Debris|The elevator is decorative.
+slot/34|Junk Drawer Deluxe|Premium clutter. Standard disappointment.
+slot/35|Penultimate Pocket|Panic has entered the backpack.
+slot/36|The Final Straw|Somehow there's still more wheat.
+hot/1|The Chosen One|The prophecy mentioned a hoe.
+hot/2|Plan B|Plan A was also gravel.
+hot/3|Third Time's Armed|The chicken has noticed.
+hot/4|Fourground|The background feels neglected.
+hot/5|Center Stage|The potato demands better lighting.
+hot/6|Six Shooter|A remarkably slow crossbow.
+hot/7|Seventh Heaven|The clouds remain out of reach.
+hot/8|Eight in Hand|The bush has filed complaints.
+hot/9|Edge Lord|One notch from starting over.
+stack/1|Single and Stackable|Emotionally available. Physically cubic.
+stack/2|Pair Pressure|Neither wanted to come alone.
+stack/3|Three's a Crowd|The fourth brought chairs.
+stack/4|Four Real|The other three were rumors.
+stack/5|High Five|The ceiling declined.
+stack/6|Six Pack|Absolutely no abdominal definition.
+stack/7|Seven Deadly Items|Gluttony took most of them.
+stack/8|Byte Sized|The computer seems satisfied.
+stack/9|Cloud Nine|Mostly condensed inventory.
+stack/10|Perfect Ten|The judges were villagers.
+stack/11|One Louder|The stack has an amplifier.
+stack/12|Cheaper by the Dozen|The merchant disagrees.
+stack/13|Baker's Mistake|Accounting remains a village weakness.
+stack/14|Fortnight Stand|Two weeks of commitment issues.
+stack/15|Almost a Chunk|One block called in sick.
+stack/16|Chunky Business|The slime denies involvement.
+stack/17|Prime Real Estate|No evenly divided inheritance.
+stack/18|Coming of Stack|Legally responsible for its actions.
+stack/19|Teenage Wasteland|The last awkward quantity.
+stack/20|Score Board|Lincoln would be mildly interested.
+stack/21|Stack to the Future|The casino wants these back.
+stack/22|Double Deuces|The ducks remain unimpressed.
+stack/23|Prime Suspect|Division found no accomplices.
+stack/24|Two Dozen Trouble|The eggs have an alibi.
+stack/25|Quarter Century|Still too young for retirement.
+stack/26|Letter Perfect|Every letter brought a block.
+stack/27|Cube Root Beer|Three dimensions. No alcohol.
+stack/28|Perfectly Normal|Mathematicians are unusually excited.
+stack/29|Prime Time|Nothing good on television.
+stack/30|Thirty Something|Even the stack feels old.
+stack/31|Month Supply|February feels cheated.
+stack/32|Half Baked|The furnace lost interest.
+stack/33|Over the Hump|The camel appreciates the publicity.
+stack/34|Fibonacci's Problem|The rabbits got involved again.
+stack/35|Five by Seven|The photograph is surprisingly heavy.
+stack/36|Square Deal|Six witnesses on each side.
+stack/37|Oddly Specific|Nobody remembers ordering this quantity.
+stack/38|Late Thirty-Eight|The midlife crisis arrived early.
+stack/39|Thirty-Nine Steps|The staircase ends rather abruptly.
+stack/40|Over the Hill|Gravity handles the rest.
+stack/41|Prime Diner|The menu has limited factors.
+stack/42|The Answer|The question despawned.
+stack/43|Beyond the Answer|Nobody budgeted for a sequel.
+stack/44|Double Fourtune|The enchantment table denies everything.
+stack/45|Half a Right Angle|The geometry teacher looks disappointed.
+stack/46|Chromosome Zone|The stack shares human ambitions.
+stack/47|Agent Forty-Seven|The barcode is purely decorative.
+stack/48|Three Quarters Full|The optimist has spoken.
+stack/49|Seven Squared|Luck now occupies two dimensions.
+stack/50|Half a Benjamin|The other half went mining.
+stack/51|Area Fifty-One|The endermen deny living here.
+stack/52|Full Deck|The joker remains unaccounted for.
+stack/53|Prime Rib|The cow requests legal counsel.
+stack/54|Double Chest Ego|All that fits in one pocket.
+stack/55|Speed Limit|The minecart remains compliant.
+stack/56|Seven Ate Eight|The arithmetic checks out.
+stack/57|Ketchup Packet|The tomatoes remain conspicuously absent.
+stack/58|Two Shy|Sixty stopped returning calls.
+stack/59|Last Minute|The clock is getting impatient.
+stack/60|Stack O'Clock|Four minutes until disaster.
+stack/61|Prime Retirement|The pension pays in emeralds.
+stack/62|Nearly There-ish|The progress bar lies professionally.
+stack/63|One Block Short|The architect blames procurement.
+stack/64|Stack Overflow|The next one lives elsewhere.
+air/0|Breathn't|The lungs have left the server.
+air/1|Final Puff|The warranty excludes drowning.
+air/2|Bubble Trouble|Both shareholders are selling.
+air/3|Third Lung|Medical science remains skeptical.
+air/4|Four Remaining|The fish are taking bets.
+air/5|Half a Gasp|The optimistic lung feels fine.
+air/6|Six Feet Underwater|The funeral seems premature.
+air/7|Seven Seasick|The ocean takes no responsibility.
+air/8|Oxygen Octet|The lungs perform in harmony.
+air/9|Nearly Pneumatic|One bubble took personal leave.
+air/10|Full of Hot Air|The villagers suspected as much.
+light/0|Pitch Black Friday|Visibility is completely discounted.
+light/1|Watt a Shame|The darkness barely noticed.
+light/2|Dim and Dimmer|The sequel has worse lighting.
+light/3|Three Watt Wonder|The moth brought a flashlight.
+light/4|Mood Lighting|The mood is subterranean dread.
+light/5|Five O'Clock Shadow|The wall needs a shave.
+light/6|Sixth Sense|Sight was otherwise occupied.
+light/7|Lucky Nightlight|The shadows remain cautiously optimistic.
+light/8|Eight Bulb Moment|The idea is still developing.
+light/9|Cloudy With Torches|The forecast remains indoors.
+light/10|Ten Thousand Lumens|The packaging exaggerated slightly.
+light/11|This Goes to Eleven|The brightness knob has ambitions.
+light/12|High Noon-ish|The sun was not consulted.
+light/13|Unlucky Lantern|The moths know where you live.
+light/14|Torch Singer|The flame has excellent projection.
+light/15|Light of My Life|The retinas have filed grievances.
+hour/0|Midnight Snack|The zombies ordered delivery.
+hour/1|One Night Stand|The armor stand looks uncomfortable.
+hour/2|Two Tired|Even the phantoms are yawning.
+hour/3|Witching Overtime|The witch gets time and a half.
+hour/4|Four in the Mourning|The skeletons anticipate sunrise.
+hour/5|Dawn Payment|The sun accepts no refunds.
+hour/6|Rise and Mine|The alarm clock laid an egg.
+hour/7|Morning Wood|The oak regrets waking up.
+hour/8|Eight to Work|The villagers pretend to be busy.
+hour/9|Nine to Mine|Human resources remains a myth.
+hour/10|Ten Before Lunch|The bread is under surveillance.
+hour/11|Brunch Manager|The eggs have a reservation.
+hour/12|High Noon|The shadows have called in sick.
+hour/13|Unlucky Lunch|The suspicious stew looks confident.
+hour/14|Two Much Sun|The husks remain professionally unbothered.
+hour/15|Three O'Clock Tea|The kettle is technically a cauldron.
+hour/16|Fourward Planning|Tomorrow's problems look better already.
+hour/17|Clocking Out|The pickaxe has other commitments.
+hour/18|Sunset Clause|Daylight has terminated the agreement.
+hour/19|Seven After Sundown|The streetlights are mostly theoretical.
+hour/20|Eight Night Dinner|The spiders brought their own eyes.
+hour/21|Nine Night|The bed is accepting applications.
+hour/22|Ten Past Sensible|The monsters have started networking.
+hour/23|Last Call|The moon is closing shortly.
+empty/0|No Vacancy|The seeds are staying outside.
+empty/1|Room for One|The gravel brought its family.
+empty/2|Twin Beds|Neither slot includes breakfast.
+empty/3|Three Space Circus|The clutter performs nightly.
+empty/4|Four Rent|Utilities include occasional lava.
+empty/5|Five Star Storage|The reviews mention poor security.
+empty/6|Six Feet of Space|Social distancing for potatoes.
+empty/7|Vacancy Jackpot|The dirt is feeling lucky.
+empty/8|Spare Byte|Memory usage remains concerning.
+empty/9|A Row to Hoe|Agriculture has expansion plans.
+empty/10|Ten Empty Promises|The next cave looks profitable.
+empty/11|Eleven Loopholes|The hoarding rules seem flexible.
+empty/12|A Dozen Vacancies|The eggs are comparing rates.
+empty/13|Friday the Empty|The luggage disappeared mysteriously.
+empty/14|Fortnight Vacancy|The tenants went on holiday.
+empty/15|Fifteen Love|The tennis court lacks boundaries.
+empty/16|Chunk of Nothing|World generation seems unusually lazy.
+empty/17|Room Prime|The rent divides rather poorly.
+empty/18|Half Empty|The pessimist handles inventory.
+empty/19|Majority Air|The backpack is technically pneumatic.
+empty/20|Plenty of Twenty|The shopping list grows impatient.
+empty/21|Empty Blackjack|The dealer looks deeply confused.
+empty/22|Catch and Release|Mostly release, apparently.
+empty/23|Vacant Expression|The backpack stares into space.
+empty/24|Two Dozen Holes|The cheese is looking nervous.
+empty/25|Quarter Life Crisis|The possessions found better homes.
+empty/26|Alphabet Vacancy|Even the letters moved out.
+empty/27|Chest Pains|An entire chest feels redundant.
+empty/28|February Clearance|Everything must go before March.
+empty/29|Leap of Space|The extra day brought nothing.
+empty/30|Thirty Flirty Free|The backpack is seeing other people.
+empty/31|Month of Sundays|Apparently nobody went shopping.
+empty/32|Half Stack Vacancy|The emptiness is getting organized.
+empty/33|Three's Company|The remaining items avoid eye contact.
+empty/34|Just the Two of Us|The third wheel despawned.
+empty/35|Sole Proprietor|One item owns the entire building.
+empty/36|Emotional Baggage|At least that remains.
+effect/speed|Fast and Curious|The scenery has become optional.
+effect/slowness|Buffering Legs|Movement will resume shortly.
+effect/haste|Pickaxe Anxiety|The stone barely finished loading.
+effect/mining_fatigue|Union Break|The pickaxe knows its rights.
+effect/strength|Swole Survivor|The sleeves have surrendered.
+effect/instant_health|Healthcare Express|The invoice arrives separately.
+effect/instant_damage|Ouch Delivery|Same-day shipping was unnecessary.
+effect/jump_boost|Leg Day Loan|Interest is payable upon landing.
+effect/nausea|Camera Operator Down|The horizon has been drinking.
+effect/regeneration|Extended Warranty|Replacement organs arrive periodically.
+effect/resistance|Terms and Conditions|Damage is subject to approval.
+effect/fire_resistance|Flame Retardn't|The lava finds this insulting.
+effect/water_breathing|Gill Issues|The fish suspect cultural appropriation.
+effect/invisibility|Out of Office|The armor missed the memo.
+effect/blindness|Render Distance Zero|The future looks equally bright.
+effect/night_vision|Carrot Warranty|The optometrist owes an apology.
+effect/hunger|Bottomless Steve|The refrigerator has requested asylum.
+effect/weakness|Wet Noodle Arms|The noodles demand a rematch.
+effect/poison|Organic Discomfort|The spider recommends bed rest.
+effect/wither|Heart of Darkness|The health bar went goth.
+effect/health_boost|Extra Credit|The hearts are strictly temporary.
+effect/absorption|Golden Parachute|The benefits package includes bruises.
+effect/saturation|Lunch Is Canceled|The stomach has reached capacity.
+effect/glowing|Public Address|Your location is now public knowledge.
+effect/levitation|Unauthorized Flight|Landing remains a separate purchase.
+effect/luck|Fortune Cookie|Results may vary wildly.
+effect/unluck|Murphy's Villager|The universe has selected a favorite.
+effect/slow_falling|Gravity on Mute|The ground can wait.
+effect/conduit_power|Underwater Wi-Fi|The ocean finally has coverage.
+effect/dolphins_grace|Porpoise Driven|The dolphin waived its consulting fee.
+effect/bad_omen|Red Flag Collector|The bottle had excellent branding.
+effect/hero_of_the_village|Local Celebrity|The discounts were worth the trauma.
+effect/darkness|Lights Out Budget|The Warden handles energy conservation.
+effect/trial_omen|Trial and Terror|The chambers have upgraded security.
+effect/raid_omen|Village Eviction|The welcome committee brought axes.
+effect/wind_charged|Posthumous Fart|The funeral has special effects.
+effect/weaving|Spider Severance Pay|The benefits are mostly string.
+effect/oozing|Liquid Assets|The estate divides itself.
+effect/infested|Internal Tenants|The silverfish pay no rent.
+select|I Choose X|The others took it personally.
+select|X Marks the Slot|Treasure was in your pocket.
+select|Pick of the X|A gripping decision.
+select|X on Call|Currently answering nature's call.
+select|Hello, X|We've got to stop meeting here.
+select|X Takes Priority|The queue is furious.
+select|Operation X|No instructions included.
+select|One With X|Two if you count yourself.
+select|X Gets the Nod|A unanimous vote of one.
+select|Meet X|Already on a first-hand basis.
+select|X Goes First|Age before utility.
+select|Now Playing: X|Available in hand-picked quality.
+offhand|X on the Side|Would you like fries with that?
+offhand|X, Incidentally|Just an offhand remark.
+offhand|Spare Me X|The other hand was busy.
+offhand|X Plays Second Fiddle|Neither hand knows violin.
+offhand|X in Reserve|For mildly pressing emergencies.
+offhand|X Has Backup|The backup is also you.
+offhand|Meanwhile, X|A gripping subplot unfolds.
+offhand|X Takes Sides|Neutrality was never an option.
+offhand|X Underhanded|Nothing sinister about it.
+offhand|X Plus One|The invitation was quite clear.
+offhand|X Rides Shotgun|No vehicle was available.
+offhand|X Holds On|A touching display of attachment.
+jump|X Takes Flight|Landing sold separately.
+jump|Up Goes X|Gravity has filed an objection.
+jump|X Gets Air|Mostly the regular kind.
+jump|Hop Along, X|No rabbits were consulted.
+jump|X Hits the Roof|Ceiling height permitting.
+jump|X on the Rise|A short-lived success story.
+jump|X Leaves Earth|Earth expects it back shortly.
+jump|X Overboard|The floor is directly below.
+jump|High Hopes for X|Low expectations for landing.
+jump|X Bounces Back|The knees do most of it.
+jump|X Goes Vertical|Horizontal was getting old.
+jump|One Small Leap for X|One ordinary step for gravity.
+sprint|X in a Hurry|Late for absolutely nothing.
+sprint|Fast Forward: X|Walking has been edited out.
+sprint|X on the Run|Charges are still pending.
+sprint|Express Delivery: X|Shipping costs several drumsticks.
+sprint|X Picks Up Speed|Couldn't find anything else.
+sprint|X Goes the Distance|Until lunch, anyway.
+sprint|Make Haste With X|Waste remains a distinct possibility.
+sprint|X Takes the Lead|The competition is standing still.
+sprint|X at Large|Last seen moving rather quickly.
+sprint|X Runs Wild|Domestication has clearly failed.
+sprint|Quick Draw: X|The drawing looks terrible.
+sprint|Full Tilt With X|Steering remains a separate skill.
+sneak|X on Tiptoe|Even the toes are whispering.
+sneak|Quiet Please, X|The floor is sleeping.
+sneak|X Under Cover|Mostly under eye level.
+sneak|Low Profile: X|Height has been temporarily reduced.
+sneak|X Goes Unnoticed|According to an eyewitness.
+sneak|X Keeps It Down|Specifically, your knees.
+sneak|X in Stealth Mode|Now with quieter elbows.
+sneak|X Stays Low|Standards remain unchanged.
+sneak|Shady Business With X|No actual shade required.
+sneak|X Creeps Along|The creepers are taking notes.
+sneak|Soft Steps With X|Hardly a standing ovation.
+sneak|X Bends the Rules|And both knees.
+outfit|Dressed in X|The dress code was vague.
+outfit|X Fits the Bill|The bill was considerable.
+outfit|X Is in Season|So are skeletons.
+outfit|X to Impress|The zombies seem interested.
+outfit|X Suits You|A remarkably defensive fashion choice.
+outfit|X Goes Couture|The runway is mostly gravel.
+outfit|X Makes the Cut|Hopefully nothing else does.
+outfit|Wrapped in X|Gift receipt not included.
+outfit|X Is the Look|Looking is safer than touching.
+outfit|X Wears Well|Until the durability runs out.
+outfit|X on Parade|The audience is mostly livestock.
+outfit|Formal X|Black tie, optional survival.
+boots|Standing on X|A solid career move.
+boots|X Underfoot|The sole reason you're here.
+boots|Grounded by X|No jumping until further notice.
+boots|X Supports You|Emotionally, less so.
+boots|X at Your Feet|Try not to let it spread.
+boots|Step Right on X|Admission is one footprint.
+boots|X Holds Up|A load-bearing acquaintance.
+boots|Sole Searching on X|Found both of them.
+boots|X Takes a Stand|You're doing most of it.
+boots|Firm Footing on X|Terms and conditions may shift.
+boots|X Meets Boot|Introductions were rather blunt.
+boots|Above X|A small step up in life.
+sky|Forecast: X|The sky has made arrangements.
+sky|X Overhead|Looking up confirms reports.
+sky|A Touch of X|The forecast was feeling generous.
+sky|X Rolls In|Nobody ordered room service.
+sky|Chance of X|Apparently one hundred percent.
+sky|X in the Air|The atmosphere is getting ideas.
+sky|Weather or X|The sky chose both.
+sky|X From Above|Ground delivery was unavailable.
+sky|Under X|The roof seems smug today.
+sky|X Sets In|Outdoor plans have been notified.
+sky|X on the Horizon|The horizon declined to comment.
+sky|Classic X|Another fine day for indoors.
+time|Day X|Still no sign of Tuesday.
+time|X Days Later|The sequel nobody scheduled.
+time|X Days and Counting|Counting has become a hobby.
+time|Day X Already|Time flies without proper fencing.
+time|X Days In|The trial period has expired.
+time|Day X Dawns|The sun keeps showing up.
+time|X Days Young|Aged like fine cobblestone.
+time|Day X Again|The scenery looks suspiciously familiar.
+time|X Days Straight|Not a single corner turned.
+time|Day X Arrives|Right on time, for once.
+time|X Days on Record|The record is mostly dirt.
+time|Day X at Last|Tomorrow is already in development.
+direction|Facing X|A real turning point.
+direction|Bearing X|No bears were involved.
+direction|X Degrees of Separation|We used to be closer.
+direction|Set Course for X|The course is mostly trees.
+direction|Turn to X|A novel change of perspective.
+direction|Point Taken: X|The compass seems satisfied.
+direction|X Degrees Later|Things have taken a turn.
+direction|Looking Toward X|The view has its angles.
+direction|Angle of X|Geometry has entered the chat.
+direction|All Eyes on X|Both of them, ideally.
+direction|Heading X|Feet expected to follow shortly.
+direction|X Degrees of Freedom|Neck movement remains unrestricted.
+ailment|A Case of X|The doctor is a villager.
+ailment|Feeling X|That's probably not normal.
+ailment|X Takes Effect|Side effects include more effects.
+ailment|Under the Influence of X|Please operate pickaxes responsibly.
+ailment|X in Your System|Have you tried drinking milk?
+ailment|A Dose of X|The label was in enchanting.
+ailment|X Kicks In|No actual legs required.
+ailment|Symptoms of X|Diagnosis by tiny floating pictures.
+ailment|X Comes Over You|Personal space remains a concern.
+ailment|Living With X|Rent is still due.
+ailment|X Strikes Again|Your immune system has resigned.
+ailment|Now With X|Improved is a strong word.
+mob|Pleased to Meet X|The feeling may not be mutual.
+mob|X Next Door|There goes the neighborhood.
+mob|Close to X|Boundaries are a human invention.
+mob|X in the Flesh|And several tasteful pixels.
+mob|Fancy Seeing X|Nature has excellent timing.
+mob|X Has Company|Neither party brought snacks.
+mob|Local X|Support your neighborhood wildlife.
+mob|X Up Close|Zooming with your feet.
+mob|X Enters the Picture|Photography skills remain optional.
+mob|A Word With X|Negotiations have reached a standstill.
+mob|X Within Reach|Petting permissions are still pending.
+mob|Wild Encounter: X|Nobody brought a seating plan.
+combat|Armed With X|Still only two arms.
+combat|X Means Business|Business is taking a hit.
+combat|X Makes a Point|The argument was rather sharp.
+combat|X Talks Tough|Actions speak considerably louder.
+combat|X Settles It|Diplomacy had a good run.
+combat|X Strikes a Chord|The orchestra has fled.
+combat|X Enters the Fray|The fray has some concerns.
+combat|X Packs a Punch|No lunch, unfortunately.
+combat|X Gets Personal|Professionalism took the first hit.
+combat|X Against the World|The world has better numbers.
+combat|X Calls the Shots|Aim was not consulted.
+combat|X for Defense|Offense was already booked.
+display|X Was Framed|The evidence is on the wall.
+display|X on Exhibit|Please don't tap the pixels.
+display|Portrait of X|A remarkable likeness.
+display|X Hangs Out|The wall needed company.
+display|X in the Spotlight|Lighting may vary by torch.
+display|Fine Art: X|Critics are currently unavailable.
+display|X Gets Mounted|The wall took it well.
+display|X Behind Glass|Glass sold separately.
+display|X Makes a Scene|A very small still life.
+display|X on the Wall|Interior design has peaked.
+display|X in Perspective|Viewed best from directly ahead.
+display|Gallery of X|Admission costs one item frame.
+swim|X Goes Swimming|Lessons were apparently optional.
+swim|X Under Pressure|The water is piling on.
+swim|X Takes a Dip|No chips were provided.
+swim|X Below Deck|The deck is purely theoretical.
+swim|X in Deep Water|The shallow end was full.
+swim|X Makes a Splash|Reviews are flooding in.
+swim|X Goes Under|Financially, everything is fine.
+swim|X Gets Soaked|Towels remain a technical challenge.
+swim|X Out to Sea|Land has left the conversation.
+swim|X Holds Its Breath|You're doing all the work.
+swim|X Meets the Current|A shocking lack of electricity.
+swim|X Sleeps With Fishes|Just a quick nap.
+container|X Gets Chest Rest|Storage was doctor's orders.
+container|X in the Box|The lid seals the deal.
+container|X Put Away|Out of sight, out of slots.
+container|X Checks In|Checkout time is never.
+container|X in Storage|Future you will forget this.
+container|X Under Lock|The lock is largely decorative.
+container|X Goes Home|Home is a wooden rectangle.
+container|X on Deposit|Interest rates remain at zero.
+container|X Gets Shelved|The shelf is technically absent.
+container|X in Safe Hands|The chest has no hands.
+container|X Tucked Away|Bedtime for miscellaneous belongings.
+container|X Off Your Chest|And into another one.
+meter|X on the Meter|The numbers are getting personal.
+meter|Bar None: X|Actually, there's the bar.
+meter|X and Holding|No promises beyond this sentence.
+meter|X on Display|Privacy settings need work.
+meter|Reading X|The bar has spoken.
+meter|X by the Bar|No drinks are being served.
+meter|Status: X|The situation has a number.
+meter|X in the Tank|Mileage may vary dramatically.
+meter|X on the Scale|The scale has no tact.
+meter|X at a Glance|Looking twice costs nothing.
+meter|Mark My X|A measurable achievement, technically.
+meter|X on Tap|Supply is subject to change.
+map|X on the Map|Here be mostly blocks.
+map|Destination: X|Getting lost was part of it.
+map|X Discovered|The locals already knew.
+map|Greetings From X|Wish you had inventory space.
+map|X Off the List|The list keeps getting longer.
+map|X in Sight|Walking has produced results.
+map|X and Beyond|Beyond is more walking.
+map|Next Stop: X|There are no actual stops.
+map|X Charted|Cartography by excessive wandering.
+map|Welcome to X|Population figures are mostly guesses.
+map|X Found at Last|Directions were taken very loosely.
+map|X Explored|The souvenir shop was closed.
+stack|X and Counting|Arithmetic has entered the inventory.
+stack|A Stack of X|One thing led to another.
+stack|X Piles Up|Gravity has agreed to cooperate.
+stack|X in Bulk|Wholesale prices were not available.
+stack|X for Later|Later is starting to worry.
+stack|X in Stock|Demand remains entirely hypothetical.
+stack|X All Together|A touching display of compression.
+stack|X to Spare|Sharing remains strictly optional.
+stack|X in One Place|Organization happened by accident.
+stack|X Adds Up|Subtraction is for crafting.
+stack|X by the Bunch|Individuality has been put aside.
+stack|X in Abundance|Enough is a moving target.
+slot|Where's X|It was here a minute ago.
+slot|X Goes Missing|The pockets deny all involvement.
+slot|X Lost in Storage|Try looking behind the cobblestone.
+slot|Have You Seen X|Last spotted somewhere in here.
+slot|X Out of Sight|The search party needs snacks.
+slot|X Gone Astray|The slots are keeping quiet.
+slot|Missing: X|Reward offered in spare dirt.
+slot|X Plays Hide and Seek|Nobody agreed to this game.
+slot|X Has Vanished|Check the same slot again.
+slot|In Search of X|Thirty-six suspects, no witnesses.
+slot|X Slips Away|The inventory has a loophole.
+slot|X Is Somewhere|A promising start to the investigation.

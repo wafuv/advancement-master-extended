@@ -1,0 +1,89 @@
+allay|Is It a Blue Angel?|Finders keepers, mostly|Allay Aboard
+armadillo|Is It a Bowling Ball?|Spare a thought for the pins|Roll, Roll, Roll Your Boat
+axolotl|Is It a Bath Toy?|Batteries not required|Axolotl of Water
+bat|Is It an Umbrella?|Folds up for the day|Bat Out of Hull
+bee|Is It a Yellow Jacket?|Mind the pointy end|The Queen's Navy
+blaze|Is It a Patio Heater?|Some assembly required|Full Steam Ahead
+bogged|Is It a Compost Heap?|Something's growing on it|The Soggy Bottom
+breeze|Is It a Desk Fan?|Three speeds, all trouble|Whatever Blows Your Boat
+camel|Is It a Speed Bump?|Two seats, one hump|Ship of the Desert
+camel_husk|Is It a Leather Sofa?|Still seats two|The Dead Sea Camel
+cat|Is It a Loaf of Bread?|Fresh from the windowsill|Catamaran
+cave_spider|Is It a Blueberry?|Not one for the picking|The Itsy Bitsy Skipper
+chicken|Is It a Feather Duster?|Leaves eggs in the corners|Chicken of the Sea
+cod|Is It a Fish Stick?|Some breading required|In Cod We Trust
+copper_golem|Is It a Wind-Up Toy?|Batteries sold in ore form|All Hands on Deck
+cow|Is It a Milk Truck?|Now with four-wheel drive|Whatever Floats Your Cow
+creaking|Is It a Coat Rack?|Don't turn your back on it|Shiver Me Timbers
+creeper|Is It a Firecracker?|Short fuse, long face|Boom Overboard
+dolphin|Is It a Torpedo?|Comes up for applause|A Fin Before the Mast
+donkey|Is It a Pack Rat?|Plenty of trunk space|Haul Hands on Deck
+drowned|Is It a Wet Blanket?|Still dripping after all this|Dead in the Water
+elder_guardian|Is It a Sea Mine?|An oldie but a goldie|Old Man and the Sea
+ender_dragon|Is It a Jumbo Jet?|Now boarding at the End|The End of the Pier
+enderman|Is It a Pair of Stilts?|A tall order to stare down|Long Time No Sea
+endermite|Is It a Raisin?|A wrinkle in space|A Mite Overboard
+evoker|Is It a Stage Magician?|Nothing up those sleeves?|Hocus Float-us
+fox|Is It a Feather Boa?|What big tails you have|For Fox Sails
+frog|Is It a Coin Purse?|A little change in its throat|Hop Aboard
+frostbite|Is It a Popsicle?|Best kept at arm's length|Ice Ice Buoy
+ghast|Is It a Weather Balloon?|Cloudy with a chance of fire|Ghost Ship
+glow_squid|Is It a Lava Lamp?|Groovy down in the deep|Neon Tides
+goat|Is It a Battering Ram?|Heads up!|Whatever Floats Your Goat
+guardian|Is It a Traffic Cone?|Orange means keep moving|Eye Eye, Captain
+happy_ghast|Is It a Bouncy Castle?|Room up top for four|Buoyant Spirits
+hoglin|Is It a Bulldozer?|Now with extra pork|Hog Overboard
+horse|Is It a Sports Car?|Exactly one horsepower|The Mane Sail
+husk|Is It a Dust Bunny?|A little dry around the edges|Dust Ahoy
+iron_golem|Is It a Refrigerator?|Built like one, too|Heavy Metal Buoy
+llama|Is It a Turtleneck?|Watch out for the spray|Spit Happens at Sea
+magma_cube|Is It a Grilled Cheese?|Hot and bouncy in the middle|Hot on the High Seas
+mooshroom|Is It a Pizza Topping?|Hold the beef|Mooored at the Dock
+mule|Is It a Moving Van?|Stubborn about delivery times|The Cargo Neigh-vy
+nautilus|Is It a Cinnamon Roll?|A little salty for breakfast|Shell Sail Away
+ocelot|Is It a Leopard Print?|Spotted in the wild|Ocelot at Sea
+panda|Is It a Raccoon?|Caught black-handed|Bamboo Cruise
+parched|Is It a Breadstick?|Dry to the bone|Any Port in a Sandstorm
+parrot|Is It a Tape Recorder?|Polly wants a playback|Pieces of Eight
+phantom|Is It a Hang Glider?|The red-eye flight|Insomnia on the High Seas
+pig|Is It a Piggy Bank?|Not a penny to its name|Bacon Aboard
+piglin|Is It a Gold Digger?|Has expensive tastes|Swine and Anchor
+piglin_brute|Is It a Bouncer?|You're not on the guest list|The Pork Authority
+pillager|Is It a Highwayman?|Your emeralds or your life|Pillage and Plunder
+polar_bear|Is It a Snowdrift?|The snow has teeth|Bearings Due North
+pufferfish|Is It a Pin Cushion?|Just add water and panic|Thar She Blows
+rabbit|Is It a Cotton Ball?|With a spare on the back|Hare We Go
+ravager|Is It a Monster Truck?|Mind the flower beds|Ramming Speed
+salmon|Is It a Red Herring?|Something's fishy here|Against the Current
+sheep|Is It a Cotton Candy?|Available in sixteen flavors|Ewe Boat
+shulker|Is It a Jack-in-the-Box?|Pop goes your sense of gravity|Shells Ahoy
+silverfish|Is It a Paper Clip?|Found between the sheets|A Silver Lining
+skeleton|Is It a Xylophone?|A real rib tickler|Skull and Crossboats
+skeleton_horse|Is It a Sawhorse?|Some parts missing|The Bony Express
+slime|Is It a Jelly Mold?|There's always room for more|Jelly on the High Seas
+sniffer|Is It a Vacuum Cleaner?|Picks up the oldest crumbs|Scent Overboard
+snow_golem|Is It a Snow Cone?|Seasonal help only|Frost Mate
+spider|Is It a Hairbrush?|Eight legs, no handle|Eight Men in a Boat
+squid|Is It a Fountain Pen?|May leak under pressure|Ink or Swim
+stray|Is It a Clothes Hanger?|Dressed for the cold|Sleet Sailing
+strider|Is It a Hot Plate?|Cold feet are a real problem|Walk the Plank
+sulfur_cube|Is It a Lemon Drop?|Smells more like breakfast|Yellow Submarine
+tadpole|Is It a Comma?|A frog in the making|The Little Dipper
+trader_llama|Is It a Carpet Sample?|Comes with a matching pair|The Merchant Neigh-vy
+tropical_fish|Is It a Paint Swatch?|Comes in a sea of colors|Reef Encounter
+turtle|Is It a Crash Helmet?|Slow and steady wins the shell|Shells Across the Sea
+vex|Is It a Mosquito?|Even the walls won't help|Vex Marks the Spot
+villager|Is It a Doorstop?|Hmm, let me think|Hmm Overboard
+vindicator|Is It a Lumberjack?|Has an axe to grind|All Axes on Deck
+wandering_trader|Is It a Traveling Sale?|Two llamas, no refunds|Sail of the Century
+warden|Is It a Subwoofer?|Feel that bass in your bones|Sonar, So Good
+witch|Is It a Traffic Pylon?|Something's brewing up top|Witch Way to Port
+wither|Is It a Bowling Trophy?|Three heads are worse than one|Three Sheets to the Wind
+wither_skeleton|Is It a Burnt Match?|Still a little hot to handle|Blackbeard's Bones
+wolf|Is It a Throw Rug?|Who's a good floor covering?|Sea Dog
+zoglin|Is It a Pork Rind?|Past its best before date|The Bay of Pigs
+zombie|Is It a Sleepwalker?|Always out for a midnight bite|The Walking Deck
+zombie_horse|Is It a Rocking Horse?|A little stiff in the joints|Neigh of the Living Dead
+zombie_nautilus|Is It a Stale Pastry?|Something's off in that swirl|Dead Men Tell No Snails
+zombie_villager|Is It a Rotten Deal?|Prices are the least of it|The Merchant of Menace
+zombified_piglin|Is It a Ham Sandwich?|Halfway to a skeleton crew|The Salty Pork

@@ -1,0 +1,7 @@
+Advancement Master | 100 Million Advancements
+
+The MIT License in LICENSE covers the original code for both editions, including the mod, the generator, data pack functions and advancement rules.
+
+Original artwork and branding are excluded from the MIT license. All rights reserved by KentBrought. This includes the project logos, banners, custom illustrations and visual identity. The MIT license does not grant any trademark rights.
+
+Minecraft and other third-party materials belong to their respective owners.
