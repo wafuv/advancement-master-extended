@@ -8,7 +8,13 @@ The [Minecraft smoke test](../.github/workflows/smoke.yml) takes a successful **
 
 The test driver equips a diamond in the offhand and places the player on stone with a crafting table one block east. It holds the use key to eat an apple twice. The server must report 0, 1 and 1 for the apple station. The mod test also checks the exact progress bit and opens the Atlas screen.
 
-Both tests use Fabric Loader 0.20.1 to run the driver. The ZIP test loads the standalone pack without the Extended mod. Manual checks are still needed for the vanilla installation flow, Forge, NeoForge, sound and the timed race.
+Both tests use Fabric Loader 0.20.1 to run the driver. The ZIP test loads the standalone pack without the Extended mod.
+
+The [release client workflow](../.github/workflows/clients.yml) downloads the JAR and ZIP from GitHub Releases and verifies their SHA-256 hashes. It uses external mouse and keyboard input to create disposable Survival worlds. Forge 68.0.4 and NeoForge 26.4.1.7-beta load the JAR. Vanilla runs without a loader and reads the ZIP from the save’s `datapacks` directory. Commands are enabled in the test saves to prepare the station.
+
+[The release client tests](https://github.com/wafuv/advancement-master-extended/actions/runs/52836825363) verified that the apple station score went from 0 to 1, stayed at 1 on repeat and remained at 1 after the world was closed and reopened on Forge, NeoForge and vanilla.
+
+These checks cover one station setup. Sound, the timed race and the vanilla pack selection menu still need manual review.
 
 ## Keep existing saves readable
 
