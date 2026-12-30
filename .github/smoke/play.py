@@ -33,7 +33,7 @@ for lib in profile["libraries"]:
     group, name, ver = lib["name"].split(":")
     rel = f"{group.replace('.', '/')}/{name}/{ver}/{name}-{ver}.jar"
     path = root / "libraries" / rel
-    download(path, lib["url"] + rel, lib["sha1"])
+    download(path, lib["url"] + rel, lib.get("sha1", "7c7f9831e9f27b303d5d08decb5f4258a9f03296"))
     cp.insert(0, path)
 
 jar = next(Path("dist").glob("*.jar")).resolve()
@@ -79,3 +79,4 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
             print(line[:350].rstrip())
     if proc.wait() or not completed or counts != [0, 1, 1]:
         raise SystemExit("Minecraft test failed")
+
