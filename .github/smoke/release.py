@@ -94,7 +94,7 @@ def command(text):
     time.sleep(.6)
 
 proc = start([])
-wait_for("Created: ", 160)
+wait_for("Created: ", 85)
 time.sleep(12)
 snap("01-title")
 x("mousemove", 540, 310)
@@ -103,7 +103,7 @@ x("click", 1)
 time.sleep(42 if not vanilla else 12)
 snap("02-create")
 key("Return")
-wait_for("joined the game", 130)
+wait_for("joined the game", 65)
 time.sleep(9)
 snap("03-spawn")
 if vanilla:
