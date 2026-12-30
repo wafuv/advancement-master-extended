@@ -45,7 +45,6 @@ jobs:
           timeout 360 xvfb-run -a -s "-screen 0 1280x720x24 +extension GLX" python3 -u .github/smoke/play.py ${{ matrix.edition }}
       - if: failure()
         run: |
-          javap -p -c -classpath "run/versions/26.4.1/26.4.1.jar:$(find run/libraries -name '*.jar' | paste -sd:)" com.mojang.renderpearl.backend.vulkan.VulkanBackend | grep -B 14 -A 3 'Skipping CPU' || true
           tail -80 run/logs/latest.log || true
           head -70 run/crash-reports/*.txt || true
 
