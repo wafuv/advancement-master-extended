@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths: ['src/**', 'generator/**', 'tests/**', 'build.py', 'LICENSE', 'NOTICE.txt', '.github/client.py', '.github/workflows/build.yml']
 
 permissions:
   contents: read
@@ -18,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "25"
@@ -35,3 +36,4 @@ jobs:
           compression-level: 0
           if-no-files-found: error
           retention-days: 14
+
