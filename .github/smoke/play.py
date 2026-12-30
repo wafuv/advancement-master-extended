@@ -18,6 +18,8 @@ mods.mkdir()
 install(root)
 client = root / "versions" / VERSION / f"{VERSION}.jar"
 version = json.loads(client.with_suffix(".json").read_bytes())
+index = version["assetIndex"]
+download(root / "assets" / "indexes" / (version["assets"] + ".json"), index["url"], index["sha1"])
 cp = [client]
 for lib in version["libraries"]:
     a = lib["downloads"].get("artifact")
@@ -75,9 +77,13 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
             counts.append(int(line.split("count ")[1].split()[0]))
         if "PROBE completed" in line:
             completed = True
+        if "Failed to create backend OpenGL" in line or "PROBE screen" in line and "ErrorScreen" in line:
+            print(line[:350])
+            proc.kill()
         if "PROBE" in line or "ERROR" in line or "Exception" in line or "Loaded " in line:
             print(line[:350].rstrip())
     if proc.wait() or not completed or counts != [0, 1, 1]:
         raise SystemExit("Minecraft test failed")
+
 
 
