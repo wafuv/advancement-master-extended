@@ -11,3 +11,19 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local game data, release downloads and credentials
+/dist/
+/.minecraft/
+/.fieldnotes/
+/saves/
+/crash-reports/
+/screenshots/
+/launcher_accounts.json
+/launcher_profiles.json
+/options.txt
+/servers.dat*
+/usercache.json
+*.pem
+*.p12
+*.key

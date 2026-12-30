@@ -2,6 +2,14 @@
 
 Run `python build.py test --force` before releasing. A normal test run reuses unchanged catalogs. Tests run locally without launching the game.
 
+## Minecraft client test
+
+The [Minecraft smoke test](../.github/workflows/smoke.yml) takes a successful **Build and verify** run ID while its artifact is available. Select **both** to start a separate Minecraft Java 26.4.1 singleplayer world for each edition. The job logs include the SHA-256 hashes of the files under test.
+
+The test driver equips a diamond in the offhand and places the player on stone with a crafting table one block east. It holds the use key to eat an apple twice. The server must report 0, 1 and 1 for the apple station. The mod test also checks the exact progress bit and opens the Atlas screen.
+
+Both tests use Fabric Loader 0.20.1 to run the driver. The ZIP test loads the standalone pack without the Extended mod. Manual checks are still needed for the vanilla installation flow, Forge, NeoForge, sound and the timed race.
+
 ## Keep existing saves readable
 
 The 300,384,000 unlocks consist of 320,000 displayed base entries, 60 × 1,000 × 1,000 pairs and 242 × 31 × 32 × 1,000 combinations. Another 311 advancement files handle internal events. The game does not load a separate JSON file for every combination.

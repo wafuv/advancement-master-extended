@@ -39,7 +39,7 @@ abstract class Probe {
       int t = ++ticks;
       if (t == 90 || t == 190) mc.options.keyUse.setDown(true);
       if (t == 150 || t == 250) mc.options.keyUse.setDown(false);
-      if (t == 80 ||  t == 180 || t == 280) {
+      if (t == 80 || t == 180 || t == 280) {
         server.execute(() -> {
           var p = server.getPlayerList().getPlayer(uuid);
           var board = server.getScoreboard();
@@ -76,5 +76,3 @@ abstract class Probe {
     }
   }
 }
-
-

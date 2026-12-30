@@ -94,7 +94,3 @@ with subprocess.Popen(cmd, cwd=root, stdout=subprocess.PIPE, stderr=subprocess.S
             print(line[:350].rstrip())
     if proc.wait() or not completed or counts != [0, 1, 1]:
         raise SystemExit("Minecraft test failed")
-
-
-
-

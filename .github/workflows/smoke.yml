@@ -47,6 +47,3 @@ jobs:
         run: |
           tail -80 run/logs/latest.log || true
           head -70 run/crash-reports/*.txt || true
-
-
-
