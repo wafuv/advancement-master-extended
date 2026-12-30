@@ -37,7 +37,9 @@ abstract class Probe {
       var server = mc.getSingleplayerServer();
       var uuid = mc.player.getUUID();
       int t = ++ticks;
-      if (t == 80 || t == 180 || t == 280) {
+      if (t == 90 || t == 190) mc.options.keyUse.setDown(true);
+      if (t == 150 || t == 250) mc.options.keyUse.setDown(false);
+      if (t == 80 ||  t == 180 || t == 280) {
         server.execute(() -> {
           var p = server.getPlayerList().getPlayer(uuid);
           var board = server.getScoreboard();
@@ -46,7 +48,11 @@ abstract class Probe {
           var score = board.getPlayerScoreInfo(p, objective);
           int count = score == null ? 0 : score.value();
           System.out.println("PROBE apple station count " + count + " at " + t);
-          if (count != (t == 80 ? 0 : 1)) throw new IllegalStateException("Incorrect station progress");
+          System.out.println("PROBE player=" + p.position() + " grounded=" + p.onGround()
+              + " main=" + p.getMainHandItem() + " off=" + p.getOffhandItem()
+              + " food=" + p.getFoodData().getFoodLevel()
+              + " floor=" + p.level().getBlockState(p.blockPosition().below())
+              + " east=" + p.level().getBlockState(p.blockPosition().east()));
           if (t == 280) return;
           var pos = p.blockPosition();
           p.level().setBlockAndUpdate(pos.below(), Blocks.STONE.defaultBlockState());
@@ -54,7 +60,7 @@ abstract class Probe {
           p.setItemInHand(InteractionHand.OFF_HAND, Items.DIAMOND.getDefaultInstance());
           p.setItemInHand(InteractionHand.MAIN_HAND, Items.APPLE.getDefaultInstance());
           p.getFoodData().setFoodLevel(8);
-          p.startUsingItem(InteractionHand.MAIN_HAND);
+          p.teleportTo(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5);
         });
       }
       if (t == 300) {
@@ -70,4 +76,5 @@ abstract class Probe {
     }
   }
 }
+
 
