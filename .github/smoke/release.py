@@ -106,36 +106,62 @@ key("Return")
 wait_for("joined the game", 65)
 time.sleep(9)
 snap("03-spawn")
-if vanilla:
-    key("Escape")
-    time.sleep(3)
-    proc.terminate()
-    proc.wait(timeout=45)
-    world = next((root / "saves").glob("*/level.dat")).parent
-    packs = world / "datapacks"
-    packs.mkdir(exist_ok=True)
-    shutil.copy(file, packs)
-    data = nbtlib.load(world / "level.dat")
-    data["Data"]["allowCommands"] = nbtlib.Byte(1)
-    data.save()
-    proc = start(["--quickPlaySingleplayer", world.name])
-    wait_for("joined the game", 190)
-    time.sleep(10)
-    snap("04-pack")
-    command("datapack list enabled")
-    command("trigger fnnotes set 261")
-    time.sleep(3)
-    snap("05-query")
-    wait_for("Field stations", 10)
-else:
+if not vanilla:
     key("l")
     time.sleep(8)
     snap("04-atlas")
     key("Escape")
-    command("trigger fnnotes set 261")
+
+
+def close_world():
+    key("Escape")
     time.sleep(3)
-    snap("05-query")
-    wait_for("Field stations", 10)
-print("PASS", edition)
-proc.terminate()
-proc.wait(timeout=45)
+    proc.terminate()
+    proc.wait(timeout=45)
+
+
+close_world()
+world = next((root / "saves").glob("*/level.dat")).parent
+if vanilla:
+    packs = world / "datapacks"
+    packs.mkdir(exist_ok=True)
+    shutil.copy(file, packs)
+# Enable commands only in this disposable world to set up a deterministic station.
+data = nbtlib.load(world / "level.dat")
+data["Data"]["allowCommands"] = nbtlib.Byte(1)
+data.save()
+
+
+def reopen():
+    global proc
+    proc = start(["--quickPlaySingleplayer", world.name])
+    wait_for("joined the game", 190)
+    time.sleep(10)
+
+
+def check_score(n, name):
+    command("trigger fnnotes set 261")
+    time.sleep(2)
+    snap(name)
+    wait_for(f"Eat Apple  {n} / 992,000", 6)
+
+
+reopen()
+command("datapack list enabled")
+check_score(0, "05-query")
+for line in ["gamemode survival", "tp @s ~ ~ ~ 0 -45", "setblock ~ ~-1 ~ stone",
+             "setblock ~1 ~ ~ crafting_table", "item replace entity @s weapon.offhand with diamond",
+             "item replace entity @s weapon.mainhand with apple 2", "effect give @s hunger 4 120 true"]:
+    command(line)
+time.sleep(5)
+for i in [1, 2]:
+    x("mousedown", 3)
+    time.sleep(2.2)
+    x("mouseup", 3)
+    time.sleep(1)
+    check_score(1, f"06-bite-{i}")
+close_world()
+reopen()
+check_score(1, "07-restored")
+close_world()
+print("PASS", edition, "first unlock, repeat and world reload")
